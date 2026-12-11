@@ -1,0 +1,60 @@
+{
+  "phase": "MONITOR",
+  "job_id": "13712985",
+  "reviewed_epoch": 51,
+  "last_review": {
+    "path": "<repo-root>/runs/training_campaign/actions/20261104T164433-e5d23fb3/codex/result.json",
+    "result": {
+      "decision": "continue",
+      "reviewed_job": "13684105",
+      "epoch": 51,
+      "checkpoint_sha256": "080e534e4eced2fb5264304c7dba0f4d80f3906e8bdad625dc938e5786e073d3",
+      "allow_max_walltime": true,
+      "reasoning": "COMPLETED with exit 0:0, inactive, no reported errors, and resume_ready=true. All trusted provenance, partition, input, checkpoint, model/optimizer finiteness and development checks pass. All 31 completed epochs 21\u201351 have reports, matching expected/observed probe identity digests, and true membership, exclusion, disjointness and coverage checks. Actual sampling is exactly balanced at 300053 samples per source each epoch. No missing or partial epoch is indicated. Relative to epoch20, epoch51 development MSE improves approximately 5.0% for AMASS and 10.2% for 100STYLE. CMU, KIT, BioMotionLab_NTroje and MPI_HDM05 improve; BMLmovi is approximately 0.7% higher, within the observed fluctuations. The epoch32 AMASS spike subsequently recovers; the full sequence shows no unresolved material regression. Both training-source losses decline overall. The invocation completed in 36.44 hours with a complete, evaluated, verified epoch51 checkpoint; no timeout recovery is needed. Healthy verified progress beyond epoch20 supports a 48-hour allocation. Continue unchanged toward 100 total epochs, with a fresh review after each invocation.",
+      "concerns": [
+        "AMASS development gains are modest and uneven; MPI_HDM05 remains the highest-error collection. Continue monitoring collection-level fluctuations and the recent small 100STYLE rebound.",
+        "These are denoising MSE results. Preview paths do not establish visual review, rollout quality or physical validity.",
+        "Balanced epochs and retargeting are documented adaptations; reaching 100 epochs will not establish paper-equivalent performance or physics completion."
+      ]
+    },
+    "agent": "codex"
+  },
+  "last_submission": {
+    "status": "SUBMITTED",
+    "request_sha256": "3ed29f0fa07bd4f52ef60c5a1abc18905c0bb0520d6758bc5ddbaa2585017d48",
+    "request": {
+      "id": "after-13684105-epoch-51-080e534e4ece",
+      "reviewed_job": "13684105",
+      "reviewed_epoch": 51,
+      "after_epoch": 20,
+      "reviewed_sha256": "080e534e4eced2fb5264304c7dba0f4d80f3906e8bdad625dc938e5786e073d3",
+      "epochs_per_invocation": 31,
+      "walltime_seconds": 172800
+    },
+    "reviewed_sha256": "080e534e4eced2fb5264304c7dba0f4d80f3906e8bdad625dc938e5786e073d3",
+    "job_name": "wlt-campaign-after-13684105-epoch-51-080e534e4ece",
+    "at": "2026-11-04T16:45:30.984229+00:00",
+    "script_sha256": "a0344e70a283224ffbce7d7237d7c93cb3c95ab2bca247d9dddf8214d7b1c72d",
+    "job_id": "13712985",
+    "checkpoint": {
+      "epoch": 51,
+      "step": 956454,
+      "path": "$REMOTE_REPO/runs/partition_v3_resume_e11_20_20261101/train/epoch_0051.pt",
+      "sha256": "080e534e4eced2fb5264304c7dba0f4d80f3906e8bdad625dc938e5786e073d3"
+    },
+    "start_epoch": 52,
+    "stop_epoch": 82,
+    "walltime_seconds": 172800
+  },
+  "integrity_audit": {
+    "report": "experiments/reproduction/PROBE_INTEGRITY_20261104.md",
+    "evidence_sha256": "63674a757a29f2a8972436c694452d1850c6c088cea4e6d8061a45a65de4f8b6",
+    "reason": "User requested integrity check; all epochs 1\u201351 passed; fresh Codex review required before unchanged authorized continuation."
+  },
+  "previous_local_plan_sha256": "629bcb016a365a10f3d0e9b59bfb21bcd97069505f1a41632987003620b152a2",
+  "current_local_plan_sha256": "641f38b6bd13347f8a8ee460bf60a52d6313edf864d8fe7e16b46a504b14a815",
+  "controller_migration_changed_fields": [
+    "remote_helper",
+    "remote_plan"
+  ]
+}

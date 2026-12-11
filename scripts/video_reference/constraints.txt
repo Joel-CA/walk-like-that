@@ -1,0 +1,4 @@
+# Preserve the versions required by the legacy upstream body-model stack.
+setuptools==69.5.1
+numpy==1.23.5
+Cython<3

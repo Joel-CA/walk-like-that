@@ -1,0 +1,2858 @@
+{
+  "audited_at": "2026-11-04T16:39:40.634430+00:00",
+  "bundle_sha256": "b59d1062fde8d363522be77131df039234577920a1c8cd51e7e68ed0d40c056d",
+  "checker_sha256": "d934e881de63764098433195c51fba52dab0c02b81f2ee46cff891f693d1a72c",
+  "partition_sha256": "5996048c4cb735d8393279a469877f70b9381f35bf4ee08f98d68e2fbd85614b",
+  "data_protocol_sha256": "936e9434bd85c3ba3de844e92496f917e5bb1cafa5434a7a7388727d7d6528ae",
+  "cache_manifest_sha256": "714deeaf8d96c47108aeab13063eef36fe1baa9ace43a448c78f3d459d3c7ae3",
+  "epoch_range": [
+    1,
+    51
+  ],
+  "epochs_checked": 51,
+  "reports_checked": 153,
+  "development_identities": {
+    "amass": {
+      "BMLmovi": [
+        "04df80572369cb1fc6abf030fbe44bbe62dffc7968b3915f92e43debc11d64fd.npz",
+        "050426f95fa4561d44091743c7790cbb8a7f3b026a6437b9bf0bcd32e04773ee.npz",
+        "06d5aa39b4198922902db104bf681956d99d639a1a608f28b70f4872a843abba.npz",
+        "0a31cffd6cd5e27e8c82e3c71362c5aba0671719101c1308ef4230be1baeb6dd.npz",
+        "0b41ed954fa0db61e15a9e561e9490f6f5c13ceca67d8682e4cecf84ee92f7a2.npz",
+        "11f6d2ab72386801a6e274c4b81a8b6a6a2a8a6aad17e83e300e2cf196bba406.npz",
+        "141b8b262faa6db981ae701b7bd65f696fe3304b799e8928749b42d43d7d7fcc.npz",
+        "18d3ce255e3bf017cf4907e7910fc60b8a09fce49022f3a1bc6e909a3a9291bf.npz",
+        "19035e803b97c4ceeedf45890cd36a7b5df60c0dcdefd392ec574f7f7722277b.npz",
+        "1d0d5757c50b94de67bfe89da0afd5bcccd292d679d3a6051d33f20fcb01f06b.npz",
+        "1eafbf21434bb36b4baebda5b8aaa012d758553ec6116d0b7ff10afa3765f4d0.npz",
+        "1fcd445437b345c5e25f66f80c5a983efb08f8198ae4bdb2e2fe21b8e5a35828.npz",
+        "232d9379ffec5e63add3b3135ba476b2bd620a7b3d959662e6e6bc1e45877282.npz",
+        "25582ee215f8ea7ef0d30a07ea018a76c255fb84d072881e8f6467d79f702fa9.npz",
+        "2747907b578b515c6b6a6a2153a068e20e4344f228c5fc4d52a7643a8ceee72f.npz",
+        "28033f5b40dfacd163cc14c3eb15d78f7776edcc797077bd33cb21c42d9de336.npz",
+        "28884cf8d6524b1a88129293c2ea568b98ffc6128f0bfb54793dca6c5a5d7904.npz",
+        "295459223465419cb25d3c41b7efa11bac679402631c0c58ce7cac65cfbccf93.npz",
+        "2b1fa741316f9f4b9886d66ee13f42f28d95a6c63c00de3d9c2393e55a06467c.npz",
+        "2bf0954dd731df686ecee5374542709783a95ff4f2307d171d58c308e70aa190.npz"
+      ],
+      "BioMotionLab_NTroje": [
+        "01f0d7c92576e856a64f6409cdcb69679c0bfcd8e32b5ea8c2401dc8d90c9642.npz",
+        "04133bd477beb6e345693708af83bc4214a91c92930019476f749279fa87a7ef.npz",
+        "04f1db9cfcb9616c2d9a8d9c78f5ea921b26e01ecd0cd6378c7e1b5527e794a9.npz",
+        "0804b922a5b8f32afba497ad1c734238bbce93dcc0bf8fa3b62009294386aa77.npz",
+        "089b9c6cbf886745b8f44b3e9c16c2b702e272cad780d0d8fd3d4e3ca6f53d21.npz",
+        "08a1a9f4a70532d34a79c7eed9851150cb767a1e33efdd388115766a5098fc81.npz",
+        "09b8b4ae7811f98a882e8e4e24e274b88379c87a79e626b38d33411c8d0b3c74.npz",
+        "0ef55c27914f0a6d0342b2f66060f09a7fd3e1a3b7d764f892a9bfebcbb0f390.npz",
+        "104afb28914b7997f0b87f4122124342927e22816a2a725c2cbc7eebc699630b.npz",
+        "108ca8a467524dc26619df0e4c5766495303ef04b9e3d3df167a06447985aa31.npz",
+        "10d4cdc8a679b3e5c0853da1de0987916a2c1251f57f81f83044402ca02e099c.npz",
+        "13117bda428d2117e39a2a1518ca89e02af065744940dba37d758eeb330c62b8.npz",
+        "13d71a3ba647d788f34fe4ea0a2b10900d1b3a0f080ee64dd2d0edbab5df1211.npz",
+        "1644ab9cf85c3709edbf3ffd9cd08ebef3500a92d152fc7b9442c4127159d47d.npz",
+        "17089410a3e1a08425798f8a99e7618987518247af71f7fa85af4d30e7474065.npz",
+        "197a39d8a673a9d12a9a3cc503ae36ef0ca48c8f35ed786b4db161f2712a2c5d.npz",
+        "1acc3bb44a7b1c530911b4dc8d9f636005d1f48beb911da92d5d5e3031be375d.npz",
+        "1c529993b477197eadce5c13a33f5bd6d79fa29db23e946518953640efe0144d.npz",
+        "1c81d3b0a0b851b98a98db7ddc7034d8c1129d4709c8fdcf2834e0ee1f630322.npz",
+        "1e3c686a981c73eef0a9c93054316f0b9afd6918b6fb0543bace61462a523c1e.npz"
+      ],
+      "CMU": [
+        "008a8a909e9b95a1f24ed429fcd909e2dfd41446639fe0e5f01e7400060be525.npz",
+        "04e6a2c75462c8184bcf7061f6a57d7123b49339c435605620898f6eec80d9b8.npz",
+        "0623a522efe4663ce1e8c92d2cbbc1bc214ac3ec26bf7e50bbdc7e69beff64f3.npz",
+        "09fc7d2d2281b0d8e5ced7471ad6a22a624faf730dad5930192fceb53d7cb8a2.npz",
+        "0ee8dabf07b03ec66a72197605520c142fcaa6ffca0bc3d5bce5b755219fcbd2.npz",
+        "0efb1b861776ec0c2ce03f7d3f91842d4660573bc688ec8fe41443dbb30b48a0.npz",
+        "0f8325189fe8eb754ae408769c13807bbda03edddae2e9bd3521682ac9daa075.npz",
+        "0fd4956e26fb21277d2791082155f84555c65d9133c2b291cf6c006d38cd1ba1.npz",
+        "12a1fef2343cafc6ad4d26e4626ba51bc03df240afce859a9abd76884751a8e6.npz",
+        "16608ddf31cc51e1230b14852ae7e7e525d847ac739d7f55f2ad90dfb4a28f4f.npz",
+        "1ee7b7730ef4f2b1e41c65b2d9a707db7ad8c94d159e7c369d498cceafb8aa2d.npz",
+        "22d172d48ff020033f80ba6ceaf9d9b2db324232e4c668f3df9a8915e1fa91ca.npz",
+        "232f92c0daa0d3159497bb9d12d881881868f0caa97754c9af9c7a3f841c69b5.npz",
+        "27a3a629721c78641157b68833c90d5430707ad147a1f8e419668b86576be1fa.npz",
+        "293b2b1a91910fd0815b5a4f869c653a96770af2b25499221b2f6d840a24981f.npz",
+        "298cc360b5ee992fffaf9b606defe58327ac7053dcd6b7860116e577a097e3a0.npz",
+        "2aafda24014f1630111c65361af8c3c1ff50a3fc349ff7a740fa75f1f62a5b3a.npz",
+        "2d4357164bda9cd59c3bbffaee1921f89f4d7233881387e6274e41e175551abf.npz",
+        "2ea6341c63eb0f09be8e1107f51f24351ca6182bfe796130c9e52bbd503f8cb7.npz",
+        "32eef9db58ee8dbe3243f3e50c6340da026a8f32768e8ac76554ac61441c5c3b.npz"
+      ],
+      "KIT": [
+        "0030e41b3a7b1353b280f14674128f4c7f7eb7eb893f2732bec77d497b3df3d2.npz",
+        "00375e1ed8b4b5c728987487926f71e74697d57dcfeccf20251e191ceab37c99.npz",
+        "0168aa9a04f48b8705a198b2d0656a084ae8b139fff26171d46cec3bb15cc977.npz",
+        "02b887e1ed88b67b28ce52e8ba99e3a6f59f19ad295a55dd9c4af805d9b00109.npz",
+        "03230fd3e5adc973f0fb16681a60e7af444d4e49d10f4a71822ef05335a54414.npz",
+        "03df7c9810f0a8ba62e0ddaddb1633af087df5b5795c519b6f453a4545932bb5.npz",
+        "04db542015330ffa92c4787f42653eeaa446fcd2586b38be89f091329d752f51.npz",
+        "07a5e2a82cf99849eb281faef5087db78b31b9069c339fbac3ab333b27ff60c2.npz",
+        "086764d1e7afa471c10187ab21878345fad731b2a4906f079407f8f0a74db4fc.npz",
+        "08bb7525cff0536a9b32cd5e737751ff2236d2f97342edbb040aa8c6233ddc16.npz",
+        "0a1be312ed1c9d8d6b118adbc891bc704e8a3e6904e9de3581bbd58d00695620.npz",
+        "0a4f77c32179887b7f85967dbee7d49013d5016d8f9810a362ff5d540e94dddb.npz",
+        "0aaffaaa192ae269475e45bd697f403cc99172ec62b09986762d8db20077ca91.npz",
+        "0ac7af72d9366acc0a9401e445892069afd8a0fb9e9fa1fca86ba8acb5519c62.npz",
+        "0ad7875e88ff384b36d62eb0fc2a95db879df971851c35d435271b60658acedd.npz",
+        "0c245d6c632089a80034a1340413b1ca6e4115b5409cfd6fb64d6996090c1ebe.npz",
+        "0c8b4f6a9111a22950abe19b351a8f1abd14482857243205a1d1739a9efaeb34.npz",
+        "0ca3f17af09393f309e1ce76b7bb2e5f797bc16b77dc50a4434d40198a9fdb62.npz",
+        "0cafe186f33f2284d735d30420e618d7176a19d4c4f136b63b765068aa0b9410.npz",
+        "0cba7283e5c595039792047b159c55ab9d10ed4b750159331df177be9213d560.npz"
+      ],
+      "MPI_HDM05": [
+        "004b587e94c6236514c2e3a5afcd6beb8d591caed502d8506a66c557b1e98937.npz",
+        "05aa1e22e0e8c3ddd4a364d376a51fe994aecf5c20ccda9a47f41347736c127b.npz",
+        "0cc720e31f01219a3843bf67ad05a36789cf8bf560dd6c8398fd7d4908c2ec2a.npz",
+        "11058e6eba29e7525b8bf519e5557e5bf8dc7660f837fa864af1a409932f1e48.npz",
+        "11ee81fc7f25744a072bac72c3b99f0ca15980d592a812ea0d564f48134cf457.npz",
+        "14a081661542c0fb7482e716a01e0258c5ca8aade80a9f9b68426bc3ef4ac34e.npz",
+        "14dd3ee42f356946a5b665e37d8e1b8892911de54c7a43355742aad2dd65a104.npz",
+        "1a74d01bd887f8f115b6e5a8b74e29a95e64f42a730843bcffd128bff0891e07.npz",
+        "202f82f56a9424215cbfc94ac2d834c24fb8e1b8cbccf8101c8b6255f7466cd2.npz",
+        "2687d39f73460b81502ecdbf5c59cd27f1c97856e87b854efadc8f52623c8212.npz",
+        "2f909ffdf784f47c0820e91598b1a0fab5237e157191876a13d832f950a7be6f.npz",
+        "30c5b4423a520a77c3249e8dd9187c48edb8a29163b1489d983ad072822e6178.npz",
+        "319521dd4c74e3967dc8365746ad1c302def3e995129911b5cd17560933c007d.npz",
+        "3a32ec1c7385f5e4f843af6596aea25bb61edab329251f4e07e8221b5ac996f5.npz",
+        "3bc636673ceff5cda208cd89f340b009df257f13461fd325638ed0851df5c892.npz",
+        "3d46e8cfd3964f306b15992301ebf36ecb48bb31e3dc01b815c9df5febd2be93.npz",
+        "4907d78107aab28b3bdc24b623833af2568caf03fd94b644ef87884e341c8f71.npz",
+        "50426650b82ac363cf5fcf21c80d15c4a5f94c00de0cdd35952a5d6bcb687999.npz",
+        "56211bf7931b86483329fdc7b8ade70a0cdb6b8512306352316eb2d9acb2c215.npz",
+        "5a76db5b18784d3d8fcd1e12b67b7fd18d13f97275bc624dac9c95a61609e463.npz"
+      ]
+    },
+    "style": [
+      "Aeroplane/Aeroplane_BW.bvh",
+      "Akimbo/Akimbo_BR.bvh",
+      "Angry/Angry_SR.bvh",
+      "ArmsAboveHead/ArmsAboveHead_FR.bvh",
+      "ArmsBehindBack/ArmsBehindBack_BR.bvh",
+      "ArmsBySide/ArmsBySide_TR1.bvh",
+      "ArmsFolded/ArmsFolded_FW.bvh",
+      "Balance/Balance_BR.bvh",
+      "BeatChest/BeatChest_SW.bvh",
+      "BentForward/BentForward_FR.bvh",
+      "BentKnees/BentKnees_TR1.bvh",
+      "BigSteps/BigSteps_SR.bvh",
+      "BouncyLeft/BouncyLeft_ID.bvh",
+      "BouncyRight/BouncyRight_BW.bvh",
+      "Cat/Cat_FW.bvh",
+      "Chicken/Chicken_FR.bvh",
+      "CrossOver/CrossOver_FW.bvh",
+      "Crouched/Crouched_TR1.bvh",
+      "CrowdAvoidance/CrowdAvoidance_BW.bvh",
+      "Depressed/Depressed_FR.bvh",
+      "Dinosaur/Dinosaur_SW.bvh",
+      "DragLeftLeg/DragLeftLeg_FR.bvh",
+      "DragRightLeg/DragRightLeg_SR.bvh",
+      "Drunk/Drunk_TR1.bvh",
+      "DuckFoot/DuckFoot_BR.bvh",
+      "Elated/Elated_ID.bvh",
+      "FairySteps/FairySteps_SW.bvh",
+      "Flapping/Flapping_TR1.bvh",
+      "FlickLegs/FlickLegs_FW.bvh",
+      "Followed/Followed_TR1.bvh",
+      "GracefulArms/GracefulArms_FR.bvh",
+      "HandsBetweenLegs/HandsBetweenLegs_BW.bvh",
+      "HandsInPockets/HandsInPockets_SR.bvh",
+      "Heavyset/Heavyset_ID.bvh",
+      "HighKnees/HighKnees_BR.bvh",
+      "InTheDark/InTheDark_BW.bvh",
+      "KarateChop/KarateChop_TR1.bvh",
+      "Kick/Kick_TR1.bvh",
+      "LawnMower/LawnMower_SW.bvh",
+      "LeanBack/LeanBack_BW.bvh",
+      "LeanLeft/LeanLeft_SR.bvh",
+      "LeanRight/LeanRight_SR.bvh",
+      "LeftHop/LeftHop_FR.bvh",
+      "LegsApart/LegsApart_FR.bvh",
+      "LimpLeft/LimpLeft_SW.bvh",
+      "LimpRight/LimpRight_FR.bvh",
+      "LookUp/LookUp_SR.bvh",
+      "Lunge/Lunge_ID.bvh",
+      "March/March_BR.bvh",
+      "Monk/Monk_ID.bvh",
+      "Morris/Morris_BW.bvh",
+      "Neutral/Neutral_SR.bvh",
+      "Old/Old_ID.bvh",
+      "OnHeels/OnHeels_FR.bvh",
+      "OnPhoneLeft/OnPhoneLeft_TR1.bvh",
+      "OnPhoneRight/OnPhoneRight_BW.bvh",
+      "OnToesBentForward/OnToesBentForward_SR.bvh",
+      "OnToesCrouched/OnToesCrouched_SW.bvh",
+      "PendulumHands/PendulumHands_SW.bvh",
+      "Penguin/Penguin_FR.bvh",
+      "PigeonToed/PigeonToed_FR.bvh",
+      "Proud/Proud_TR1.bvh",
+      "Punch/Punch_BR.bvh",
+      "Quail/Quail_SR.bvh",
+      "RaisedLeftArm/RaisedLeftArm_ID.bvh",
+      "RaisedRightArm/RaisedRightArm_BR.bvh",
+      "RightHop/RightHop_BR.bvh",
+      "Roadrunner/Roadrunner_BR.bvh",
+      "Robot/Robot_ID.bvh",
+      "Rocket/Rocket_ID.bvh",
+      "Rushed/Rushed_SR.bvh",
+      "ShieldedLeft/ShieldedLeft_ID.bvh",
+      "ShieldedRight/ShieldedRight_BW.bvh",
+      "Skip/Skip_SW.bvh",
+      "SlideFeet/SlideFeet_ID.bvh",
+      "SpinAntiClock/SpinAntiClock_TR1.bvh",
+      "SpinClock/SpinClock_SW.bvh",
+      "Star/Star_SR.bvh",
+      "StartStop/StartStop_TR1.bvh",
+      "Stiff/Stiff_ID.bvh",
+      "Strutting/Strutting_BW.bvh",
+      "Superman/Superman_BR.bvh",
+      "Swat/Swat_ID.bvh",
+      "Sweep/Sweep_BR.bvh",
+      "Swimming/Swimming_BW.bvh",
+      "SwingArmsRound/SwingArmsRound_BR.bvh",
+      "SwingShoulders/SwingShoulders_TR1.bvh",
+      "Teapot/Teapot_TR1.bvh",
+      "Tiptoe/Tiptoe_BR.bvh",
+      "TogetherStep/TogetherStep_BW.bvh",
+      "TwoFootJump/TwoFootJump_FW.bvh",
+      "WalkingStickLeft/WalkingStickLeft_FR.bvh",
+      "WalkingStickRight/WalkingStickRight_SR.bvh",
+      "Waving/Waving_SR.bvh",
+      "WhirlArms/WhirlArms_TR2.bvh",
+      "WideLegs/WideLegs_BW.bvh",
+      "WiggleHips/WiggleHips_TR1.bvh",
+      "WildArms/WildArms_FW.bvh",
+      "WildLegs/WildLegs_SW.bvh",
+      "Zombie/Zombie_SW.bvh"
+    ]
+  },
+  "probe_integrity": {
+    "amass": {
+      "probe_count": 100,
+      "training_clips": 10682,
+      "development_clips": 818,
+      "expected_ids_sha256": "5cab250baf80650cdd82a80512180728fef17b390b47230d28a16b2941c3c56c"
+    },
+    "style": {
+      "probe_count": 100,
+      "training_clips": 610,
+      "development_clips": 100,
+      "expected_ids_sha256": "d433a79a64e350d97e3d17747287af2164352434e3d4dcf62f7fd3ebb02c4ca9"
+    },
+    "partition_splits_disjoint": true,
+    "probes_in_development": true,
+    "probes_excluded_from_training": true
+  },
+  "all_epochs_exact_membership": true,
+  "all_epochs_seed_timestep_coverage": true,
+  "all_epochs_disjoint_reference_content": true,
+  "model_forward_probes_checked": 40800,
+  "epochs": [
+    {
+      "epoch": 1,
+      "amass_mse": 0.009184719889890402,
+      "style_mse": 0.008210416625370271,
+      "per_subset": {
+        "BMLmovi": 0.009027560020331293,
+        "BioMotionLab_NTroje": 0.006417338462779298,
+        "CMU": 0.005639420085935853,
+        "KIT": 0.006780089234234765,
+        "MPI_HDM05": 0.018059191646170803
+      },
+      "source": {
+        "100style": {
+          "samples": 300053,
+          "mse": 0.01668134704232216
+        },
+        "amass": {
+          "samples": 300053,
+          "mse": 0.018568921834230423
+        }
+      },
+      "amass_probes": 100,
+      "style_probes": 100,
+      "probe_integrity": {
+        "amass": {
+          "probe_count": 100,
+          "training_clips": 10682,
+          "development_clips": 818,
+          "expected_ids_sha256": "5cab250baf80650cdd82a80512180728fef17b390b47230d28a16b2941c3c56c",
+          "observed_ids_sha256": "5cab250baf80650cdd82a80512180728fef17b390b47230d28a16b2941c3c56c"
+        },
+        "style": {
+          "probe_count": 100,
+          "training_clips": 610,
+          "development_clips": 100,
+          "expected_ids_sha256": "d433a79a64e350d97e3d17747287af2164352434e3d4dcf62f7fd3ebb02c4ca9",
+          "observed_ids_sha256": "d433a79a64e350d97e3d17747287af2164352434e3d4dcf62f7fd3ebb02c4ca9"
+        },
+        "partition_splits_disjoint": true,
+        "probes_in_development": true,
+        "probes_excluded_from_training": true,
+        "exact_report_membership": true,
+        "seed_timestep_coverage": true,
+        "reference_content_disjoint": true
+      },
+      "report_sha256": {
+        "$CLUSTER_SCRATCH/runs/cross_amass_partition_v3_20261031/train/amass_development/epoch_0001.json": "5e8d649890625fc15fbc649144775a56d2f8c18f5f1f3e35a705f5878b4e9eee",
+        "$CLUSTER_SCRATCH/runs/cross_amass_partition_v3_20261031/train/development/epoch_0001.json": "f640637046130a68c84943b0904e922669900040254f9e0e402b39427985283e",
+        "$CLUSTER_SCRATCH/runs/cross_amass_partition_v3_20261031/train/source_metrics_epoch_0001.json": "acf7164db0c0a09b5f2185509a316d251981651c7a9513c774c97b4debde1deb"
+      }
+    },
+    {
+      "epoch": 2,
+      "amass_mse": 0.007267164456279715,
+      "style_mse": 0.006258636866841698,
+      "per_subset": {
+        "BMLmovi": 0.007269439016818069,
+        "BioMotionLab_NTroje": 0.005231991678010672,
+        "CMU": 0.004165826103417203,
+        "KIT": 0.005506752861401764,
+        "MPI_HDM05": 0.014161812621750869
+      },
+      "source": {
+        "100style": {
+          "samples": 300053,
+          "mse": 0.007232246454805136
+        },
+        "amass": {
+          "samples": 300053,
+          "mse": 0.009210783056914806
+        }
+      },
+      "amass_probes": 100,
+      "style_probes": 100,
+      "probe_integrity": {
+        "amass": {
+          "probe_count": 100,
+          "training_clips": 10682,
+          "development_clips": 818,
+          "expected_ids_sha256": "5cab250baf80650cdd82a80512180728fef17b390b47230d28a16b2941c3c56c",
+          "observed_ids_sha256": "5cab250baf80650cdd82a80512180728fef17b390b47230d28a16b2941c3c56c"
+        },
+        "style": {
+          "probe_count": 100,
+          "training_clips": 610,
+          "development_clips": 100,
+          "expected_ids_sha256": "d433a79a64e350d97e3d17747287af2164352434e3d4dcf62f7fd3ebb02c4ca9",
+          "observed_ids_sha256": "d433a79a64e350d97e3d17747287af2164352434e3d4dcf62f7fd3ebb02c4ca9"
+        },
+        "partition_splits_disjoint": true,
+        "probes_in_development": true,
+        "probes_excluded_from_training": true,
+        "exact_report_membership": true,
+        "seed_timestep_coverage": true,
+        "reference_content_disjoint": true
+      },
+      "report_sha256": {
+        "$CLUSTER_SCRATCH/runs/cross_amass_partition_v3_20261031/train/amass_development/epoch_0002.json": "511cd4f77b06717b3387f52cfa1b16a0f2186ac1bbc10274b0a29cf78364d4d1",
+        "$CLUSTER_SCRATCH/runs/cross_amass_partition_v3_20261031/train/development/epoch_0002.json": "0a3c15261f619f85ad33df5d8b435b9145c083bf02b82d77f4038e9f796a8393",
+        "$CLUSTER_SCRATCH/runs/cross_amass_partition_v3_20261031/train/source_metrics_epoch_0002.json": "3bf07517c38e258158785bab5128bf3213402d53ccb743e48bd1fef1ac33e7b8"
+      }
+    },
+    {
+      "epoch": 3,
+      "amass_mse": 0.006443446240446064,
+      "style_mse": 0.005366436286421959,
+      "per_subset": {
+        "BMLmovi": 0.006832657576887868,
+        "BioMotionLab_NTroje": 0.004561764876416419,
+        "CMU": 0.003676764383999398,
+        "KIT": 0.0046514837340509985,
+        "MPI_HDM05": 0.01249456063087564
+      },
+      "source": {
+        "100style": {
+          "samples": 300053,
+          "mse": 0.006078924518078566
+        },
+        "amass": {
+          "samples": 300053,
+          "mse": 0.008062456734478474
+        }
+      },
+      "amass_probes": 100,
+      "style_probes": 100,
+      "probe_integrity": {
+        "amass": {
+          "probe_count": 100,
+          "training_clips": 10682,
+          "development_clips": 818,
+          "expected_ids_sha256": "5cab250baf80650cdd82a80512180728fef17b390b47230d28a16b2941c3c56c",
+          "observed_ids_sha256": "5cab250baf80650cdd82a80512180728fef17b390b47230d28a16b2941c3c56c"
+        },
+        "style": {
+          "probe_count": 100,
+          "training_clips": 610,
+          "development_clips": 100,
+          "expected_ids_sha256": "d433a79a64e350d97e3d17747287af2164352434e3d4dcf62f7fd3ebb02c4ca9",
+          "observed_ids_sha256": "d433a79a64e350d97e3d17747287af2164352434e3d4dcf62f7fd3ebb02c4ca9"
+        },
+        "partition_splits_disjoint": true,
+        "probes_in_development": true,
+        "probes_excluded_from_training": true,
+        "exact_report_membership": true,
+        "seed_timestep_coverage": true,
+        "reference_content_disjoint": true
+      },
+      "report_sha256": {
+        "$CLUSTER_SCRATCH/runs/cross_amass_partition_v3_20261031/train/amass_development/epoch_0003.json": "7d2dc6a96f71e0aaefd9bd4bf9a207ce880a88ad20b0c4fed7fae7e7f414ed41",
+        "$CLUSTER_SCRATCH/runs/cross_amass_partition_v3_20261031/train/development/epoch_0003.json": "cac08ee3a2cf0ae76299c709c815764657e9d3867dab61c30d4b1166d91d5c90",
+        "$CLUSTER_SCRATCH/runs/cross_amass_partition_v3_20261031/train/source_metrics_epoch_0003.json": "404a3fc3aecf67886dd2599b13be8f816af189c8b9d922a37fb8f9d5be88cc1a"
+      }
+    },
+    {
+      "epoch": 4,
+      "amass_mse": 0.006185677575122099,
+      "style_mse": 0.004958410182589432,
+      "per_subset": {
+        "BMLmovi": 0.006128931773127988,
+        "BioMotionLab_NTroje": 0.004324614156212192,
+        "CMU": 0.003439832027652301,
+        "KIT": 0.004545413391315378,
+        "MPI_HDM05": 0.012489596527302638
+      },
+      "source": {
+        "100style": {
+          "samples": 300053,
+          "mse": 0.005490672774612904
+        },
+        "amass": {
+          "samples": 300053,
+          "mse": 0.007458576932549477
+        }
+      },
+      "amass_probes": 100,
+      "style_probes": 100,
+      "probe_integrity": {
+        "amass": {
+          "probe_count": 100,
+          "training_clips": 10682,
+          "development_clips": 818,
+          "expected_ids_sha256": "5cab250baf80650cdd82a80512180728fef17b390b47230d28a16b2941c3c56c",
+          "observed_ids_sha256": "5cab250baf80650cdd82a80512180728fef17b390b47230d28a16b2941c3c56c"
+        },
+        "style": {
+          "probe_count": 100,
+          "training_clips": 610,
+          "development_clips": 100,
+          "expected_ids_sha256": "d433a79a64e350d97e3d17747287af2164352434e3d4dcf62f7fd3ebb02c4ca9",
+          "observed_ids_sha256": "d433a79a64e350d97e3d17747287af2164352434e3d4dcf62f7fd3ebb02c4ca9"
+        },
+        "partition_splits_disjoint": true,
+        "probes_in_development": true,
+        "probes_excluded_from_training": true,
+        "exact_report_membership": true,
+        "seed_timestep_coverage": true,
+        "reference_content_disjoint": true
+      },
+      "report_sha256": {
+        "$CLUSTER_SCRATCH/runs/cross_amass_partition_v3_20261031/train/amass_development/epoch_0004.json": "c88fad45891319ceea1552744657494eaad30b5e4ef80abf151a9354696aa971",
+        "$CLUSTER_SCRATCH/runs/cross_amass_partition_v3_20261031/train/development/epoch_0004.json": "9ebe3f9a05f60fc254769ae234d73d4f3a1bcf4b81a3e9aeff30070dadfae0fc",
+        "$CLUSTER_SCRATCH/runs/cross_amass_partition_v3_20261031/train/source_metrics_epoch_0004.json": "454372e988333d28fc70271602ac76ac77332bba044883743c306a281b5018d1"
+      }
+    },
+    {
+      "epoch": 5,
+      "amass_mse": 0.00593371284310706,
+      "style_mse": 0.00460910387977492,
+      "per_subset": {
+        "BMLmovi": 0.006102721561910584,
+        "BioMotionLab_NTroje": 0.0041347757578478195,
+        "CMU": 0.003079819548293017,
+        "KIT": 0.004221582430182025,
+        "MPI_HDM05": 0.012129664917301853
+      },
+      "source": {
+        "100style": {
+          "samples": 300053,
+          "mse": 0.005107436329126358
+        },
+        "amass": {
+          "samples": 300053,
+          "mse": 0.007084548007696867
+        }
+      },
+      "amass_probes": 100,
+      "style_probes": 100,
+      "probe_integrity": {
+        "amass": {
+          "probe_count": 100,
+          "training_clips": 10682,
+          "development_clips": 818,
+          "expected_ids_sha256": "5cab250baf80650cdd82a80512180728fef17b390b47230d28a16b2941c3c56c",
+          "observed_ids_sha256": "5cab250baf80650cdd82a80512180728fef17b390b47230d28a16b2941c3c56c"
+        },
+        "style": {
+          "probe_count": 100,
+          "training_clips": 610,
+          "development_clips": 100,
+          "expected_ids_sha256": "d433a79a64e350d97e3d17747287af2164352434e3d4dcf62f7fd3ebb02c4ca9",
+          "observed_ids_sha256": "d433a79a64e350d97e3d17747287af2164352434e3d4dcf62f7fd3ebb02c4ca9"
+        },
+        "partition_splits_disjoint": true,
+        "probes_in_development": true,
+        "probes_excluded_from_training": true,
+        "exact_report_membership": true,
+        "seed_timestep_coverage": true,
+        "reference_content_disjoint": true
+      },
+      "report_sha256": {
+        "$CLUSTER_SCRATCH/runs/cross_amass_partition_v3_20261031/train/amass_development/epoch_0005.json": "f86201d2e21da88bec690f05276013c06c42a3c64b83ed08ab69fc282accac4d",
+        "$CLUSTER_SCRATCH/runs/cross_amass_partition_v3_20261031/train/development/epoch_0005.json": "e2ba7437dcdbf8343b09ce0890cf0161a36e0a6f5b2c615d2d6a91bc02940010",
+        "$CLUSTER_SCRATCH/runs/cross_amass_partition_v3_20261031/train/source_metrics_epoch_0005.json": "694e7a98ceab070edd702eeb829cbe052647d009c05b96a5c6f8f64d0e02d800"
+      }
+    },
+    {
+      "epoch": 6,
+      "amass_mse": 0.005776990368831321,
+      "style_mse": 0.00445001921892981,
+      "per_subset": {
+        "BMLmovi": 0.006623546403716318,
+        "BioMotionLab_NTroje": 0.0040272940939757975,
+        "CMU": 0.0031370380103908245,
+        "KIT": 0.004104282989283092,
+        "MPI_HDM05": 0.01099279034679057
+      },
+      "source": {
+        "100style": {
+          "samples": 300053,
+          "mse": 0.004823058377951384
+        },
+        "amass": {
+          "samples": 300053,
+          "mse": 0.006815189495682716
+        }
+      },
+      "amass_probes": 100,
+      "style_probes": 100,
+      "probe_integrity": {
+        "amass": {
+          "probe_count": 100,
+          "training_clips": 10682,
+          "development_clips": 818,
+          "expected_ids_sha256": "5cab250baf80650cdd82a80512180728fef17b390b47230d28a16b2941c3c56c",
+          "observed_ids_sha256": "5cab250baf80650cdd82a80512180728fef17b390b47230d28a16b2941c3c56c"
+        },
+        "style": {
+          "probe_count": 100,
+          "training_clips": 610,
+          "development_clips": 100,
+          "expected_ids_sha256": "d433a79a64e350d97e3d17747287af2164352434e3d4dcf62f7fd3ebb02c4ca9",
+          "observed_ids_sha256": "d433a79a64e350d97e3d17747287af2164352434e3d4dcf62f7fd3ebb02c4ca9"
+        },
+        "partition_splits_disjoint": true,
+        "probes_in_development": true,
+        "probes_excluded_from_training": true,
+        "exact_report_membership": true,
+        "seed_timestep_coverage": true,
+        "reference_content_disjoint": true
+      },
+      "report_sha256": {
+        "$CLUSTER_SCRATCH/runs/cross_amass_partition_v3_20261031/train/amass_development/epoch_0006.json": "29b0ea0293239f805a487cffbe9440f3709383f44a77b9ead570644986d6ad7b",
+        "$CLUSTER_SCRATCH/runs/cross_amass_partition_v3_20261031/train/development/epoch_0006.json": "73a7a91f201304daef51663b005300e577f0881d4ad786642894efdae2967280",
+        "$CLUSTER_SCRATCH/runs/cross_amass_partition_v3_20261031/train/source_metrics_epoch_0006.json": "847462505eafcde3958b47efddbb1a68448fcb60b95cc6ff2bfaa04a0a6779da"
+      }
+    },
+    {
+      "epoch": 7,
+      "amass_mse": 0.005629000092158094,
+      "style_mse": 0.004154431911883876,
+      "per_subset": {
+        "BMLmovi": 0.006053545314352959,
+        "BioMotionLab_NTroje": 0.0038636687269899992,
+        "CMU": 0.003065522814722499,
+        "KIT": 0.003924314704636345,
+        "MPI_HDM05": 0.011237948900088668
+      },
+      "source": {
+        "100style": {
+          "samples": 300053,
+          "mse": 0.0046003395691514015
+        },
+        "amass": {
+          "samples": 300053,
+          "mse": 0.006602233275771141
+        }
+      },
+      "amass_probes": 100,
+      "style_probes": 100,
+      "probe_integrity": {
+        "amass": {
+          "probe_count": 100,
+          "training_clips": 10682,
+          "development_clips": 818,
+          "expected_ids_sha256": "5cab250baf80650cdd82a80512180728fef17b390b47230d28a16b2941c3c56c",
+          "observed_ids_sha256": "5cab250baf80650cdd82a80512180728fef17b390b47230d28a16b2941c3c56c"
+        },
+        "style": {
+          "probe_count": 100,
+          "training_clips": 610,
+          "development_clips": 100,
+          "expected_ids_sha256": "d433a79a64e350d97e3d17747287af2164352434e3d4dcf62f7fd3ebb02c4ca9",
+          "observed_ids_sha256": "d433a79a64e350d97e3d17747287af2164352434e3d4dcf62f7fd3ebb02c4ca9"
+        },
+        "partition_splits_disjoint": true,
+        "probes_in_development": true,
+        "probes_excluded_from_training": true,
+        "exact_report_membership": true,
+        "seed_timestep_coverage": true,
+        "reference_content_disjoint": true
+      },
+      "report_sha256": {
+        "$CLUSTER_SCRATCH/runs/cross_amass_partition_v3_20261031/train/amass_development/epoch_0007.json": "9ad5707a63dbcb6f843a8ca9b2dbd3c633e5500187f2ebebfc3c408a40daa4ec",
+        "$CLUSTER_SCRATCH/runs/cross_amass_partition_v3_20261031/train/development/epoch_0007.json": "4afea282bd1c6d6d67b20edc1c30ca986689ee7452f3648fd077d49f392e79aa",
+        "$CLUSTER_SCRATCH/runs/cross_amass_partition_v3_20261031/train/source_metrics_epoch_0007.json": "113f99af572699c738cc0fd5b70213fe5bf8ce86e760d41cfc1a466e658db994"
+      }
+    },
+    {
+      "epoch": 8,
+      "amass_mse": 0.00536361886523082,
+      "style_mse": 0.0040801988961175085,
+      "per_subset": {
+        "BMLmovi": 0.00560033242800273,
+        "BioMotionLab_NTroje": 0.003487999569915701,
+        "CMU": 0.0029886244105000515,
+        "KIT": 0.0038892883399967103,
+        "MPI_HDM05": 0.010851849577738904
+      },
+      "source": {
+        "100style": {
+          "samples": 300053,
+          "mse": 0.004425988532602787
+        },
+        "amass": {
+          "samples": 300053,
+          "mse": 0.00642992602661252
+        }
+      },
+      "amass_probes": 100,
+      "style_probes": 100,
+      "probe_integrity": {
+        "amass": {
+          "probe_count": 100,
+          "training_clips": 10682,
+          "development_clips": 818,
+          "expected_ids_sha256": "5cab250baf80650cdd82a80512180728fef17b390b47230d28a16b2941c3c56c",
+          "observed_ids_sha256": "5cab250baf80650cdd82a80512180728fef17b390b47230d28a16b2941c3c56c"
+        },
+        "style": {
+          "probe_count": 100,
+          "training_clips": 610,
+          "development_clips": 100,
+          "expected_ids_sha256": "d433a79a64e350d97e3d17747287af2164352434e3d4dcf62f7fd3ebb02c4ca9",
+          "observed_ids_sha256": "d433a79a64e350d97e3d17747287af2164352434e3d4dcf62f7fd3ebb02c4ca9"
+        },
+        "partition_splits_disjoint": true,
+        "probes_in_development": true,
+        "probes_excluded_from_training": true,
+        "exact_report_membership": true,
+        "seed_timestep_coverage": true,
+        "reference_content_disjoint": true
+      },
+      "report_sha256": {
+        "$CLUSTER_SCRATCH/runs/cross_amass_partition_v3_20261031/train/amass_development/epoch_0008.json": "37f42d1dc82aee7c70fc87019ddd18ad83f32ea8d6b43f793d40f5302e825a77",
+        "$CLUSTER_SCRATCH/runs/cross_amass_partition_v3_20261031/train/development/epoch_0008.json": "abb03bfd66bd99078ecdceeb91d0bea9dbd89b590541a06e15ec9ead25c25c06",
+        "$CLUSTER_SCRATCH/runs/cross_amass_partition_v3_20261031/train/source_metrics_epoch_0008.json": "8eb3caa3511b686358b700086f01c081791ffe0b46644caeda747635a7adb2c8"
+      }
+    },
+    {
+      "epoch": 9,
+      "amass_mse": 0.005650364418761456,
+      "style_mse": 0.003997361507936148,
+      "per_subset": {
+        "BMLmovi": 0.006314166553784162,
+        "BioMotionLab_NTroje": 0.0034839162799471524,
+        "CMU": 0.0032087019008031348,
+        "KIT": 0.0038695954492141025,
+        "MPI_HDM05": 0.011375441910058726
+      },
+      "source": {
+        "100style": {
+          "samples": 300053,
+          "mse": 0.004287474788725376
+        },
+        "amass": {
+          "samples": 300053,
+          "mse": 0.006305971648544073
+        }
+      },
+      "amass_probes": 100,
+      "style_probes": 100,
+      "probe_integrity": {
+        "amass": {
+          "probe_count": 100,
+          "training_clips": 10682,
+          "development_clips": 818,
+          "expected_ids_sha256": "5cab250baf80650cdd82a80512180728fef17b390b47230d28a16b2941c3c56c",
+          "observed_ids_sha256": "5cab250baf80650cdd82a80512180728fef17b390b47230d28a16b2941c3c56c"
+        },
+        "style": {
+          "probe_count": 100,
+          "training_clips": 610,
+          "development_clips": 100,
+          "expected_ids_sha256": "d433a79a64e350d97e3d17747287af2164352434e3d4dcf62f7fd3ebb02c4ca9",
+          "observed_ids_sha256": "d433a79a64e350d97e3d17747287af2164352434e3d4dcf62f7fd3ebb02c4ca9"
+        },
+        "partition_splits_disjoint": true,
+        "probes_in_development": true,
+        "probes_excluded_from_training": true,
+        "exact_report_membership": true,
+        "seed_timestep_coverage": true,
+        "reference_content_disjoint": true
+      },
+      "report_sha256": {
+        "$CLUSTER_SCRATCH/runs/cross_amass_partition_v3_20261031/train/amass_development/epoch_0009.json": "1014ed5fc40e76634ee1d8c25d231f182f3a2d025c0df479a49435e9527d04b2",
+        "$CLUSTER_SCRATCH/runs/cross_amass_partition_v3_20261031/train/development/epoch_0009.json": "3f8d9c87772aff18d73d7365bf059a88105867f8b90291818dba3862f8f5765d",
+        "$CLUSTER_SCRATCH/runs/cross_amass_partition_v3_20261031/train/source_metrics_epoch_0009.json": "34eeec0da74e4551fe78b04adc2af1ca1644ca4b45ba1c5ed938e3a64cdce296"
+      }
+    },
+    {
+      "epoch": 10,
+      "amass_mse": 0.005338384279311867,
+      "style_mse": 0.00390146098266996,
+      "per_subset": {
+        "BMLmovi": 0.00605235252296552,
+        "BioMotionLab_NTroje": 0.0034977212737430817,
+        "CMU": 0.003092337365887943,
+        "KIT": 0.0038746015063225057,
+        "MPI_HDM05": 0.010174908727640286
+      },
+      "source": {
+        "100style": {
+          "samples": 300053,
+          "mse": 0.004164053592830896
+        },
+        "amass": {
+          "samples": 300053,
+          "mse": 0.0061504109762609005
+        }
+      },
+      "amass_probes": 100,
+      "style_probes": 100,
+      "probe_integrity": {
+        "amass": {
+          "probe_count": 100,
+          "training_clips": 10682,
+          "development_clips": 818,
+          "expected_ids_sha256": "5cab250baf80650cdd82a80512180728fef17b390b47230d28a16b2941c3c56c",
+          "observed_ids_sha256": "5cab250baf80650cdd82a80512180728fef17b390b47230d28a16b2941c3c56c"
+        },
+        "style": {
+          "probe_count": 100,
+          "training_clips": 610,
+          "development_clips": 100,
+          "expected_ids_sha256": "d433a79a64e350d97e3d17747287af2164352434e3d4dcf62f7fd3ebb02c4ca9",
+          "observed_ids_sha256": "d433a79a64e350d97e3d17747287af2164352434e3d4dcf62f7fd3ebb02c4ca9"
+        },
+        "partition_splits_disjoint": true,
+        "probes_in_development": true,
+        "probes_excluded_from_training": true,
+        "exact_report_membership": true,
+        "seed_timestep_coverage": true,
+        "reference_content_disjoint": true
+      },
+      "report_sha256": {
+        "$CLUSTER_SCRATCH/runs/cross_amass_partition_v3_20261031/train/amass_development/epoch_0010.json": "4963d7481d3fb8177e3558358f0d6cc3c7502f0431b7ce5dcbdaf08d6da8d504",
+        "$CLUSTER_SCRATCH/runs/cross_amass_partition_v3_20261031/train/development/epoch_0010.json": "01ba18c69ed2adbcbaec8df1084e8f744c0bf5e950043ee916aae33c8b53a033",
+        "$CLUSTER_SCRATCH/runs/cross_amass_partition_v3_20261031/train/source_metrics_epoch_0010.json": "32157146307d49391859b3e3672f0cf147fe17bdb6c9c5f172def3d7f36397db"
+      }
+    },
+    {
+      "epoch": 11,
+      "amass_mse": 0.00526829782713321,
+      "style_mse": 0.003834307758224895,
+      "per_subset": {
+        "BMLmovi": 0.005761481283116154,
+        "BioMotionLab_NTroje": 0.0035079225483059416,
+        "CMU": 0.002859097734472016,
+        "KIT": 0.003666983925359091,
+        "MPI_HDM05": 0.01054600364441285
+      },
+      "source": {
+        "100style": {
+          "samples": 300053,
+          "mse": 0.004070741590112448
+        },
+        "amass": {
+          "samples": 300053,
+          "mse": 0.006068048533052206
+        }
+      },
+      "amass_probes": 100,
+      "style_probes": 100,
+      "probe_integrity": {
+        "amass": {
+          "probe_count": 100,
+          "training_clips": 10682,
+          "development_clips": 818,
+          "expected_ids_sha256": "5cab250baf80650cdd82a80512180728fef17b390b47230d28a16b2941c3c56c",
+          "observed_ids_sha256": "5cab250baf80650cdd82a80512180728fef17b390b47230d28a16b2941c3c56c"
+        },
+        "style": {
+          "probe_count": 100,
+          "training_clips": 610,
+          "development_clips": 100,
+          "expected_ids_sha256": "d433a79a64e350d97e3d17747287af2164352434e3d4dcf62f7fd3ebb02c4ca9",
+          "observed_ids_sha256": "d433a79a64e350d97e3d17747287af2164352434e3d4dcf62f7fd3ebb02c4ca9"
+        },
+        "partition_splits_disjoint": true,
+        "probes_in_development": true,
+        "probes_excluded_from_training": true,
+        "exact_report_membership": true,
+        "seed_timestep_coverage": true,
+        "reference_content_disjoint": true
+      },
+      "report_sha256": {
+        "$REMOTE_REPO/runs/partition_v3_resume_e11_20_20261101/train/amass_development/epoch_0011.json": "fc14cf03c4920513103814e6d0ed4f89aad6c8a16099a166db4cdea66685950a",
+        "$REMOTE_REPO/runs/partition_v3_resume_e11_20_20261101/train/development/epoch_0011.json": "2145ea5ea0224668547a7dace7e877af68e13518399761e41ca24348432ae4b1",
+        "$REMOTE_REPO/runs/partition_v3_resume_e11_20_20261101/train/source_metrics_epoch_0011.json": "cf04f446bbf060182b43ed2c1b8d2f1d137cb5f723c7b3f1b9c38d443045110a"
+      }
+    },
+    {
+      "epoch": 12,
+      "amass_mse": 0.005233337523750379,
+      "style_mse": 0.00374253217545629,
+      "per_subset": {
+        "BMLmovi": 0.005924879232770764,
+        "BioMotionLab_NTroje": 0.00332949330622796,
+        "CMU": 0.0029034134709945646,
+        "KIT": 0.003668920700147282,
+        "MPI_HDM05": 0.010339980908611324
+      },
+      "source": {
+        "100style": {
+          "samples": 300053,
+          "mse": 0.003977655433118343
+        },
+        "amass": {
+          "samples": 300053,
+          "mse": 0.005955653265118599
+        }
+      },
+      "amass_probes": 100,
+      "style_probes": 100,
+      "probe_integrity": {
+        "amass": {
+          "probe_count": 100,
+          "training_clips": 10682,
+          "development_clips": 818,
+          "expected_ids_sha256": "5cab250baf80650cdd82a80512180728fef17b390b47230d28a16b2941c3c56c",
+          "observed_ids_sha256": "5cab250baf80650cdd82a80512180728fef17b390b47230d28a16b2941c3c56c"
+        },
+        "style": {
+          "probe_count": 100,
+          "training_clips": 610,
+          "development_clips": 100,
+          "expected_ids_sha256": "d433a79a64e350d97e3d17747287af2164352434e3d4dcf62f7fd3ebb02c4ca9",
+          "observed_ids_sha256": "d433a79a64e350d97e3d17747287af2164352434e3d4dcf62f7fd3ebb02c4ca9"
+        },
+        "partition_splits_disjoint": true,
+        "probes_in_development": true,
+        "probes_excluded_from_training": true,
+        "exact_report_membership": true,
+        "seed_timestep_coverage": true,
+        "reference_content_disjoint": true
+      },
+      "report_sha256": {
+        "$REMOTE_REPO/runs/partition_v3_resume_e11_20_20261101/train/amass_development/epoch_0012.json": "d15d3fdb54da2779e853ff3b21696296fb948c97977bcc2e89a1203edd06f79d",
+        "$REMOTE_REPO/runs/partition_v3_resume_e11_20_20261101/train/development/epoch_0012.json": "e2e4cb23163601eb12726a8cd6dcca7b262cc150f694719a90eb2450cd0da3ec",
+        "$REMOTE_REPO/runs/partition_v3_resume_e11_20_20261101/train/source_metrics_epoch_0012.json": "48c6802ea3aeda7f2be79e9ee2af4bfb9aabeea7957c521ca4c2354506805627"
+      }
+    },
+    {
+      "epoch": 13,
+      "amass_mse": 0.00510537256464886,
+      "style_mse": 0.003643037841102341,
+      "per_subset": {
+        "BMLmovi": 0.005298676509119105,
+        "BioMotionLab_NTroje": 0.003272500186722027,
+        "CMU": 0.0029321820911718532,
+        "KIT": 0.0037194684100541053,
+        "MPI_HDM05": 0.01030403562617721
+      },
+      "source": {
+        "100style": {
+          "samples": 300053,
+          "mse": 0.0038997249212116003
+        },
+        "amass": {
+          "samples": 300053,
+          "mse": 0.005926044192165136
+        }
+      },
+      "amass_probes": 100,
+      "style_probes": 100,
+      "probe_integrity": {
+        "amass": {
+          "probe_count": 100,
+          "training_clips": 10682,
+          "development_clips": 818,
+          "expected_ids_sha256": "5cab250baf80650cdd82a80512180728fef17b390b47230d28a16b2941c3c56c",
+          "observed_ids_sha256": "5cab250baf80650cdd82a80512180728fef17b390b47230d28a16b2941c3c56c"
+        },
+        "style": {
+          "probe_count": 100,
+          "training_clips": 610,
+          "development_clips": 100,
+          "expected_ids_sha256": "d433a79a64e350d97e3d17747287af2164352434e3d4dcf62f7fd3ebb02c4ca9",
+          "observed_ids_sha256": "d433a79a64e350d97e3d17747287af2164352434e3d4dcf62f7fd3ebb02c4ca9"
+        },
+        "partition_splits_disjoint": true,
+        "probes_in_development": true,
+        "probes_excluded_from_training": true,
+        "exact_report_membership": true,
+        "seed_timestep_coverage": true,
+        "reference_content_disjoint": true
+      },
+      "report_sha256": {
+        "$REMOTE_REPO/runs/partition_v3_resume_e11_20_20261101/train/amass_development/epoch_0013.json": "89ecc395b09d3e3b86b9b32be6d12a2fb987a803a3968769a23bad68cd2cd3fa",
+        "$REMOTE_REPO/runs/partition_v3_resume_e11_20_20261101/train/development/epoch_0013.json": "e96dc6234295a9ba8d84a28c512f9dbd3bb7218fd595b60e805f1ab1c4ded2cf",
+        "$REMOTE_REPO/runs/partition_v3_resume_e11_20_20261101/train/source_metrics_epoch_0013.json": "a5571b6a8800bb552ab051b6e5b99a3fa1eb6269efa43ba72bc3a889da76df9c"
+      }
+    },
+    {
+      "epoch": 14,
+      "amass_mse": 0.00528031742622261,
+      "style_mse": 0.0035972614322963637,
+      "per_subset": {
+        "BMLmovi": 0.005666630278574303,
+        "BioMotionLab_NTroje": 0.0032346088519261684,
+        "CMU": 0.0029637368857947876,
+        "KIT": 0.0037798003268108005,
+        "MPI_HDM05": 0.010756810788006988
+      },
+      "source": {
+        "100style": {
+          "samples": 300053,
+          "mse": 0.0038484742399305105
+        },
+        "amass": {
+          "samples": 300053,
+          "mse": 0.005838875658810139
+        }
+      },
+      "amass_probes": 100,
+      "style_probes": 100,
+      "probe_integrity": {
+        "amass": {
+          "probe_count": 100,
+          "training_clips": 10682,
+          "development_clips": 818,
+          "expected_ids_sha256": "5cab250baf80650cdd82a80512180728fef17b390b47230d28a16b2941c3c56c",
+          "observed_ids_sha256": "5cab250baf80650cdd82a80512180728fef17b390b47230d28a16b2941c3c56c"
+        },
+        "style": {
+          "probe_count": 100,
+          "training_clips": 610,
+          "development_clips": 100,
+          "expected_ids_sha256": "d433a79a64e350d97e3d17747287af2164352434e3d4dcf62f7fd3ebb02c4ca9",
+          "observed_ids_sha256": "d433a79a64e350d97e3d17747287af2164352434e3d4dcf62f7fd3ebb02c4ca9"
+        },
+        "partition_splits_disjoint": true,
+        "probes_in_development": true,
+        "probes_excluded_from_training": true,
+        "exact_report_membership": true,
+        "seed_timestep_coverage": true,
+        "reference_content_disjoint": true
+      },
+      "report_sha256": {
+        "$REMOTE_REPO/runs/partition_v3_resume_e11_20_20261101/train/amass_development/epoch_0014.json": "7b735072458e2ac0da9b6de9b6f2fc52f7a676e71aaf0995855abbad323c4c35",
+        "$REMOTE_REPO/runs/partition_v3_resume_e11_20_20261101/train/development/epoch_0014.json": "dccf116d06d10ff2f152bf7f1e91522fd8c63492de136bdb554d87d669fe83e5",
+        "$REMOTE_REPO/runs/partition_v3_resume_e11_20_20261101/train/source_metrics_epoch_0014.json": "20c7c6d8968cfe77d1c0dbe487d559c350678774b9b8fe78c5624466981c6723"
+      }
+    },
+    {
+      "epoch": 15,
+      "amass_mse": 0.004970509962004144,
+      "style_mse": 0.003487264394716476,
+      "per_subset": {
+        "BMLmovi": 0.00513358977768803,
+        "BioMotionLab_NTroje": 0.0031572997322655283,
+        "CMU": 0.002635153694427572,
+        "KIT": 0.0038502845665789208,
+        "MPI_HDM05": 0.010076222039060667
+      },
+      "source": {
+        "100style": {
+          "samples": 300053,
+          "mse": 0.0037875415291637182
+        },
+        "amass": {
+          "samples": 300053,
+          "mse": 0.0057741208001971245
+        }
+      },
+      "amass_probes": 100,
+      "style_probes": 100,
+      "probe_integrity": {
+        "amass": {
+          "probe_count": 100,
+          "training_clips": 10682,
+          "development_clips": 818,
+          "expected_ids_sha256": "5cab250baf80650cdd82a80512180728fef17b390b47230d28a16b2941c3c56c",
+          "observed_ids_sha256": "5cab250baf80650cdd82a80512180728fef17b390b47230d28a16b2941c3c56c"
+        },
+        "style": {
+          "probe_count": 100,
+          "training_clips": 610,
+          "development_clips": 100,
+          "expected_ids_sha256": "d433a79a64e350d97e3d17747287af2164352434e3d4dcf62f7fd3ebb02c4ca9",
+          "observed_ids_sha256": "d433a79a64e350d97e3d17747287af2164352434e3d4dcf62f7fd3ebb02c4ca9"
+        },
+        "partition_splits_disjoint": true,
+        "probes_in_development": true,
+        "probes_excluded_from_training": true,
+        "exact_report_membership": true,
+        "seed_timestep_coverage": true,
+        "reference_content_disjoint": true
+      },
+      "report_sha256": {
+        "$REMOTE_REPO/runs/partition_v3_resume_e11_20_20261101/train/amass_development/epoch_0015.json": "63121be30390db15def16a4158f309e92ccdedd73570e96308342a31a117395d",
+        "$REMOTE_REPO/runs/partition_v3_resume_e11_20_20261101/train/development/epoch_0015.json": "262d93871d07b26acbe66926e9f3351b9fdf1bfac45e3ae40644a21d13c28c8b",
+        "$REMOTE_REPO/runs/partition_v3_resume_e11_20_20261101/train/source_metrics_epoch_0015.json": "1370bbca83d094d9ff517676a909ba3bf25e5a250fd60af3f65a0397502b433e"
+      }
+    },
+    {
+      "epoch": 16,
+      "amass_mse": 0.004926717771522817,
+      "style_mse": 0.0035138169403217036,
+      "per_subset": {
+        "BMLmovi": 0.005325837444979697,
+        "BioMotionLab_NTroje": 0.0030266497960838024,
+        "CMU": 0.0026894434031419223,
+        "KIT": 0.0036876167127047666,
+        "MPI_HDM05": 0.009904041500703897
+      },
+      "source": {
+        "100style": {
+          "samples": 300053,
+          "mse": 0.0037326663732528687
+        },
+        "amass": {
+          "samples": 300053,
+          "mse": 0.005710006225854158
+        }
+      },
+      "amass_probes": 100,
+      "style_probes": 100,
+      "probe_integrity": {
+        "amass": {
+          "probe_count": 100,
+          "training_clips": 10682,
+          "development_clips": 818,
+          "expected_ids_sha256": "5cab250baf80650cdd82a80512180728fef17b390b47230d28a16b2941c3c56c",
+          "observed_ids_sha256": "5cab250baf80650cdd82a80512180728fef17b390b47230d28a16b2941c3c56c"
+        },
+        "style": {
+          "probe_count": 100,
+          "training_clips": 610,
+          "development_clips": 100,
+          "expected_ids_sha256": "d433a79a64e350d97e3d17747287af2164352434e3d4dcf62f7fd3ebb02c4ca9",
+          "observed_ids_sha256": "d433a79a64e350d97e3d17747287af2164352434e3d4dcf62f7fd3ebb02c4ca9"
+        },
+        "partition_splits_disjoint": true,
+        "probes_in_development": true,
+        "probes_excluded_from_training": true,
+        "exact_report_membership": true,
+        "seed_timestep_coverage": true,
+        "reference_content_disjoint": true
+      },
+      "report_sha256": {
+        "$REMOTE_REPO/runs/partition_v3_resume_e11_20_20261101/train/amass_development/epoch_0016.json": "caf977ec9ed018c20dabf8f93a4c4b7e8470338980990b00a02e504cc552a6b6",
+        "$REMOTE_REPO/runs/partition_v3_resume_e11_20_20261101/train/development/epoch_0016.json": "c0863a9c6eb062a5851ca24c65507fcf13e664f41ff33ab505866f71baf06e79",
+        "$REMOTE_REPO/runs/partition_v3_resume_e11_20_20261101/train/source_metrics_epoch_0016.json": "cb45e8de4278849869b8f86c01b14944a11aa66cb6e1de6aef6555b7af7f7827"
+      }
+    },
+    {
+      "epoch": 17,
+      "amass_mse": 0.004777518983028131,
+      "style_mse": 0.0034553898974263573,
+      "per_subset": {
+        "BMLmovi": 0.004803346875996794,
+        "BioMotionLab_NTroje": 0.0030142403920763172,
+        "CMU": 0.002628535629264661,
+        "KIT": 0.0036900855167914413,
+        "MPI_HDM05": 0.009751386501011438
+      },
+      "source": {
+        "100style": {
+          "samples": 300053,
+          "mse": 0.0036863943096250296
+        },
+        "amass": {
+          "samples": 300053,
+          "mse": 0.005648350343108177
+        }
+      },
+      "amass_probes": 100,
+      "style_probes": 100,
+      "probe_integrity": {
+        "amass": {
+          "probe_count": 100,
+          "training_clips": 10682,
+          "development_clips": 818,
+          "expected_ids_sha256": "5cab250baf80650cdd82a80512180728fef17b390b47230d28a16b2941c3c56c",
+          "observed_ids_sha256": "5cab250baf80650cdd82a80512180728fef17b390b47230d28a16b2941c3c56c"
+        },
+        "style": {
+          "probe_count": 100,
+          "training_clips": 610,
+          "development_clips": 100,
+          "expected_ids_sha256": "d433a79a64e350d97e3d17747287af2164352434e3d4dcf62f7fd3ebb02c4ca9",
+          "observed_ids_sha256": "d433a79a64e350d97e3d17747287af2164352434e3d4dcf62f7fd3ebb02c4ca9"
+        },
+        "partition_splits_disjoint": true,
+        "probes_in_development": true,
+        "probes_excluded_from_training": true,
+        "exact_report_membership": true,
+        "seed_timestep_coverage": true,
+        "reference_content_disjoint": true
+      },
+      "report_sha256": {
+        "$REMOTE_REPO/runs/partition_v3_resume_e11_20_20261101/train/amass_development/epoch_0017.json": "ad8cbf5c0873f66190eab336095dcc30ca72fa66de56359c3c0e122bb78656e9",
+        "$REMOTE_REPO/runs/partition_v3_resume_e11_20_20261101/train/development/epoch_0017.json": "bb9383c12bf4367929f7c52dfcc67115badfe0cec841efb9c68bdeaa6226c168",
+        "$REMOTE_REPO/runs/partition_v3_resume_e11_20_20261101/train/source_metrics_epoch_0017.json": "18df1d5a6bf2175e142afe203f3435c4f3a06c719deb12abc6a94984f2ffca7c"
+      }
+    },
+    {
+      "epoch": 18,
+      "amass_mse": 0.004847210968873696,
+      "style_mse": 0.0034653384307239323,
+      "per_subset": {
+        "BMLmovi": 0.005143568638595752,
+        "BioMotionLab_NTroje": 0.0031069455275428482,
+        "CMU": 0.002817958881496452,
+        "KIT": 0.003507193078257842,
+        "MPI_HDM05": 0.009660388718475587
+      },
+      "source": {
+        "100style": {
+          "samples": 300053,
+          "mse": 0.003634810447692871
+        },
+        "amass": {
+          "samples": 300053,
+          "mse": 0.005619577132165432
+        }
+      },
+      "amass_probes": 100,
+      "style_probes": 100,
+      "probe_integrity": {
+        "amass": {
+          "probe_count": 100,
+          "training_clips": 10682,
+          "development_clips": 818,
+          "expected_ids_sha256": "5cab250baf80650cdd82a80512180728fef17b390b47230d28a16b2941c3c56c",
+          "observed_ids_sha256": "5cab250baf80650cdd82a80512180728fef17b390b47230d28a16b2941c3c56c"
+        },
+        "style": {
+          "probe_count": 100,
+          "training_clips": 610,
+          "development_clips": 100,
+          "expected_ids_sha256": "d433a79a64e350d97e3d17747287af2164352434e3d4dcf62f7fd3ebb02c4ca9",
+          "observed_ids_sha256": "d433a79a64e350d97e3d17747287af2164352434e3d4dcf62f7fd3ebb02c4ca9"
+        },
+        "partition_splits_disjoint": true,
+        "probes_in_development": true,
+        "probes_excluded_from_training": true,
+        "exact_report_membership": true,
+        "seed_timestep_coverage": true,
+        "reference_content_disjoint": true
+      },
+      "report_sha256": {
+        "$REMOTE_REPO/runs/partition_v3_resume_e11_20_20261101/train/amass_development/epoch_0018.json": "8872eb41fac0533957627b5bec85fe604f10b4013cd93f9a638723122a8d6d1b",
+        "$REMOTE_REPO/runs/partition_v3_resume_e11_20_20261101/train/development/epoch_0018.json": "cb08c335aa03259c5f85d675a2f8d713b5d2cc4e2a795fca14d943de294f16e3",
+        "$REMOTE_REPO/runs/partition_v3_resume_e11_20_20261101/train/source_metrics_epoch_0018.json": "d2b40e5e28b4f15452c8985c7d8bfe611cf5a791b2cf08f4de200b70061d29df"
+      }
+    },
+    {
+      "epoch": 19,
+      "amass_mse": 0.004853955461803708,
+      "style_mse": 0.0034368241488482456,
+      "per_subset": {
+        "BMLmovi": 0.0049387311009923,
+        "BioMotionLab_NTroje": 0.0031405526940943675,
+        "CMU": 0.002569940829926054,
+        "KIT": 0.0036107729349168947,
+        "MPI_HDM05": 0.010009779749088921
+      },
+      "source": {
+        "100style": {
+          "samples": 300053,
+          "mse": 0.003603803925216198
+        },
+        "amass": {
+          "samples": 300053,
+          "mse": 0.00558612123131752
+        }
+      },
+      "amass_probes": 100,
+      "style_probes": 100,
+      "probe_integrity": {
+        "amass": {
+          "probe_count": 100,
+          "training_clips": 10682,
+          "development_clips": 818,
+          "expected_ids_sha256": "5cab250baf80650cdd82a80512180728fef17b390b47230d28a16b2941c3c56c",
+          "observed_ids_sha256": "5cab250baf80650cdd82a80512180728fef17b390b47230d28a16b2941c3c56c"
+        },
+        "style": {
+          "probe_count": 100,
+          "training_clips": 610,
+          "development_clips": 100,
+          "expected_ids_sha256": "d433a79a64e350d97e3d17747287af2164352434e3d4dcf62f7fd3ebb02c4ca9",
+          "observed_ids_sha256": "d433a79a64e350d97e3d17747287af2164352434e3d4dcf62f7fd3ebb02c4ca9"
+        },
+        "partition_splits_disjoint": true,
+        "probes_in_development": true,
+        "probes_excluded_from_training": true,
+        "exact_report_membership": true,
+        "seed_timestep_coverage": true,
+        "reference_content_disjoint": true
+      },
+      "report_sha256": {
+        "$REMOTE_REPO/runs/partition_v3_resume_e11_20_20261101/train/amass_development/epoch_0019.json": "80259e0cbbdb2b8ab056442c0b03413ed7b3e3c48730ff50e90374ed7398af3b",
+        "$REMOTE_REPO/runs/partition_v3_resume_e11_20_20261101/train/development/epoch_0019.json": "561b41f2b68f8bbcd9f1b56a9534761160288b5f22244e90140081a98b267ba6",
+        "$REMOTE_REPO/runs/partition_v3_resume_e11_20_20261101/train/source_metrics_epoch_0019.json": "499bb1b51367b60d37783eb3bb94fa9be70e898147f63e71a93c944bc7913418"
+      }
+    },
+    {
+      "epoch": 20,
+      "amass_mse": 0.004700085625881911,
+      "style_mse": 0.003369592413655482,
+      "per_subset": {
+        "BMLmovi": 0.004793616716051474,
+        "BioMotionLab_NTroje": 0.003021693641494494,
+        "CMU": 0.0027204564339626813,
+        "KIT": 0.0035471760449581778,
+        "MPI_HDM05": 0.009417485292942729
+      },
+      "source": {
+        "100style": {
+          "samples": 300053,
+          "mse": 0.0035688544157892466
+        },
+        "amass": {
+          "samples": 300053,
+          "mse": 0.0055224294774234295
+        }
+      },
+      "amass_probes": 100,
+      "style_probes": 100,
+      "probe_integrity": {
+        "amass": {
+          "probe_count": 100,
+          "training_clips": 10682,
+          "development_clips": 818,
+          "expected_ids_sha256": "5cab250baf80650cdd82a80512180728fef17b390b47230d28a16b2941c3c56c",
+          "observed_ids_sha256": "5cab250baf80650cdd82a80512180728fef17b390b47230d28a16b2941c3c56c"
+        },
+        "style": {
+          "probe_count": 100,
+          "training_clips": 610,
+          "development_clips": 100,
+          "expected_ids_sha256": "d433a79a64e350d97e3d17747287af2164352434e3d4dcf62f7fd3ebb02c4ca9",
+          "observed_ids_sha256": "d433a79a64e350d97e3d17747287af2164352434e3d4dcf62f7fd3ebb02c4ca9"
+        },
+        "partition_splits_disjoint": true,
+        "probes_in_development": true,
+        "probes_excluded_from_training": true,
+        "exact_report_membership": true,
+        "seed_timestep_coverage": true,
+        "reference_content_disjoint": true
+      },
+      "report_sha256": {
+        "$REMOTE_REPO/runs/partition_v3_resume_e11_20_20261101/train/amass_development/epoch_0020.json": "8490122bf792a624c24a9210d52947831e8b69b71188b5cd27d58f73def1a0bd",
+        "$REMOTE_REPO/runs/partition_v3_resume_e11_20_20261101/train/development/epoch_0020.json": "a6f52516f89017a02066a74863740f01b3dd032fa7203f7265c1052aaee23144",
+        "$REMOTE_REPO/runs/partition_v3_resume_e11_20_20261101/train/source_metrics_epoch_0020.json": "69ac87db5ce5e917327e6b26f05f3f34bab91fab5985ccf0470d2a89551e806e"
+      }
+    },
+    {
+      "epoch": 21,
+      "amass_mse": 0.0048326971559436065,
+      "style_mse": 0.0032657147329155124,
+      "per_subset": {
+        "BMLmovi": 0.0053772156927152535,
+        "BioMotionLab_NTroje": 0.0029739861565758474,
+        "CMU": 0.002651242321007885,
+        "KIT": 0.00364014587685233,
+        "MPI_HDM05": 0.009520895732566714
+      },
+      "source": {
+        "100style": {
+          "samples": 300053,
+          "mse": 0.00353701482526958
+        },
+        "amass": {
+          "samples": 300053,
+          "mse": 0.00551046896725893
+        }
+      },
+      "amass_probes": 100,
+      "style_probes": 100,
+      "probe_integrity": {
+        "amass": {
+          "probe_count": 100,
+          "training_clips": 10682,
+          "development_clips": 818,
+          "expected_ids_sha256": "5cab250baf80650cdd82a80512180728fef17b390b47230d28a16b2941c3c56c",
+          "observed_ids_sha256": "5cab250baf80650cdd82a80512180728fef17b390b47230d28a16b2941c3c56c"
+        },
+        "style": {
+          "probe_count": 100,
+          "training_clips": 610,
+          "development_clips": 100,
+          "expected_ids_sha256": "d433a79a64e350d97e3d17747287af2164352434e3d4dcf62f7fd3ebb02c4ca9",
+          "observed_ids_sha256": "d433a79a64e350d97e3d17747287af2164352434e3d4dcf62f7fd3ebb02c4ca9"
+        },
+        "partition_splits_disjoint": true,
+        "probes_in_development": true,
+        "probes_excluded_from_training": true,
+        "exact_report_membership": true,
+        "seed_timestep_coverage": true,
+        "reference_content_disjoint": true
+      },
+      "report_sha256": {
+        "$REMOTE_REPO/runs/partition_v3_resume_e11_20_20261101/train/amass_development/epoch_0021.json": "ac5387f7816d004b99f8f02f17a53143014c8642e291a908f9a7c7f49f2e8168",
+        "$REMOTE_REPO/runs/partition_v3_resume_e11_20_20261101/train/development/epoch_0021.json": "e05fcdf73c9ee7896add081fc2f9ef3f937a125ef813a3601fceaf6319cce48f",
+        "$REMOTE_REPO/runs/partition_v3_resume_e11_20_20261101/train/source_metrics_epoch_0021.json": "d2d87ac491560f55cea06b78f936a882cd5505db4e561306c47c498dd482a996"
+      }
+    },
+    {
+      "epoch": 22,
+      "amass_mse": 0.00480496858341212,
+      "style_mse": 0.0033111246485714218,
+      "per_subset": {
+        "BMLmovi": 0.0051578550330305005,
+        "BioMotionLab_NTroje": 0.0029779097429127434,
+        "CMU": 0.002647738223822671,
+        "KIT": 0.00345432213798631,
+        "MPI_HDM05": 0.009787017779308372
+      },
+      "source": {
+        "100style": {
+          "samples": 300053,
+          "mse": 0.003499063663184643
+        },
+        "amass": {
+          "samples": 300053,
+          "mse": 0.0054670292884111404
+        }
+      },
+      "amass_probes": 100,
+      "style_probes": 100,
+      "probe_integrity": {
+        "amass": {
+          "probe_count": 100,
+          "training_clips": 10682,
+          "development_clips": 818,
+          "expected_ids_sha256": "5cab250baf80650cdd82a80512180728fef17b390b47230d28a16b2941c3c56c",
+          "observed_ids_sha256": "5cab250baf80650cdd82a80512180728fef17b390b47230d28a16b2941c3c56c"
+        },
+        "style": {
+          "probe_count": 100,
+          "training_clips": 610,
+          "development_clips": 100,
+          "expected_ids_sha256": "d433a79a64e350d97e3d17747287af2164352434e3d4dcf62f7fd3ebb02c4ca9",
+          "observed_ids_sha256": "d433a79a64e350d97e3d17747287af2164352434e3d4dcf62f7fd3ebb02c4ca9"
+        },
+        "partition_splits_disjoint": true,
+        "probes_in_development": true,
+        "probes_excluded_from_training": true,
+        "exact_report_membership": true,
+        "seed_timestep_coverage": true,
+        "reference_content_disjoint": true
+      },
+      "report_sha256": {
+        "$REMOTE_REPO/runs/partition_v3_resume_e11_20_20261101/train/amass_development/epoch_0022.json": "f0ee9da2a71d95b6d25e04d05a928fb9e70622f867862a6476897ec9dad4cfbe",
+        "$REMOTE_REPO/runs/partition_v3_resume_e11_20_20261101/train/development/epoch_0022.json": "ae9bfdba8f664cf71e2ac060c899b892e13341ada50d8f973aab964b921b219f",
+        "$REMOTE_REPO/runs/partition_v3_resume_e11_20_20261101/train/source_metrics_epoch_0022.json": "ec5af1c732d39e3849b72cceacf5e537b0cc733ae6ef5a8daca5cc788c9fb0f6"
+      }
+    },
+    {
+      "epoch": 23,
+      "amass_mse": 0.00480470719638106,
+      "style_mse": 0.0032620912128550118,
+      "per_subset": {
+        "BMLmovi": 0.005182439858617727,
+        "BioMotionLab_NTroje": 0.003119102458731504,
+        "CMU": 0.0025983108342188645,
+        "KIT": 0.0035607930905825922,
+        "MPI_HDM05": 0.00956288973975461
+      },
+      "source": {
+        "100style": {
+          "samples": 300053,
+          "mse": 0.003484083106741309
+        },
+        "amass": {
+          "samples": 300053,
+          "mse": 0.00543772941455245
+        }
+      },
+      "amass_probes": 100,
+      "style_probes": 100,
+      "probe_integrity": {
+        "amass": {
+          "probe_count": 100,
+          "training_clips": 10682,
+          "development_clips": 818,
+          "expected_ids_sha256": "5cab250baf80650cdd82a80512180728fef17b390b47230d28a16b2941c3c56c",
+          "observed_ids_sha256": "5cab250baf80650cdd82a80512180728fef17b390b47230d28a16b2941c3c56c"
+        },
+        "style": {
+          "probe_count": 100,
+          "training_clips": 610,
+          "development_clips": 100,
+          "expected_ids_sha256": "d433a79a64e350d97e3d17747287af2164352434e3d4dcf62f7fd3ebb02c4ca9",
+          "observed_ids_sha256": "d433a79a64e350d97e3d17747287af2164352434e3d4dcf62f7fd3ebb02c4ca9"
+        },
+        "partition_splits_disjoint": true,
+        "probes_in_development": true,
+        "probes_excluded_from_training": true,
+        "exact_report_membership": true,
+        "seed_timestep_coverage": true,
+        "reference_content_disjoint": true
+      },
+      "report_sha256": {
+        "$REMOTE_REPO/runs/partition_v3_resume_e11_20_20261101/train/amass_development/epoch_0023.json": "7cfc5085f5226fcbb9212844cbeeea86a274ee056c39f7b37e4027d0415e9848",
+        "$REMOTE_REPO/runs/partition_v3_resume_e11_20_20261101/train/development/epoch_0023.json": "8da96ae8a3c6545e75f2a824b3444ac4177f8a60a8f8c2e1e6824bb2eca68d2f",
+        "$REMOTE_REPO/runs/partition_v3_resume_e11_20_20261101/train/source_metrics_epoch_0023.json": "aa6d3deccd7af7079a7f1e8e7fb7ca21ff742603fa68937e151b7bf8d8e2531e"
+      }
+    },
+    {
+      "epoch": 24,
+      "amass_mse": 0.004794292377773672,
+      "style_mse": 0.0033758034130732997,
+      "per_subset": {
+        "BMLmovi": 0.005108323894819478,
+        "BioMotionLab_NTroje": 0.0028846910761785695,
+        "CMU": 0.002634975548426155,
+        "KIT": 0.0034762146307912188,
+        "MPI_HDM05": 0.00986725673865294
+      },
+      "source": {
+        "100style": {
+          "samples": 300053,
+          "mse": 0.003451123833656311
+        },
+        "amass": {
+          "samples": 300053,
+          "mse": 0.005391307175159454
+        }
+      },
+      "amass_probes": 100,
+      "style_probes": 100,
+      "probe_integrity": {
+        "amass": {
+          "probe_count": 100,
+          "training_clips": 10682,
+          "development_clips": 818,
+          "expected_ids_sha256": "5cab250baf80650cdd82a80512180728fef17b390b47230d28a16b2941c3c56c",
+          "observed_ids_sha256": "5cab250baf80650cdd82a80512180728fef17b390b47230d28a16b2941c3c56c"
+        },
+        "style": {
+          "probe_count": 100,
+          "training_clips": 610,
+          "development_clips": 100,
+          "expected_ids_sha256": "d433a79a64e350d97e3d17747287af2164352434e3d4dcf62f7fd3ebb02c4ca9",
+          "observed_ids_sha256": "d433a79a64e350d97e3d17747287af2164352434e3d4dcf62f7fd3ebb02c4ca9"
+        },
+        "partition_splits_disjoint": true,
+        "probes_in_development": true,
+        "probes_excluded_from_training": true,
+        "exact_report_membership": true,
+        "seed_timestep_coverage": true,
+        "reference_content_disjoint": true
+      },
+      "report_sha256": {
+        "$REMOTE_REPO/runs/partition_v3_resume_e11_20_20261101/train/amass_development/epoch_0024.json": "df883c33c8014de62bf2d1bcfa9a6568201db8daf8776c10a5d4387408e6c979",
+        "$REMOTE_REPO/runs/partition_v3_resume_e11_20_20261101/train/development/epoch_0024.json": "12fe32a1aaa3599f07c549d180b18de1f5469ff370a74fafbae81448d286fae5",
+        "$REMOTE_REPO/runs/partition_v3_resume_e11_20_20261101/train/source_metrics_epoch_0024.json": "95bad9c3e1de0b476ac9d3a325e78a08d19a1491dc37d42c692f451b80eaeab3"
+      }
+    },
+    {
+      "epoch": 25,
+      "amass_mse": 0.004721734973354615,
+      "style_mse": 0.003319030845341331,
+      "per_subset": {
+        "BMLmovi": 0.005031705191504443,
+        "BioMotionLab_NTroje": 0.003057856873056153,
+        "CMU": 0.0026777167313412065,
+        "KIT": 0.0035295201822009405,
+        "MPI_HDM05": 0.009311875888670329
+      },
+      "source": {
+        "100style": {
+          "samples": 300053,
+          "mse": 0.0034293096978217363
+        },
+        "amass": {
+          "samples": 300053,
+          "mse": 0.00537277152761817
+        }
+      },
+      "amass_probes": 100,
+      "style_probes": 100,
+      "probe_integrity": {
+        "amass": {
+          "probe_count": 100,
+          "training_clips": 10682,
+          "development_clips": 818,
+          "expected_ids_sha256": "5cab250baf80650cdd82a80512180728fef17b390b47230d28a16b2941c3c56c",
+          "observed_ids_sha256": "5cab250baf80650cdd82a80512180728fef17b390b47230d28a16b2941c3c56c"
+        },
+        "style": {
+          "probe_count": 100,
+          "training_clips": 610,
+          "development_clips": 100,
+          "expected_ids_sha256": "d433a79a64e350d97e3d17747287af2164352434e3d4dcf62f7fd3ebb02c4ca9",
+          "observed_ids_sha256": "d433a79a64e350d97e3d17747287af2164352434e3d4dcf62f7fd3ebb02c4ca9"
+        },
+        "partition_splits_disjoint": true,
+        "probes_in_development": true,
+        "probes_excluded_from_training": true,
+        "exact_report_membership": true,
+        "seed_timestep_coverage": true,
+        "reference_content_disjoint": true
+      },
+      "report_sha256": {
+        "$REMOTE_REPO/runs/partition_v3_resume_e11_20_20261101/train/amass_development/epoch_0025.json": "515b18cac73c5e0da75a60387be1c4e81184369b0f9d708aa6e9fb8184f93452",
+        "$REMOTE_REPO/runs/partition_v3_resume_e11_20_20261101/train/development/epoch_0025.json": "2780abfe28776e41d544441b9e057231c10c749ca26b163773262eee56dfa2d9",
+        "$REMOTE_REPO/runs/partition_v3_resume_e11_20_20261101/train/source_metrics_epoch_0025.json": "2d88d1eb4cff693f47f603485cc41e3588959bad8c1bd960b8bae78804b6b36c"
+      }
+    },
+    {
+      "epoch": 26,
+      "amass_mse": 0.0046477001302992,
+      "style_mse": 0.0032378118371707387,
+      "per_subset": {
+        "BMLmovi": 0.004890028572117444,
+        "BioMotionLab_NTroje": 0.002951918551843846,
+        "CMU": 0.002526146621312364,
+        "KIT": 0.0035138110539264743,
+        "MPI_HDM05": 0.009356595852295868
+      },
+      "source": {
+        "100style": {
+          "samples": 300053,
+          "mse": 0.003393294522538781
+        },
+        "amass": {
+          "samples": 300053,
+          "mse": 0.005338551942259073
+        }
+      },
+      "amass_probes": 100,
+      "style_probes": 100,
+      "probe_integrity": {
+        "amass": {
+          "probe_count": 100,
+          "training_clips": 10682,
+          "development_clips": 818,
+          "expected_ids_sha256": "5cab250baf80650cdd82a80512180728fef17b390b47230d28a16b2941c3c56c",
+          "observed_ids_sha256": "5cab250baf80650cdd82a80512180728fef17b390b47230d28a16b2941c3c56c"
+        },
+        "style": {
+          "probe_count": 100,
+          "training_clips": 610,
+          "development_clips": 100,
+          "expected_ids_sha256": "d433a79a64e350d97e3d17747287af2164352434e3d4dcf62f7fd3ebb02c4ca9",
+          "observed_ids_sha256": "d433a79a64e350d97e3d17747287af2164352434e3d4dcf62f7fd3ebb02c4ca9"
+        },
+        "partition_splits_disjoint": true,
+        "probes_in_development": true,
+        "probes_excluded_from_training": true,
+        "exact_report_membership": true,
+        "seed_timestep_coverage": true,
+        "reference_content_disjoint": true
+      },
+      "report_sha256": {
+        "$REMOTE_REPO/runs/partition_v3_resume_e11_20_20261101/train/amass_development/epoch_0026.json": "35f33f43114f269c36163f9cee00e51078c880117cc2f3304676cad1e0a21c98",
+        "$REMOTE_REPO/runs/partition_v3_resume_e11_20_20261101/train/development/epoch_0026.json": "98fe2cffdcb8484a5b4821ff3d9599fefc42c7b986604a86d59a5d2d838af763",
+        "$REMOTE_REPO/runs/partition_v3_resume_e11_20_20261101/train/source_metrics_epoch_0026.json": "cd55d0e812b092018fec75da70f21a2937160ce5c7868d0ab0a6e2ce2ce5b380"
+      }
+    },
+    {
+      "epoch": 27,
+      "amass_mse": 0.004613435915089212,
+      "style_mse": 0.003227317778219003,
+      "per_subset": {
+        "BMLmovi": 0.0047954674089851325,
+        "BioMotionLab_NTroje": 0.0029047495241684373,
+        "CMU": 0.002527171179826837,
+        "KIT": 0.003407410466752481,
+        "MPI_HDM05": 0.009432380995713174
+      },
+      "source": {
+        "100style": {
+          "samples": 300053,
+          "mse": 0.003376469947397709
+        },
+        "amass": {
+          "samples": 300053,
+          "mse": 0.005329245235770941
+        }
+      },
+      "amass_probes": 100,
+      "style_probes": 100,
+      "probe_integrity": {
+        "amass": {
+          "probe_count": 100,
+          "training_clips": 10682,
+          "development_clips": 818,
+          "expected_ids_sha256": "5cab250baf80650cdd82a80512180728fef17b390b47230d28a16b2941c3c56c",
+          "observed_ids_sha256": "5cab250baf80650cdd82a80512180728fef17b390b47230d28a16b2941c3c56c"
+        },
+        "style": {
+          "probe_count": 100,
+          "training_clips": 610,
+          "development_clips": 100,
+          "expected_ids_sha256": "d433a79a64e350d97e3d17747287af2164352434e3d4dcf62f7fd3ebb02c4ca9",
+          "observed_ids_sha256": "d433a79a64e350d97e3d17747287af2164352434e3d4dcf62f7fd3ebb02c4ca9"
+        },
+        "partition_splits_disjoint": true,
+        "probes_in_development": true,
+        "probes_excluded_from_training": true,
+        "exact_report_membership": true,
+        "seed_timestep_coverage": true,
+        "reference_content_disjoint": true
+      },
+      "report_sha256": {
+        "$REMOTE_REPO/runs/partition_v3_resume_e11_20_20261101/train/amass_development/epoch_0027.json": "56e727122eb9eba6e9b3221ca6fb1354709c9d487d73728bf45ddb5fd0a1a079",
+        "$REMOTE_REPO/runs/partition_v3_resume_e11_20_20261101/train/development/epoch_0027.json": "3c06c3a1376c69ecf3151f9842b687f6bcd5e3a708074cc6e1a415aca69bd715",
+        "$REMOTE_REPO/runs/partition_v3_resume_e11_20_20261101/train/source_metrics_epoch_0027.json": "7e0b12e809872d442e9339cf0465e54fe28527b5990f5de16a69bf373171fc0f"
+      }
+    },
+    {
+      "epoch": 28,
+      "amass_mse": 0.004495017898952938,
+      "style_mse": 0.003143104431364918,
+      "per_subset": {
+        "BMLmovi": 0.00475413982057944,
+        "BioMotionLab_NTroje": 0.002972358242550399,
+        "CMU": 0.002395888091268716,
+        "KIT": 0.0033855733101518124,
+        "MPI_HDM05": 0.008967130030214321
+      },
+      "source": {
+        "100style": {
+          "samples": 300053,
+          "mse": 0.0033534173853695393
+        },
+        "amass": {
+          "samples": 300053,
+          "mse": 0.00529187498614192
+        }
+      },
+      "amass_probes": 100,
+      "style_probes": 100,
+      "probe_integrity": {
+        "amass": {
+          "probe_count": 100,
+          "training_clips": 10682,
+          "development_clips": 818,
+          "expected_ids_sha256": "5cab250baf80650cdd82a80512180728fef17b390b47230d28a16b2941c3c56c",
+          "observed_ids_sha256": "5cab250baf80650cdd82a80512180728fef17b390b47230d28a16b2941c3c56c"
+        },
+        "style": {
+          "probe_count": 100,
+          "training_clips": 610,
+          "development_clips": 100,
+          "expected_ids_sha256": "d433a79a64e350d97e3d17747287af2164352434e3d4dcf62f7fd3ebb02c4ca9",
+          "observed_ids_sha256": "d433a79a64e350d97e3d17747287af2164352434e3d4dcf62f7fd3ebb02c4ca9"
+        },
+        "partition_splits_disjoint": true,
+        "probes_in_development": true,
+        "probes_excluded_from_training": true,
+        "exact_report_membership": true,
+        "seed_timestep_coverage": true,
+        "reference_content_disjoint": true
+      },
+      "report_sha256": {
+        "$REMOTE_REPO/runs/partition_v3_resume_e11_20_20261101/train/amass_development/epoch_0028.json": "9b159e2df90d093048cb2043958247881e38dda240ada2040654c8bb7f6bf3b4",
+        "$REMOTE_REPO/runs/partition_v3_resume_e11_20_20261101/train/development/epoch_0028.json": "53b47921a72f3693f3f66e70847a4ae0feb677550c1fd714397159c7caf55731",
+        "$REMOTE_REPO/runs/partition_v3_resume_e11_20_20261101/train/source_metrics_epoch_0028.json": "915594eb6b5eedd639c47675a2ed439f01f569547ed62fa2c9d0898cef359477"
+      }
+    },
+    {
+      "epoch": 29,
+      "amass_mse": 0.004657803482696181,
+      "style_mse": 0.0032244559675382333,
+      "per_subset": {
+        "BMLmovi": 0.004857608051679563,
+        "BioMotionLab_NTroje": 0.0029006152537476735,
+        "CMU": 0.002316488111682702,
+        "KIT": 0.0034890318740508517,
+        "MPI_HDM05": 0.009725274122320115
+      },
+      "source": {
+        "100style": {
+          "samples": 300053,
+          "mse": 0.0033355692867189646
+        },
+        "amass": {
+          "samples": 300053,
+          "mse": 0.00526037672534585
+        }
+      },
+      "amass_probes": 100,
+      "style_probes": 100,
+      "probe_integrity": {
+        "amass": {
+          "probe_count": 100,
+          "training_clips": 10682,
+          "development_clips": 818,
+          "expected_ids_sha256": "5cab250baf80650cdd82a80512180728fef17b390b47230d28a16b2941c3c56c",
+          "observed_ids_sha256": "5cab250baf80650cdd82a80512180728fef17b390b47230d28a16b2941c3c56c"
+        },
+        "style": {
+          "probe_count": 100,
+          "training_clips": 610,
+          "development_clips": 100,
+          "expected_ids_sha256": "d433a79a64e350d97e3d17747287af2164352434e3d4dcf62f7fd3ebb02c4ca9",
+          "observed_ids_sha256": "d433a79a64e350d97e3d17747287af2164352434e3d4dcf62f7fd3ebb02c4ca9"
+        },
+        "partition_splits_disjoint": true,
+        "probes_in_development": true,
+        "probes_excluded_from_training": true,
+        "exact_report_membership": true,
+        "seed_timestep_coverage": true,
+        "reference_content_disjoint": true
+      },
+      "report_sha256": {
+        "$REMOTE_REPO/runs/partition_v3_resume_e11_20_20261101/train/amass_development/epoch_0029.json": "118b10210260018ffb132c88a5ef88ea103bc78161ce04fc94259605c45592a6",
+        "$REMOTE_REPO/runs/partition_v3_resume_e11_20_20261101/train/development/epoch_0029.json": "90f2ab46cd82ccfeeb8fe92dd3e38d34ebb96f54cadfcde7e1a94efef68e5d6e",
+        "$REMOTE_REPO/runs/partition_v3_resume_e11_20_20261101/train/source_metrics_epoch_0029.json": "7bf2238bbc339146f09c71691c8047df31942a4a19ab42043a0cb88ffdc1b188"
+      }
+    },
+    {
+      "epoch": 30,
+      "amass_mse": 0.004626790762049495,
+      "style_mse": 0.003182488282545819,
+      "per_subset": {
+        "BMLmovi": 0.004930857106228359,
+        "BioMotionLab_NTroje": 0.002829823528736597,
+        "CMU": 0.002458387364822556,
+        "KIT": 0.003395450364041608,
+        "MPI_HDM05": 0.009519435446418357
+      },
+      "source": {
+        "100style": {
+          "samples": 300053,
+          "mse": 0.00331601919606328
+        },
+        "amass": {
+          "samples": 300053,
+          "mse": 0.005262140184640884
+        }
+      },
+      "amass_probes": 100,
+      "style_probes": 100,
+      "probe_integrity": {
+        "amass": {
+          "probe_count": 100,
+          "training_clips": 10682,
+          "development_clips": 818,
+          "expected_ids_sha256": "5cab250baf80650cdd82a80512180728fef17b390b47230d28a16b2941c3c56c",
+          "observed_ids_sha256": "5cab250baf80650cdd82a80512180728fef17b390b47230d28a16b2941c3c56c"
+        },
+        "style": {
+          "probe_count": 100,
+          "training_clips": 610,
+          "development_clips": 100,
+          "expected_ids_sha256": "d433a79a64e350d97e3d17747287af2164352434e3d4dcf62f7fd3ebb02c4ca9",
+          "observed_ids_sha256": "d433a79a64e350d97e3d17747287af2164352434e3d4dcf62f7fd3ebb02c4ca9"
+        },
+        "partition_splits_disjoint": true,
+        "probes_in_development": true,
+        "probes_excluded_from_training": true,
+        "exact_report_membership": true,
+        "seed_timestep_coverage": true,
+        "reference_content_disjoint": true
+      },
+      "report_sha256": {
+        "$REMOTE_REPO/runs/partition_v3_resume_e11_20_20261101/train/amass_development/epoch_0030.json": "2d262fbe2e9e31a49616ab5c10e9586fa6c784c1c0d38c5632d48c2bad8444d8",
+        "$REMOTE_REPO/runs/partition_v3_resume_e11_20_20261101/train/development/epoch_0030.json": "6510448eb069cc37072fe4afca9ede7d7bf9b9bdbac3db5599e098b47dfa8e53",
+        "$REMOTE_REPO/runs/partition_v3_resume_e11_20_20261101/train/source_metrics_epoch_0030.json": "e7a276236cf695216e3e5b42e0a23d156e1fbaafc10345c6abe01c179fd8e1ea"
+      }
+    },
+    {
+      "epoch": 31,
+      "amass_mse": 0.004510985190136126,
+      "style_mse": 0.0031393452619886374,
+      "per_subset": {
+        "BMLmovi": 0.004595786167192273,
+        "BioMotionLab_NTroje": 0.0028798309205740223,
+        "CMU": 0.0024200967905926517,
+        "KIT": 0.0033983087283559143,
+        "MPI_HDM05": 0.009260903343965765
+      },
+      "source": {
+        "100style": {
+          "samples": 300053,
+          "mse": 0.0032997496891766787
+        },
+        "amass": {
+          "samples": 300053,
+          "mse": 0.0052320645190775394
+        }
+      },
+      "amass_probes": 100,
+      "style_probes": 100,
+      "probe_integrity": {
+        "amass": {
+          "probe_count": 100,
+          "training_clips": 10682,
+          "development_clips": 818,
+          "expected_ids_sha256": "5cab250baf80650cdd82a80512180728fef17b390b47230d28a16b2941c3c56c",
+          "observed_ids_sha256": "5cab250baf80650cdd82a80512180728fef17b390b47230d28a16b2941c3c56c"
+        },
+        "style": {
+          "probe_count": 100,
+          "training_clips": 610,
+          "development_clips": 100,
+          "expected_ids_sha256": "d433a79a64e350d97e3d17747287af2164352434e3d4dcf62f7fd3ebb02c4ca9",
+          "observed_ids_sha256": "d433a79a64e350d97e3d17747287af2164352434e3d4dcf62f7fd3ebb02c4ca9"
+        },
+        "partition_splits_disjoint": true,
+        "probes_in_development": true,
+        "probes_excluded_from_training": true,
+        "exact_report_membership": true,
+        "seed_timestep_coverage": true,
+        "reference_content_disjoint": true
+      },
+      "report_sha256": {
+        "$REMOTE_REPO/runs/partition_v3_resume_e11_20_20261101/train/amass_development/epoch_0031.json": "8874a5082cbec556d79e12eb8375c59792b3bee25b34c27e79630628b22b3078",
+        "$REMOTE_REPO/runs/partition_v3_resume_e11_20_20261101/train/development/epoch_0031.json": "8dd5ed636501f76ca97130094315554a8c77e3d8741853e330c62ca7046313a5",
+        "$REMOTE_REPO/runs/partition_v3_resume_e11_20_20261101/train/source_metrics_epoch_0031.json": "83b8218b3902fad33b63ed7f7c43cf3ef03d5fb773bb362827ee7091a3ca671c"
+      }
+    },
+    {
+      "epoch": 32,
+      "amass_mse": 0.004886755685583921,
+      "style_mse": 0.0031501712636600133,
+      "per_subset": {
+        "BMLmovi": 0.005447412254579831,
+        "BioMotionLab_NTroje": 0.002946948883618461,
+        "CMU": 0.002701692121991073,
+        "KIT": 0.0035800626250420465,
+        "MPI_HDM05": 0.009757662542688195
+      },
+      "source": {
+        "100style": {
+          "samples": 300053,
+          "mse": 0.003284258535131812
+        },
+        "amass": {
+          "samples": 300053,
+          "mse": 0.005218751262873411
+        }
+      },
+      "amass_probes": 100,
+      "style_probes": 100,
+      "probe_integrity": {
+        "amass": {
+          "probe_count": 100,
+          "training_clips": 10682,
+          "development_clips": 818,
+          "expected_ids_sha256": "5cab250baf80650cdd82a80512180728fef17b390b47230d28a16b2941c3c56c",
+          "observed_ids_sha256": "5cab250baf80650cdd82a80512180728fef17b390b47230d28a16b2941c3c56c"
+        },
+        "style": {
+          "probe_count": 100,
+          "training_clips": 610,
+          "development_clips": 100,
+          "expected_ids_sha256": "d433a79a64e350d97e3d17747287af2164352434e3d4dcf62f7fd3ebb02c4ca9",
+          "observed_ids_sha256": "d433a79a64e350d97e3d17747287af2164352434e3d4dcf62f7fd3ebb02c4ca9"
+        },
+        "partition_splits_disjoint": true,
+        "probes_in_development": true,
+        "probes_excluded_from_training": true,
+        "exact_report_membership": true,
+        "seed_timestep_coverage": true,
+        "reference_content_disjoint": true
+      },
+      "report_sha256": {
+        "$REMOTE_REPO/runs/partition_v3_resume_e11_20_20261101/train/amass_development/epoch_0032.json": "911407c7011f1c47c490b5c11978ba5cd5606e6fc4ca4b57c4b7590b3e9a4791",
+        "$REMOTE_REPO/runs/partition_v3_resume_e11_20_20261101/train/development/epoch_0032.json": "0bc17f2d8ea2328d4b0233d9ed1908f0f4a4c9a11578322460f729af1f7eb9cb",
+        "$REMOTE_REPO/runs/partition_v3_resume_e11_20_20261101/train/source_metrics_epoch_0032.json": "de6100fc682ddf96f5d4cf7a749fdd1df6ae12cb9f6c865adb443d6969c07b03"
+      }
+    },
+    {
+      "epoch": 33,
+      "amass_mse": 0.004748875141085592,
+      "style_mse": 0.0031642141156771686,
+      "per_subset": {
+        "BMLmovi": 0.005031141833751462,
+        "BioMotionLab_NTroje": 0.003012184900580905,
+        "CMU": 0.0024486038673785515,
+        "KIT": 0.0034462329480447807,
+        "MPI_HDM05": 0.009806212155672256
+      },
+      "source": {
+        "100style": {
+          "samples": 300053,
+          "mse": 0.003265880746766925
+        },
+        "amass": {
+          "samples": 300053,
+          "mse": 0.005198860540986061
+        }
+      },
+      "amass_probes": 100,
+      "style_probes": 100,
+      "probe_integrity": {
+        "amass": {
+          "probe_count": 100,
+          "training_clips": 10682,
+          "development_clips": 818,
+          "expected_ids_sha256": "5cab250baf80650cdd82a80512180728fef17b390b47230d28a16b2941c3c56c",
+          "observed_ids_sha256": "5cab250baf80650cdd82a80512180728fef17b390b47230d28a16b2941c3c56c"
+        },
+        "style": {
+          "probe_count": 100,
+          "training_clips": 610,
+          "development_clips": 100,
+          "expected_ids_sha256": "d433a79a64e350d97e3d17747287af2164352434e3d4dcf62f7fd3ebb02c4ca9",
+          "observed_ids_sha256": "d433a79a64e350d97e3d17747287af2164352434e3d4dcf62f7fd3ebb02c4ca9"
+        },
+        "partition_splits_disjoint": true,
+        "probes_in_development": true,
+        "probes_excluded_from_training": true,
+        "exact_report_membership": true,
+        "seed_timestep_coverage": true,
+        "reference_content_disjoint": true
+      },
+      "report_sha256": {
+        "$REMOTE_REPO/runs/partition_v3_resume_e11_20_20261101/train/amass_development/epoch_0033.json": "54039b917fc9466466c6ae55a2559d39323e6562a4f91b4adcc9f540545f087f",
+        "$REMOTE_REPO/runs/partition_v3_resume_e11_20_20261101/train/development/epoch_0033.json": "b9c20f7f18d59df714802225c70ddeb5a1ba85c33d26fee73d8964aeab96b847",
+        "$REMOTE_REPO/runs/partition_v3_resume_e11_20_20261101/train/source_metrics_epoch_0033.json": "a496bd94a1aed4705e644ddb098581e4e303e1e82d4af4672a71ce1726549c2a"
+      }
+    },
+    {
+      "epoch": 34,
+      "amass_mse": 0.004690153425835888,
+      "style_mse": 0.003176313082112756,
+      "per_subset": {
+        "BMLmovi": 0.0050928394492075315,
+        "BioMotionLab_NTroje": 0.0030060358250921125,
+        "CMU": 0.0024829623856930994,
+        "KIT": 0.0034020830233203016,
+        "MPI_HDM05": 0.009466846445866395
+      },
+      "source": {
+        "100style": {
+          "samples": 300053,
+          "mse": 0.0032544636633247137
+        },
+        "amass": {
+          "samples": 300053,
+          "mse": 0.005183069501072168
+        }
+      },
+      "amass_probes": 100,
+      "style_probes": 100,
+      "probe_integrity": {
+        "amass": {
+          "probe_count": 100,
+          "training_clips": 10682,
+          "development_clips": 818,
+          "expected_ids_sha256": "5cab250baf80650cdd82a80512180728fef17b390b47230d28a16b2941c3c56c",
+          "observed_ids_sha256": "5cab250baf80650cdd82a80512180728fef17b390b47230d28a16b2941c3c56c"
+        },
+        "style": {
+          "probe_count": 100,
+          "training_clips": 610,
+          "development_clips": 100,
+          "expected_ids_sha256": "d433a79a64e350d97e3d17747287af2164352434e3d4dcf62f7fd3ebb02c4ca9",
+          "observed_ids_sha256": "d433a79a64e350d97e3d17747287af2164352434e3d4dcf62f7fd3ebb02c4ca9"
+        },
+        "partition_splits_disjoint": true,
+        "probes_in_development": true,
+        "probes_excluded_from_training": true,
+        "exact_report_membership": true,
+        "seed_timestep_coverage": true,
+        "reference_content_disjoint": true
+      },
+      "report_sha256": {
+        "$REMOTE_REPO/runs/partition_v3_resume_e11_20_20261101/train/amass_development/epoch_0034.json": "2f1e9bb600ae14fc520731a5a2386a10a368e771e44406929241a1d4f1d63f4c",
+        "$REMOTE_REPO/runs/partition_v3_resume_e11_20_20261101/train/development/epoch_0034.json": "e775401453e285ad898cd7d479e6fd3ae64bcc1b1edd29f7d7367296bbfb9fd0",
+        "$REMOTE_REPO/runs/partition_v3_resume_e11_20_20261101/train/source_metrics_epoch_0034.json": "0838264d8217943fe69c8d85359682b05439e8381361c2506d01b87f24bae7dd"
+      }
+    },
+    {
+      "epoch": 35,
+      "amass_mse": 0.004561949017661391,
+      "style_mse": 0.0031462047676177464,
+      "per_subset": {
+        "BMLmovi": 0.0045235783443786206,
+        "BioMotionLab_NTroje": 0.0030589757137931884,
+        "CMU": 0.0025069618237466783,
+        "KIT": 0.003242299487828859,
+        "MPI_HDM05": 0.009477929718559607
+      },
+      "source": {
+        "100style": {
+          "samples": 300053,
+          "mse": 0.0032421457581222057
+        },
+        "amass": {
+          "samples": 300053,
+          "mse": 0.005156707484275103
+        }
+      },
+      "amass_probes": 100,
+      "style_probes": 100,
+      "probe_integrity": {
+        "amass": {
+          "probe_count": 100,
+          "training_clips": 10682,
+          "development_clips": 818,
+          "expected_ids_sha256": "5cab250baf80650cdd82a80512180728fef17b390b47230d28a16b2941c3c56c",
+          "observed_ids_sha256": "5cab250baf80650cdd82a80512180728fef17b390b47230d28a16b2941c3c56c"
+        },
+        "style": {
+          "probe_count": 100,
+          "training_clips": 610,
+          "development_clips": 100,
+          "expected_ids_sha256": "d433a79a64e350d97e3d17747287af2164352434e3d4dcf62f7fd3ebb02c4ca9",
+          "observed_ids_sha256": "d433a79a64e350d97e3d17747287af2164352434e3d4dcf62f7fd3ebb02c4ca9"
+        },
+        "partition_splits_disjoint": true,
+        "probes_in_development": true,
+        "probes_excluded_from_training": true,
+        "exact_report_membership": true,
+        "seed_timestep_coverage": true,
+        "reference_content_disjoint": true
+      },
+      "report_sha256": {
+        "$REMOTE_REPO/runs/partition_v3_resume_e11_20_20261101/train/amass_development/epoch_0035.json": "bfb0a2d4e6cf8c78ccf3ffeb2d61fc2db8518af368efc6d8cf9cf82dd4fd88ec",
+        "$REMOTE_REPO/runs/partition_v3_resume_e11_20_20261101/train/development/epoch_0035.json": "41fbe6124a12c9ad06219b199286d1754d5c4eb132127d0866fc9cae164c9dbd",
+        "$REMOTE_REPO/runs/partition_v3_resume_e11_20_20261101/train/source_metrics_epoch_0035.json": "2a10a86f6e958cb29035867cc3a3cca2a38d43413de2937845c462b21eda8b92"
+      }
+    },
+    {
+      "epoch": 36,
+      "amass_mse": 0.004585793690857827,
+      "style_mse": 0.0031276027634885395,
+      "per_subset": {
+        "BMLmovi": 0.004862316476646811,
+        "BioMotionLab_NTroje": 0.0029092674260027705,
+        "CMU": 0.0024020105476665774,
+        "KIT": 0.00329385152181203,
+        "MPI_HDM05": 0.009461522482160945
+      },
+      "source": {
+        "100style": {
+          "samples": 300053,
+          "mse": 0.003236390184611082
+        },
+        "amass": {
+          "samples": 300053,
+          "mse": 0.005154995713382959
+        }
+      },
+      "amass_probes": 100,
+      "style_probes": 100,
+      "probe_integrity": {
+        "amass": {
+          "probe_count": 100,
+          "training_clips": 10682,
+          "development_clips": 818,
+          "expected_ids_sha256": "5cab250baf80650cdd82a80512180728fef17b390b47230d28a16b2941c3c56c",
+          "observed_ids_sha256": "5cab250baf80650cdd82a80512180728fef17b390b47230d28a16b2941c3c56c"
+        },
+        "style": {
+          "probe_count": 100,
+          "training_clips": 610,
+          "development_clips": 100,
+          "expected_ids_sha256": "d433a79a64e350d97e3d17747287af2164352434e3d4dcf62f7fd3ebb02c4ca9",
+          "observed_ids_sha256": "d433a79a64e350d97e3d17747287af2164352434e3d4dcf62f7fd3ebb02c4ca9"
+        },
+        "partition_splits_disjoint": true,
+        "probes_in_development": true,
+        "probes_excluded_from_training": true,
+        "exact_report_membership": true,
+        "seed_timestep_coverage": true,
+        "reference_content_disjoint": true
+      },
+      "report_sha256": {
+        "$REMOTE_REPO/runs/partition_v3_resume_e11_20_20261101/train/amass_development/epoch_0036.json": "41df5ae76f87decb93a65716a6f6ebe139ea5d6258d551b1b8cb13867ecd9d6a",
+        "$REMOTE_REPO/runs/partition_v3_resume_e11_20_20261101/train/development/epoch_0036.json": "c2a2bd3bd5720c3b2a372abd6980d5d8b30c796271789af86be3b8a453c9fcaa",
+        "$REMOTE_REPO/runs/partition_v3_resume_e11_20_20261101/train/source_metrics_epoch_0036.json": "d5563840cac1ea6bc647ba35af5950f086e0a51f85327f75725ddef43f08ab40"
+      }
+    },
+    {
+      "epoch": 37,
+      "amass_mse": 0.004525483900360996,
+      "style_mse": 0.0031437791293501506,
+      "per_subset": {
+        "BMLmovi": 0.004778564588923473,
+        "BioMotionLab_NTroje": 0.0029172378926887177,
+        "CMU": 0.002390533527432126,
+        "KIT": 0.003393877217968111,
+        "MPI_HDM05": 0.009147206274792551
+      },
+      "source": {
+        "100style": {
+          "samples": 300053,
+          "mse": 0.0032098593655973673
+        },
+        "amass": {
+          "samples": 300053,
+          "mse": 0.0051315161399543285
+        }
+      },
+      "amass_probes": 100,
+      "style_probes": 100,
+      "probe_integrity": {
+        "amass": {
+          "probe_count": 100,
+          "training_clips": 10682,
+          "development_clips": 818,
+          "expected_ids_sha256": "5cab250baf80650cdd82a80512180728fef17b390b47230d28a16b2941c3c56c",
+          "observed_ids_sha256": "5cab250baf80650cdd82a80512180728fef17b390b47230d28a16b2941c3c56c"
+        },
+        "style": {
+          "probe_count": 100,
+          "training_clips": 610,
+          "development_clips": 100,
+          "expected_ids_sha256": "d433a79a64e350d97e3d17747287af2164352434e3d4dcf62f7fd3ebb02c4ca9",
+          "observed_ids_sha256": "d433a79a64e350d97e3d17747287af2164352434e3d4dcf62f7fd3ebb02c4ca9"
+        },
+        "partition_splits_disjoint": true,
+        "probes_in_development": true,
+        "probes_excluded_from_training": true,
+        "exact_report_membership": true,
+        "seed_timestep_coverage": true,
+        "reference_content_disjoint": true
+      },
+      "report_sha256": {
+        "$REMOTE_REPO/runs/partition_v3_resume_e11_20_20261101/train/amass_development/epoch_0037.json": "578bb3abd6e709f2d74aee48c0e8e1edd422db63da4594f2272e2e17eabc05d0",
+        "$REMOTE_REPO/runs/partition_v3_resume_e11_20_20261101/train/development/epoch_0037.json": "d390161c86eb3ef5bb72f353ace0183fd0e378f77e298b91d79dcba6ff9f2e03",
+        "$REMOTE_REPO/runs/partition_v3_resume_e11_20_20261101/train/source_metrics_epoch_0037.json": "ae23b021978662fbdb1544339aaa62d935f9dedb4a316d3d72b66fe6b26e0727"
+      }
+    },
+    {
+      "epoch": 38,
+      "amass_mse": 0.004591750985782709,
+      "style_mse": 0.003110640069498913,
+      "per_subset": {
+        "BMLmovi": 0.004498514998704195,
+        "BioMotionLab_NTroje": 0.003106590252718888,
+        "CMU": 0.0024332029610377504,
+        "KIT": 0.0035461396539176347,
+        "MPI_HDM05": 0.009374307062535081
+      },
+      "source": {
+        "100style": {
+          "samples": 300053,
+          "mse": 0.0031982308719307184
+        },
+        "amass": {
+          "samples": 300053,
+          "mse": 0.005134619772434235
+        }
+      },
+      "amass_probes": 100,
+      "style_probes": 100,
+      "probe_integrity": {
+        "amass": {
+          "probe_count": 100,
+          "training_clips": 10682,
+          "development_clips": 818,
+          "expected_ids_sha256": "5cab250baf80650cdd82a80512180728fef17b390b47230d28a16b2941c3c56c",
+          "observed_ids_sha256": "5cab250baf80650cdd82a80512180728fef17b390b47230d28a16b2941c3c56c"
+        },
+        "style": {
+          "probe_count": 100,
+          "training_clips": 610,
+          "development_clips": 100,
+          "expected_ids_sha256": "d433a79a64e350d97e3d17747287af2164352434e3d4dcf62f7fd3ebb02c4ca9",
+          "observed_ids_sha256": "d433a79a64e350d97e3d17747287af2164352434e3d4dcf62f7fd3ebb02c4ca9"
+        },
+        "partition_splits_disjoint": true,
+        "probes_in_development": true,
+        "probes_excluded_from_training": true,
+        "exact_report_membership": true,
+        "seed_timestep_coverage": true,
+        "reference_content_disjoint": true
+      },
+      "report_sha256": {
+        "$REMOTE_REPO/runs/partition_v3_resume_e11_20_20261101/train/amass_development/epoch_0038.json": "c797ac7b5122be1ee1c6e7b4c3b751654ae47d4d0ecb044bbb1f033cdad890f3",
+        "$REMOTE_REPO/runs/partition_v3_resume_e11_20_20261101/train/development/epoch_0038.json": "7dabd311fd3c0cdcc9a609330f7912510966b91508b3e9a5d0c019fc3129496c",
+        "$REMOTE_REPO/runs/partition_v3_resume_e11_20_20261101/train/source_metrics_epoch_0038.json": "cb636979f1fab27b7e4a5c3871add11138673fe8b519446b7fca7e5182912ebc"
+      }
+    },
+    {
+      "epoch": 39,
+      "amass_mse": 0.004594169963165769,
+      "style_mse": 0.003108992062807374,
+      "per_subset": {
+        "BMLmovi": 0.004707642372522969,
+        "BioMotionLab_NTroje": 0.0030921898454835174,
+        "CMU": 0.0023211372365040004,
+        "KIT": 0.0033234636786801273,
+        "MPI_HDM05": 0.009526416682638228
+      },
+      "source": {
+        "100style": {
+          "samples": 300053,
+          "mse": 0.0031828635837882757
+        },
+        "amass": {
+          "samples": 300053,
+          "mse": 0.005117563530802727
+        }
+      },
+      "amass_probes": 100,
+      "style_probes": 100,
+      "probe_integrity": {
+        "amass": {
+          "probe_count": 100,
+          "training_clips": 10682,
+          "development_clips": 818,
+          "expected_ids_sha256": "5cab250baf80650cdd82a80512180728fef17b390b47230d28a16b2941c3c56c",
+          "observed_ids_sha256": "5cab250baf80650cdd82a80512180728fef17b390b47230d28a16b2941c3c56c"
+        },
+        "style": {
+          "probe_count": 100,
+          "training_clips": 610,
+          "development_clips": 100,
+          "expected_ids_sha256": "d433a79a64e350d97e3d17747287af2164352434e3d4dcf62f7fd3ebb02c4ca9",
+          "observed_ids_sha256": "d433a79a64e350d97e3d17747287af2164352434e3d4dcf62f7fd3ebb02c4ca9"
+        },
+        "partition_splits_disjoint": true,
+        "probes_in_development": true,
+        "probes_excluded_from_training": true,
+        "exact_report_membership": true,
+        "seed_timestep_coverage": true,
+        "reference_content_disjoint": true
+      },
+      "report_sha256": {
+        "$REMOTE_REPO/runs/partition_v3_resume_e11_20_20261101/train/amass_development/epoch_0039.json": "9a872198818b76957ce66573e5581b5c2039e89b4eca7f502405b381f2843242",
+        "$REMOTE_REPO/runs/partition_v3_resume_e11_20_20261101/train/development/epoch_0039.json": "9a4b2e36e839990190856aba68d952f8290b58c6b4e74fadaf113bec56581eec",
+        "$REMOTE_REPO/runs/partition_v3_resume_e11_20_20261101/train/source_metrics_epoch_0039.json": "28d82958565755a8b907cb6ab8c705afaf6b9252c47d9ae3ccb817e8cfb01ae4"
+      }
+    },
+    {
+      "epoch": 40,
+      "amass_mse": 0.004490068436571164,
+      "style_mse": 0.0030965300890966317,
+      "per_subset": {
+        "BMLmovi": 0.0046595673935371455,
+        "BioMotionLab_NTroje": 0.003009372359520057,
+        "CMU": 0.002513664423895534,
+        "KIT": 0.0034395085167489015,
+        "MPI_HDM05": 0.008828229489154182
+      },
+      "source": {
+        "100style": {
+          "samples": 300053,
+          "mse": 0.0031830857042223215
+        },
+        "amass": {
+          "samples": 300053,
+          "mse": 0.0051095751114189625
+        }
+      },
+      "amass_probes": 100,
+      "style_probes": 100,
+      "probe_integrity": {
+        "amass": {
+          "probe_count": 100,
+          "training_clips": 10682,
+          "development_clips": 818,
+          "expected_ids_sha256": "5cab250baf80650cdd82a80512180728fef17b390b47230d28a16b2941c3c56c",
+          "observed_ids_sha256": "5cab250baf80650cdd82a80512180728fef17b390b47230d28a16b2941c3c56c"
+        },
+        "style": {
+          "probe_count": 100,
+          "training_clips": 610,
+          "development_clips": 100,
+          "expected_ids_sha256": "d433a79a64e350d97e3d17747287af2164352434e3d4dcf62f7fd3ebb02c4ca9",
+          "observed_ids_sha256": "d433a79a64e350d97e3d17747287af2164352434e3d4dcf62f7fd3ebb02c4ca9"
+        },
+        "partition_splits_disjoint": true,
+        "probes_in_development": true,
+        "probes_excluded_from_training": true,
+        "exact_report_membership": true,
+        "seed_timestep_coverage": true,
+        "reference_content_disjoint": true
+      },
+      "report_sha256": {
+        "$REMOTE_REPO/runs/partition_v3_resume_e11_20_20261101/train/amass_development/epoch_0040.json": "8b9d6c836fa701316b0307a6adbfaa3ebc77216a7421658d1229232e7afa37d8",
+        "$REMOTE_REPO/runs/partition_v3_resume_e11_20_20261101/train/development/epoch_0040.json": "07edd60d2bb2a5f9e43e3d2b95155b844d17b93398843c0d89400c0ea582164f",
+        "$REMOTE_REPO/runs/partition_v3_resume_e11_20_20261101/train/source_metrics_epoch_0040.json": "45c8c7f350c14900c43b8c2a56d28d015f809674006e80c036b48a4ba571dfb6"
+      }
+    },
+    {
+      "epoch": 41,
+      "amass_mse": 0.004606136429792969,
+      "style_mse": 0.0031115887210762592,
+      "per_subset": {
+        "BMLmovi": 0.004760186983912717,
+        "BioMotionLab_NTroje": 0.0027968501759460195,
+        "CMU": 0.002576916231191717,
+        "KIT": 0.0032689207939256447,
+        "MPI_HDM05": 0.009627807963988743
+      },
+      "source": {
+        "100style": {
+          "samples": 300053,
+          "mse": 0.003162558190524578
+        },
+        "amass": {
+          "samples": 300053,
+          "mse": 0.005064456257969141
+        }
+      },
+      "amass_probes": 100,
+      "style_probes": 100,
+      "probe_integrity": {
+        "amass": {
+          "probe_count": 100,
+          "training_clips": 10682,
+          "development_clips": 818,
+          "expected_ids_sha256": "5cab250baf80650cdd82a80512180728fef17b390b47230d28a16b2941c3c56c",
+          "observed_ids_sha256": "5cab250baf80650cdd82a80512180728fef17b390b47230d28a16b2941c3c56c"
+        },
+        "style": {
+          "probe_count": 100,
+          "training_clips": 610,
+          "development_clips": 100,
+          "expected_ids_sha256": "d433a79a64e350d97e3d17747287af2164352434e3d4dcf62f7fd3ebb02c4ca9",
+          "observed_ids_sha256": "d433a79a64e350d97e3d17747287af2164352434e3d4dcf62f7fd3ebb02c4ca9"
+        },
+        "partition_splits_disjoint": true,
+        "probes_in_development": true,
+        "probes_excluded_from_training": true,
+        "exact_report_membership": true,
+        "seed_timestep_coverage": true,
+        "reference_content_disjoint": true
+      },
+      "report_sha256": {
+        "$REMOTE_REPO/runs/partition_v3_resume_e11_20_20261101/train/amass_development/epoch_0041.json": "b6e87872796411a460f74406af70e5a29da39d84af40cb9c04656571dde76562",
+        "$REMOTE_REPO/runs/partition_v3_resume_e11_20_20261101/train/development/epoch_0041.json": "36848a726c4b5b27e5d7d3dac503a35578b9f11e0a0cfd850bfa4a06d8590c1e",
+        "$REMOTE_REPO/runs/partition_v3_resume_e11_20_20261101/train/source_metrics_epoch_0041.json": "f1837d086974f37f3693606d30c5e51e452b7844b26e004ca7773381ad80edbe"
+      }
+    },
+    {
+      "epoch": 42,
+      "amass_mse": 0.004569638957982533,
+      "style_mse": 0.0030124439141582114,
+      "per_subset": {
+        "BMLmovi": 0.004864711161644664,
+        "BioMotionLab_NTroje": 0.0028949801591807043,
+        "CMU": 0.0024737760624702785,
+        "KIT": 0.0034472031831683124,
+        "MPI_HDM05": 0.009167524223448709
+      },
+      "source": {
+        "100style": {
+          "samples": 300053,
+          "mse": 0.0031634110491722822
+        },
+        "amass": {
+          "samples": 300053,
+          "mse": 0.0050688860937952995
+        }
+      },
+      "amass_probes": 100,
+      "style_probes": 100,
+      "probe_integrity": {
+        "amass": {
+          "probe_count": 100,
+          "training_clips": 10682,
+          "development_clips": 818,
+          "expected_ids_sha256": "5cab250baf80650cdd82a80512180728fef17b390b47230d28a16b2941c3c56c",
+          "observed_ids_sha256": "5cab250baf80650cdd82a80512180728fef17b390b47230d28a16b2941c3c56c"
+        },
+        "style": {
+          "probe_count": 100,
+          "training_clips": 610,
+          "development_clips": 100,
+          "expected_ids_sha256": "d433a79a64e350d97e3d17747287af2164352434e3d4dcf62f7fd3ebb02c4ca9",
+          "observed_ids_sha256": "d433a79a64e350d97e3d17747287af2164352434e3d4dcf62f7fd3ebb02c4ca9"
+        },
+        "partition_splits_disjoint": true,
+        "probes_in_development": true,
+        "probes_excluded_from_training": true,
+        "exact_report_membership": true,
+        "seed_timestep_coverage": true,
+        "reference_content_disjoint": true
+      },
+      "report_sha256": {
+        "$REMOTE_REPO/runs/partition_v3_resume_e11_20_20261101/train/amass_development/epoch_0042.json": "d02f8528fab134729d727b08e9b5a628078c75fff6801cc21137a2427895d4ed",
+        "$REMOTE_REPO/runs/partition_v3_resume_e11_20_20261101/train/development/epoch_0042.json": "6a249e50e5fe1f301a83511c9dd1f0d45c5dd6300c89a48a601f8b7b815ff971",
+        "$REMOTE_REPO/runs/partition_v3_resume_e11_20_20261101/train/source_metrics_epoch_0042.json": "5414c5fc957eea5c658c277c19a718f802626d1d99390ea0465667e7e7bb6c45"
+      }
+    },
+    {
+      "epoch": 43,
+      "amass_mse": 0.004572916571269162,
+      "style_mse": 0.003053793973485881,
+      "per_subset": {
+        "BMLmovi": 0.004950044435099698,
+        "BioMotionLab_NTroje": 0.002941435284446925,
+        "CMU": 0.0024904348469135585,
+        "KIT": 0.0034725485100352673,
+        "MPI_HDM05": 0.009010119779850357
+      },
+      "source": {
+        "100style": {
+          "samples": 300053,
+          "mse": 0.003150031203404069
+        },
+        "amass": {
+          "samples": 300053,
+          "mse": 0.005060991272330284
+        }
+      },
+      "amass_probes": 100,
+      "style_probes": 100,
+      "probe_integrity": {
+        "amass": {
+          "probe_count": 100,
+          "training_clips": 10682,
+          "development_clips": 818,
+          "expected_ids_sha256": "5cab250baf80650cdd82a80512180728fef17b390b47230d28a16b2941c3c56c",
+          "observed_ids_sha256": "5cab250baf80650cdd82a80512180728fef17b390b47230d28a16b2941c3c56c"
+        },
+        "style": {
+          "probe_count": 100,
+          "training_clips": 610,
+          "development_clips": 100,
+          "expected_ids_sha256": "d433a79a64e350d97e3d17747287af2164352434e3d4dcf62f7fd3ebb02c4ca9",
+          "observed_ids_sha256": "d433a79a64e350d97e3d17747287af2164352434e3d4dcf62f7fd3ebb02c4ca9"
+        },
+        "partition_splits_disjoint": true,
+        "probes_in_development": true,
+        "probes_excluded_from_training": true,
+        "exact_report_membership": true,
+        "seed_timestep_coverage": true,
+        "reference_content_disjoint": true
+      },
+      "report_sha256": {
+        "$REMOTE_REPO/runs/partition_v3_resume_e11_20_20261101/train/amass_development/epoch_0043.json": "0941838cda575bd97efdc0e2b3325453311f8220457395ff1dd002e830382632",
+        "$REMOTE_REPO/runs/partition_v3_resume_e11_20_20261101/train/development/epoch_0043.json": "973ff468d3cd5e0ce175c0b242f84a441494e8156d6f7c77f442c0f3a417eaf0",
+        "$REMOTE_REPO/runs/partition_v3_resume_e11_20_20261101/train/source_metrics_epoch_0043.json": "66635dc8cfbc87a101629b0a2f82d8297b9991b6607bfe8a3639e7de5a0a6216"
+      }
+    },
+    {
+      "epoch": 44,
+      "amass_mse": 0.004590175588964485,
+      "style_mse": 0.003030497411491524,
+      "per_subset": {
+        "BMLmovi": 0.004833822821819922,
+        "BioMotionLab_NTroje": 0.0028558310543303376,
+        "CMU": 0.002332329411729006,
+        "KIT": 0.0034794202030752784,
+        "MPI_HDM05": 0.009449474453867878
+      },
+      "source": {
+        "100style": {
+          "samples": 300053,
+          "mse": 0.0031336864922195673
+        },
+        "amass": {
+          "samples": 300053,
+          "mse": 0.005048295948654413
+        }
+      },
+      "amass_probes": 100,
+      "style_probes": 100,
+      "probe_integrity": {
+        "amass": {
+          "probe_count": 100,
+          "training_clips": 10682,
+          "development_clips": 818,
+          "expected_ids_sha256": "5cab250baf80650cdd82a80512180728fef17b390b47230d28a16b2941c3c56c",
+          "observed_ids_sha256": "5cab250baf80650cdd82a80512180728fef17b390b47230d28a16b2941c3c56c"
+        },
+        "style": {
+          "probe_count": 100,
+          "training_clips": 610,
+          "development_clips": 100,
+          "expected_ids_sha256": "d433a79a64e350d97e3d17747287af2164352434e3d4dcf62f7fd3ebb02c4ca9",
+          "observed_ids_sha256": "d433a79a64e350d97e3d17747287af2164352434e3d4dcf62f7fd3ebb02c4ca9"
+        },
+        "partition_splits_disjoint": true,
+        "probes_in_development": true,
+        "probes_excluded_from_training": true,
+        "exact_report_membership": true,
+        "seed_timestep_coverage": true,
+        "reference_content_disjoint": true
+      },
+      "report_sha256": {
+        "$REMOTE_REPO/runs/partition_v3_resume_e11_20_20261101/train/amass_development/epoch_0044.json": "41fbdcfcb9f0a7ce03ed6e496838dc7064496ed69c4f8a76f62f7ae9700ae2bf",
+        "$REMOTE_REPO/runs/partition_v3_resume_e11_20_20261101/train/development/epoch_0044.json": "c1c147b6631a9d151c728d209dffe8d86acf3c9481f6face4b867458c81300a3",
+        "$REMOTE_REPO/runs/partition_v3_resume_e11_20_20261101/train/source_metrics_epoch_0044.json": "3bfc646d29d4915ea7ed21516e7f8b27e15a7854e28d7dcdf8ca852bbe2a023e"
+      }
+    },
+    {
+      "epoch": 45,
+      "amass_mse": 0.0044308346658363,
+      "style_mse": 0.0030630724820366593,
+      "per_subset": {
+        "BMLmovi": 0.004491518947179429,
+        "BioMotionLab_NTroje": 0.0028245885274372994,
+        "CMU": 0.002259151773978374,
+        "KIT": 0.0034230589622893603,
+        "MPI_HDM05": 0.00915585511829704
+      },
+      "source": {
+        "100style": {
+          "samples": 300053,
+          "mse": 0.0031328729819506407
+        },
+        "amass": {
+          "samples": 300053,
+          "mse": 0.00503427442163229
+        }
+      },
+      "amass_probes": 100,
+      "style_probes": 100,
+      "probe_integrity": {
+        "amass": {
+          "probe_count": 100,
+          "training_clips": 10682,
+          "development_clips": 818,
+          "expected_ids_sha256": "5cab250baf80650cdd82a80512180728fef17b390b47230d28a16b2941c3c56c",
+          "observed_ids_sha256": "5cab250baf80650cdd82a80512180728fef17b390b47230d28a16b2941c3c56c"
+        },
+        "style": {
+          "probe_count": 100,
+          "training_clips": 610,
+          "development_clips": 100,
+          "expected_ids_sha256": "d433a79a64e350d97e3d17747287af2164352434e3d4dcf62f7fd3ebb02c4ca9",
+          "observed_ids_sha256": "d433a79a64e350d97e3d17747287af2164352434e3d4dcf62f7fd3ebb02c4ca9"
+        },
+        "partition_splits_disjoint": true,
+        "probes_in_development": true,
+        "probes_excluded_from_training": true,
+        "exact_report_membership": true,
+        "seed_timestep_coverage": true,
+        "reference_content_disjoint": true
+      },
+      "report_sha256": {
+        "$REMOTE_REPO/runs/partition_v3_resume_e11_20_20261101/train/amass_development/epoch_0045.json": "422dc4167b5413f7f74109c178b635e31848a527e3dbc89b39b24630e4796b82",
+        "$REMOTE_REPO/runs/partition_v3_resume_e11_20_20261101/train/development/epoch_0045.json": "7cc6f9a6860fc1c19ca4fa7cf5573d11ea128d877eee915228430b6e948128bc",
+        "$REMOTE_REPO/runs/partition_v3_resume_e11_20_20261101/train/source_metrics_epoch_0045.json": "ee914a199c031fce21d255e31e02d3af9c8aa0a8e1307fa06ffb681e39c5a117"
+      }
+    },
+    {
+      "epoch": 46,
+      "amass_mse": 0.004559422128659207,
+      "style_mse": 0.0030427665042952867,
+      "per_subset": {
+        "BMLmovi": 0.0046840582574077414,
+        "BioMotionLab_NTroje": 0.002825507847592235,
+        "CMU": 0.002427736446770723,
+        "KIT": 0.003364485365091241,
+        "MPI_HDM05": 0.009495322726434097
+      },
+      "source": {
+        "100style": {
+          "samples": 300053,
+          "mse": 0.0031189173460006714
+        },
+        "amass": {
+          "samples": 300053,
+          "mse": 0.005014668218791485
+        }
+      },
+      "amass_probes": 100,
+      "style_probes": 100,
+      "probe_integrity": {
+        "amass": {
+          "probe_count": 100,
+          "training_clips": 10682,
+          "development_clips": 818,
+          "expected_ids_sha256": "5cab250baf80650cdd82a80512180728fef17b390b47230d28a16b2941c3c56c",
+          "observed_ids_sha256": "5cab250baf80650cdd82a80512180728fef17b390b47230d28a16b2941c3c56c"
+        },
+        "style": {
+          "probe_count": 100,
+          "training_clips": 610,
+          "development_clips": 100,
+          "expected_ids_sha256": "d433a79a64e350d97e3d17747287af2164352434e3d4dcf62f7fd3ebb02c4ca9",
+          "observed_ids_sha256": "d433a79a64e350d97e3d17747287af2164352434e3d4dcf62f7fd3ebb02c4ca9"
+        },
+        "partition_splits_disjoint": true,
+        "probes_in_development": true,
+        "probes_excluded_from_training": true,
+        "exact_report_membership": true,
+        "seed_timestep_coverage": true,
+        "reference_content_disjoint": true
+      },
+      "report_sha256": {
+        "$REMOTE_REPO/runs/partition_v3_resume_e11_20_20261101/train/amass_development/epoch_0046.json": "a7bd63d6b2b54979e2b59a4cc799256391c72decf758d414aa08762dec7f946c",
+        "$REMOTE_REPO/runs/partition_v3_resume_e11_20_20261101/train/development/epoch_0046.json": "db675f7ee355ac693a898b842a21b6503a849287c7ef09a5e59c3f9d2503290c",
+        "$REMOTE_REPO/runs/partition_v3_resume_e11_20_20261101/train/source_metrics_epoch_0046.json": "2a2f03cdada0ecaf29849ab145a78b92d96b46cefc575136e87f2e380a80f5fd"
+      }
+    },
+    {
+      "epoch": 47,
+      "amass_mse": 0.00456855871481821,
+      "style_mse": 0.0030080758369877003,
+      "per_subset": {
+        "BMLmovi": 0.004794218279857887,
+        "BioMotionLab_NTroje": 0.0028167151773232034,
+        "CMU": 0.0022708907061314678,
+        "KIT": 0.0034933789022034032,
+        "MPI_HDM05": 0.009467590508575086
+      },
+      "source": {
+        "100style": {
+          "samples": 300053,
+          "mse": 0.003117748536169529
+        },
+        "amass": {
+          "samples": 300053,
+          "mse": 0.00501432316377759
+        }
+      },
+      "amass_probes": 100,
+      "style_probes": 100,
+      "probe_integrity": {
+        "amass": {
+          "probe_count": 100,
+          "training_clips": 10682,
+          "development_clips": 818,
+          "expected_ids_sha256": "5cab250baf80650cdd82a80512180728fef17b390b47230d28a16b2941c3c56c",
+          "observed_ids_sha256": "5cab250baf80650cdd82a80512180728fef17b390b47230d28a16b2941c3c56c"
+        },
+        "style": {
+          "probe_count": 100,
+          "training_clips": 610,
+          "development_clips": 100,
+          "expected_ids_sha256": "d433a79a64e350d97e3d17747287af2164352434e3d4dcf62f7fd3ebb02c4ca9",
+          "observed_ids_sha256": "d433a79a64e350d97e3d17747287af2164352434e3d4dcf62f7fd3ebb02c4ca9"
+        },
+        "partition_splits_disjoint": true,
+        "probes_in_development": true,
+        "probes_excluded_from_training": true,
+        "exact_report_membership": true,
+        "seed_timestep_coverage": true,
+        "reference_content_disjoint": true
+      },
+      "report_sha256": {
+        "$REMOTE_REPO/runs/partition_v3_resume_e11_20_20261101/train/amass_development/epoch_0047.json": "8410e0122115fdfcf8716aaf4ea574e356a3256e7ab7a175a2402ef46601896e",
+        "$REMOTE_REPO/runs/partition_v3_resume_e11_20_20261101/train/development/epoch_0047.json": "3f50912521fbb4cbdae4b9b51f15eb72c558fc18d4e4442680b045eba5cbbdb4",
+        "$REMOTE_REPO/runs/partition_v3_resume_e11_20_20261101/train/source_metrics_epoch_0047.json": "6d85cbb98993a73bdf12be7ebaa48b0d49ed9c89a6c3883be2270b774ac746bf"
+      }
+    },
+    {
+      "epoch": 48,
+      "amass_mse": 0.004547095761736272,
+      "style_mse": 0.0030141456779529106,
+      "per_subset": {
+        "BMLmovi": 0.00459930192300817,
+        "BioMotionLab_NTroje": 0.00299639130680589,
+        "CMU": 0.0026053588331706123,
+        "KIT": 0.003421479550161166,
+        "MPI_HDM05": 0.009112947195535525
+      },
+      "source": {
+        "100style": {
+          "samples": 300053,
+          "mse": 0.0031068315729498863
+        },
+        "amass": {
+          "samples": 300053,
+          "mse": 0.005008141044527292
+        }
+      },
+      "amass_probes": 100,
+      "style_probes": 100,
+      "probe_integrity": {
+        "amass": {
+          "probe_count": 100,
+          "training_clips": 10682,
+          "development_clips": 818,
+          "expected_ids_sha256": "5cab250baf80650cdd82a80512180728fef17b390b47230d28a16b2941c3c56c",
+          "observed_ids_sha256": "5cab250baf80650cdd82a80512180728fef17b390b47230d28a16b2941c3c56c"
+        },
+        "style": {
+          "probe_count": 100,
+          "training_clips": 610,
+          "development_clips": 100,
+          "expected_ids_sha256": "d433a79a64e350d97e3d17747287af2164352434e3d4dcf62f7fd3ebb02c4ca9",
+          "observed_ids_sha256": "d433a79a64e350d97e3d17747287af2164352434e3d4dcf62f7fd3ebb02c4ca9"
+        },
+        "partition_splits_disjoint": true,
+        "probes_in_development": true,
+        "probes_excluded_from_training": true,
+        "exact_report_membership": true,
+        "seed_timestep_coverage": true,
+        "reference_content_disjoint": true
+      },
+      "report_sha256": {
+        "$REMOTE_REPO/runs/partition_v3_resume_e11_20_20261101/train/amass_development/epoch_0048.json": "712b7a7877c7149dbb16faedc8f6026b39e982da73cadf79e08fd755be0bb654",
+        "$REMOTE_REPO/runs/partition_v3_resume_e11_20_20261101/train/development/epoch_0048.json": "ba039611a01dbe3547a1a35305f2676b751e433e9a42aad4b2d326916b3ea901",
+        "$REMOTE_REPO/runs/partition_v3_resume_e11_20_20261101/train/source_metrics_epoch_0048.json": "14cda9da2a61795145736b40ea02f57ade1148a20c12802cb118dc0cbfa51074"
+      }
+    },
+    {
+      "epoch": 49,
+      "amass_mse": 0.004646419743148727,
+      "style_mse": 0.0029716418143652845,
+      "per_subset": {
+        "BMLmovi": 0.005132767775648972,
+        "BioMotionLab_NTroje": 0.0030895888914528767,
+        "CMU": 0.0022304410515062044,
+        "KIT": 0.003520510988528258,
+        "MPI_HDM05": 0.00925879000860732
+      },
+      "source": {
+        "100style": {
+          "samples": 300053,
+          "mse": 0.0030970359221100807
+        },
+        "amass": {
+          "samples": 300053,
+          "mse": 0.005011738743633032
+        }
+      },
+      "amass_probes": 100,
+      "style_probes": 100,
+      "probe_integrity": {
+        "amass": {
+          "probe_count": 100,
+          "training_clips": 10682,
+          "development_clips": 818,
+          "expected_ids_sha256": "5cab250baf80650cdd82a80512180728fef17b390b47230d28a16b2941c3c56c",
+          "observed_ids_sha256": "5cab250baf80650cdd82a80512180728fef17b390b47230d28a16b2941c3c56c"
+        },
+        "style": {
+          "probe_count": 100,
+          "training_clips": 610,
+          "development_clips": 100,
+          "expected_ids_sha256": "d433a79a64e350d97e3d17747287af2164352434e3d4dcf62f7fd3ebb02c4ca9",
+          "observed_ids_sha256": "d433a79a64e350d97e3d17747287af2164352434e3d4dcf62f7fd3ebb02c4ca9"
+        },
+        "partition_splits_disjoint": true,
+        "probes_in_development": true,
+        "probes_excluded_from_training": true,
+        "exact_report_membership": true,
+        "seed_timestep_coverage": true,
+        "reference_content_disjoint": true
+      },
+      "report_sha256": {
+        "$REMOTE_REPO/runs/partition_v3_resume_e11_20_20261101/train/amass_development/epoch_0049.json": "ee021bb953444c6de170dfb4d3e7120f79356d6f6b35b4d4047d0d9e31eb5489",
+        "$REMOTE_REPO/runs/partition_v3_resume_e11_20_20261101/train/development/epoch_0049.json": "793b09c5af845ccc8b10d7c2e922058fa52636a5404797f0b5d39064d08ea9d9",
+        "$REMOTE_REPO/runs/partition_v3_resume_e11_20_20261101/train/source_metrics_epoch_0049.json": "fa59235d052b2f0164809025548d2b0d49b41eaef7bd6c2e609611a0e27aab2b"
+      }
+    },
+    {
+      "epoch": 50,
+      "amass_mse": 0.004462100709060906,
+      "style_mse": 0.0030005464957866936,
+      "per_subset": {
+        "BMLmovi": 0.005030358368094312,
+        "BioMotionLab_NTroje": 0.0028202822380990256,
+        "CMU": 0.002201590550612309,
+        "KIT": 0.003291845365674817,
+        "MPI_HDM05": 0.008966427022824065
+      },
+      "source": {
+        "100style": {
+          "samples": 300053,
+          "mse": 0.003090378362685442
+        },
+        "amass": {
+          "samples": 300053,
+          "mse": 0.00498370174318552
+        }
+      },
+      "amass_probes": 100,
+      "style_probes": 100,
+      "probe_integrity": {
+        "amass": {
+          "probe_count": 100,
+          "training_clips": 10682,
+          "development_clips": 818,
+          "expected_ids_sha256": "5cab250baf80650cdd82a80512180728fef17b390b47230d28a16b2941c3c56c",
+          "observed_ids_sha256": "5cab250baf80650cdd82a80512180728fef17b390b47230d28a16b2941c3c56c"
+        },
+        "style": {
+          "probe_count": 100,
+          "training_clips": 610,
+          "development_clips": 100,
+          "expected_ids_sha256": "d433a79a64e350d97e3d17747287af2164352434e3d4dcf62f7fd3ebb02c4ca9",
+          "observed_ids_sha256": "d433a79a64e350d97e3d17747287af2164352434e3d4dcf62f7fd3ebb02c4ca9"
+        },
+        "partition_splits_disjoint": true,
+        "probes_in_development": true,
+        "probes_excluded_from_training": true,
+        "exact_report_membership": true,
+        "seed_timestep_coverage": true,
+        "reference_content_disjoint": true
+      },
+      "report_sha256": {
+        "$REMOTE_REPO/runs/partition_v3_resume_e11_20_20261101/train/amass_development/epoch_0050.json": "a2cbafd3ed16f8d383af386e165dc6111271bb3ff67c388d68af75ad6214a385",
+        "$REMOTE_REPO/runs/partition_v3_resume_e11_20_20261101/train/development/epoch_0050.json": "3cad39dc0b77eebc23eb664b14f082eaa3467a183c1c067c21107412e1ff9413",
+        "$REMOTE_REPO/runs/partition_v3_resume_e11_20_20261101/train/source_metrics_epoch_0050.json": "2a5aafeb78312d66df2697a4f479b47793e9cd6abefa03e5bc029dbee32ce0a7"
+      }
+    },
+    {
+      "epoch": 51,
+      "amass_mse": 0.0044628029775776665,
+      "style_mse": 0.003025439977500355,
+      "per_subset": {
+        "BMLmovi": 0.004828758335497696,
+        "BioMotionLab_NTroje": 0.002900221511663403,
+        "CMU": 0.0022903374479938065,
+        "KIT": 0.0033892070365254766,
+        "MPI_HDM05": 0.008905490556207952
+      },
+      "source": {
+        "100style": {
+          "samples": 300053,
+          "mse": 0.0030844134744256735
+        },
+        "amass": {
+          "samples": 300053,
+          "mse": 0.004985377192497253
+        }
+      },
+      "amass_probes": 100,
+      "style_probes": 100,
+      "probe_integrity": {
+        "amass": {
+          "probe_count": 100,
+          "training_clips": 10682,
+          "development_clips": 818,
+          "expected_ids_sha256": "5cab250baf80650cdd82a80512180728fef17b390b47230d28a16b2941c3c56c",
+          "observed_ids_sha256": "5cab250baf80650cdd82a80512180728fef17b390b47230d28a16b2941c3c56c"
+        },
+        "style": {
+          "probe_count": 100,
+          "training_clips": 610,
+          "development_clips": 100,
+          "expected_ids_sha256": "d433a79a64e350d97e3d17747287af2164352434e3d4dcf62f7fd3ebb02c4ca9",
+          "observed_ids_sha256": "d433a79a64e350d97e3d17747287af2164352434e3d4dcf62f7fd3ebb02c4ca9"
+        },
+        "partition_splits_disjoint": true,
+        "probes_in_development": true,
+        "probes_excluded_from_training": true,
+        "exact_report_membership": true,
+        "seed_timestep_coverage": true,
+        "reference_content_disjoint": true
+      },
+      "report_sha256": {
+        "$REMOTE_REPO/runs/partition_v3_resume_e11_20_20261101/train/amass_development/epoch_0051.json": "2e56bdc4731bd47dd8c099fd3a69b28f268ac8cfc97702d9cb15c8dfef0fe474",
+        "$REMOTE_REPO/runs/partition_v3_resume_e11_20_20261101/train/development/epoch_0051.json": "c12efde976ae968e3299d7014d7c2890eb01129dc413aeb4e406c08fb66198fb",
+        "$REMOTE_REPO/runs/partition_v3_resume_e11_20_20261101/train/source_metrics_epoch_0051.json": "55e5834e42dc63bdf270ba6795a879c206c20b77ab333fca0f031ded9f00eb95"
+      }
+    }
+  ],
+  "limitations": [
+    "Clip/folder disjointness does not establish cross-collection biological subject independence.",
+    "Denoising probes do not establish rollout quality or paper-equivalent performance."
+  ]
+}

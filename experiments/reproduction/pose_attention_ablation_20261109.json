@@ -1,0 +1,736 @@
+{
+  "manifest": {
+    "status": "complete",
+    "checkpoint_sha256": "3aac342b6b27639a908da579bae40049e0c36d7f096a52297727c1e48d35ab47",
+    "source_sha256": "0525325540c699c5c5e3648485bbd48dc392ca1077d5c1816f8992ccdfc1893d",
+    "data_sha256": "62f9d5562a76fa716d38f8f5591969d5bd6fab664f85b3b3b45435c13aa62e84",
+    "epoch": 100,
+    "seeds": [
+      2026,
+      2027,
+      2028
+    ],
+    "pose_biases": [
+      -1.0,
+      -1.5,
+      -2.0
+    ],
+    "difference_bias": -1.0,
+    "style_bias": 2.0,
+    "weights": [
+      0.0,
+      0.25,
+      0.5,
+      0.55,
+      0.6,
+      0.65,
+      0.7,
+      0.8,
+      1.0
+    ],
+    "neutral": {
+      "filename": "100STYLE/Neutral/Neutral_FW.bvh",
+      "start": 1779
+    },
+    "cases": [
+      {
+        "case": "Aeroplane_Dinosaur",
+        "references": [
+          {
+            "style": "Aeroplane",
+            "filename": "100STYLE/Aeroplane/Aeroplane_FW.bvh",
+            "start": 1690,
+            "length": 150
+          },
+          {
+            "style": "Dinosaur",
+            "filename": "100STYLE/Dinosaur/Dinosaur_FW.bvh",
+            "start": 2070,
+            "length": 150
+          }
+        ]
+      },
+      {
+        "case": "Aeroplane_Zombie",
+        "references": [
+          {
+            "style": "Aeroplane",
+            "filename": "100STYLE/Aeroplane/Aeroplane_FW.bvh",
+            "start": 1690,
+            "length": 150
+          },
+          {
+            "style": "Zombie",
+            "filename": "100STYLE/Zombie/Zombie_FW.bvh",
+            "start": 2334,
+            "length": 150
+          }
+        ]
+      },
+      {
+        "case": "Dinosaur_Zombie",
+        "references": [
+          {
+            "style": "Dinosaur",
+            "filename": "100STYLE/Dinosaur/Dinosaur_FW.bvh",
+            "start": 2070,
+            "length": 150
+          },
+          {
+            "style": "Zombie",
+            "filename": "100STYLE/Zombie/Zombie_FW.bvh",
+            "start": 2334,
+            "length": 150
+          }
+        ]
+      }
+    ],
+    "straight_seconds": 4,
+    "steering_seconds": 8,
+    "warmup_seconds": 4,
+    "steering_command_segments": [
+      [
+        0.8,
+        0.0,
+        0.0
+      ],
+      [
+        0.8,
+        0.0,
+        0.6
+      ],
+      [
+        0.8,
+        0.0,
+        -0.6
+      ],
+      [
+        0.4,
+        0.2,
+        0.0
+      ]
+    ],
+    "segment_seconds": 2,
+    "steering_blend": 0.6,
+    "protocol": "Independent Neutral-start weight grid; baseline endpoint warmups shared across biases for paired A/B history steering holds. Reset full CPU RNG before each scored rollout; bias variants must consume identical random streams. Generated history and corrected trajectories may diverge; this is an autoregressive intervention, not fixed-trajectory replay.",
+    "caveats": "Development diagnostics on seen named styles. Mean-pose projection is not style accuracy. Toe-height sliding is a joint-centre proxy with coverage. No physics validation or paper-equivalence claim; no default or training changes.",
+    "scored_rollouts": 297,
+    "exact_controls": 9
+  },
+  "analysis": {
+    "cases": {
+      "Aeroplane_Dinosaur": {
+        "-1.0": {
+          "grid": {
+            "command_position_error_cm": 1.4437950452168782,
+            "command_yaw_error_deg": 0.8534157772858938,
+            "root_relative_accel_rms_m_s2": 5.223378781919126,
+            "seam_step_p95_cm": 1.7870255066426817,
+            "seam_accel_p95_m_s2": 10.908745082219442,
+            "ankle_horizontal_speed_cm_frame": 2.977727174207016,
+            "toe_slide_cm_frame": 0.9492661712462442,
+            "toe_contact_fraction": 0.47440699126092384,
+            "clips_without_contact": 0,
+            "n": 27
+          },
+          "steering": {
+            "command_position_error_cm": 1.2527543703715007,
+            "command_yaw_error_deg": 1.4635867476463318,
+            "root_relative_accel_rms_m_s2": 5.073091904322307,
+            "seam_step_p95_cm": 1.9890022836625574,
+            "seam_accel_p95_m_s2": 12.171498107910153,
+            "ankle_horizontal_speed_cm_frame": 2.6515699923038483,
+            "toe_slide_cm_frame": 1.1316312093001146,
+            "toe_contact_fraction": 0.518341307814992,
+            "clips_without_contact": 0,
+            "n": 6
+          },
+          "curve_mean": [
+            0.0,
+            0.027219807373957596,
+            0.07471868051863619,
+            0.10671137774708389,
+            0.8975721606521123,
+            0.9445478382770354,
+            0.9570476302079639,
+            0.978086713941492,
+            1.0
+          ],
+          "curve_min": [
+            0.0,
+            0.025485901049866744,
+            0.06892748602164904,
+            0.09705315038784326,
+            0.8744704654193503,
+            0.9419790785516119,
+            0.9561743959175822,
+            0.9763367493373442,
+            1.0
+          ],
+          "curve_max": [
+            0.0,
+            0.02819911326841668,
+            0.07925668564177478,
+            0.11464122425996508,
+            0.9129700765475718,
+            0.9463080203715908,
+            0.9579367653760623,
+            0.9794126549199174,
+            1.0
+          ],
+          "max_slope_mean": 15.817215658100588,
+          "own_max_slope_mean": 15.817215658100588,
+          "own_linear_deviation_mean": 0.235400497493214,
+          "endpoint_drift_cm": 0.0,
+          "endpoint_span_ratio": 1.0,
+          "late_history_gap_cm": 2.363859567170342
+        },
+        "-1.5": {
+          "grid": {
+            "command_position_error_cm": 1.586872317172863,
+            "command_yaw_error_deg": 0.8633805380927192,
+            "root_relative_accel_rms_m_s2": 5.443700172283031,
+            "seam_step_p95_cm": 1.8132870423573035,
+            "seam_accel_p95_m_s2": 11.942190300976787,
+            "ankle_horizontal_speed_cm_frame": 2.9995380245425083,
+            "toe_slide_cm_frame": 1.077210142097039,
+            "toe_contact_fraction": 0.4937578027465668,
+            "clips_without_contact": 0,
+            "n": 27
+          },
+          "steering": {
+            "command_position_error_cm": 1.2934618989626567,
+            "command_yaw_error_deg": 1.6584575374921162,
+            "root_relative_accel_rms_m_s2": 5.123838504155477,
+            "seam_step_p95_cm": 2.0536217807481685,
+            "seam_accel_p95_m_s2": 13.377840932210285,
+            "ankle_horizontal_speed_cm_frame": 2.6725804743667445,
+            "toe_slide_cm_frame": 1.229378993970802,
+            "toe_contact_fraction": 0.529505582137161,
+            "clips_without_contact": 0,
+            "n": 6
+          },
+          "curve_mean": [
+            -0.0014538191416175357,
+            0.021375432137680617,
+            0.07244101235358537,
+            0.10930299828656002,
+            0.9038369978021265,
+            0.9375409305188569,
+            0.953113222859686,
+            0.9683659386088427,
+            0.9844423268847423
+          ],
+          "curve_min": [
+            -0.0031637386793958652,
+            0.01908654369642456,
+            0.0656752607937337,
+            0.09672631383966263,
+            0.897896552671728,
+            0.9352274795597985,
+            0.9523091284906784,
+            0.9679245336762032,
+            0.9816014661221308
+          ],
+          "curve_max": [
+            0.0008007409831438111,
+            0.022662986075339252,
+            0.07695556592384296,
+            0.11862935920176623,
+            0.908188203231325,
+            0.9402748382984993,
+            0.9538748967771632,
+            0.9689038965303657,
+            0.9868323123341205
+          ],
+          "max_slope_mean": 15.89067999031135,
+          "own_max_slope_mean": 16.11824337679803,
+          "own_linear_deviation_mean": 0.2402409556080409,
+          "endpoint_drift_cm": 0.623477358991901,
+          "endpoint_span_ratio": 0.9966070254643759,
+          "late_history_gap_cm": 0.1791919782893577
+        },
+        "-2.0": {
+          "grid": {
+            "command_position_error_cm": 1.664649000874272,
+            "command_yaw_error_deg": 0.8544738071936148,
+            "root_relative_accel_rms_m_s2": 5.619430700937907,
+            "seam_step_p95_cm": 2.0358176822601646,
+            "seam_accel_p95_m_s2": 12.810223166147866,
+            "ankle_horizontal_speed_cm_frame": 3.022770349074293,
+            "toe_slide_cm_frame": 1.1876751026150367,
+            "toe_contact_fraction": 0.49667082813150226,
+            "clips_without_contact": 0,
+            "n": 27
+          },
+          "steering": {
+            "command_position_error_cm": 1.302647074063619,
+            "command_yaw_error_deg": 1.6791635354359944,
+            "root_relative_accel_rms_m_s2": 5.435395399729411,
+            "seam_step_p95_cm": 2.235839910184344,
+            "seam_accel_p95_m_s2": 14.312423785527548,
+            "ankle_horizontal_speed_cm_frame": 2.693072954813639,
+            "toe_slide_cm_frame": 1.2941551101900604,
+            "toe_contact_fraction": 0.5350877192982456,
+            "clips_without_contact": 0,
+            "n": 6
+          },
+          "curve_mean": [
+            -0.0013920395836286988,
+            0.017189622439250235,
+            0.0727150093239874,
+            0.12440877813305111,
+            0.8911211681327099,
+            0.9302859612285332,
+            0.9487922299149875,
+            0.9683307744304138,
+            0.9721549624418794
+          ],
+          "curve_min": [
+            -0.0033673840499158798,
+            0.016147774412843378,
+            0.06392373423903489,
+            0.10576739994106149,
+            0.8747755455520795,
+            0.9274387075655047,
+            0.9459646606231474,
+            0.9673769596195465,
+            0.9697050038766557
+          ],
+          "curve_max": [
+            -0.0003068099519202964,
+            0.018662753883919084,
+            0.07778121298683202,
+            0.13712541389073857,
+            0.9033463044796712,
+            0.9352631482765356,
+            0.9512721393711031,
+            0.9696362012643381,
+            0.9744578685620509
+          ],
+          "max_slope_mean": 15.334247799993198,
+          "own_max_slope_mean": 15.750946760081332,
+          "own_linear_deviation_mean": 0.24126711660643943,
+          "endpoint_drift_cm": 1.1415378501017888,
+          "endpoint_span_ratio": 0.9747509161631266,
+          "late_history_gap_cm": 0.04226292282207093
+        }
+      },
+      "Aeroplane_Zombie": {
+        "-1.0": {
+          "grid": {
+            "command_position_error_cm": 1.117018496548688,
+            "command_yaw_error_deg": 0.6235987036316483,
+            "root_relative_accel_rms_m_s2": 4.346284486629345,
+            "seam_step_p95_cm": 1.8342028713474672,
+            "seam_accel_p95_m_s2": 8.880001027495771,
+            "ankle_horizontal_speed_cm_frame": 2.738663878429819,
+            "toe_slide_cm_frame": 1.9922148269594346,
+            "toe_contact_fraction": 0.5114440282979609,
+            "clips_without_contact": 0,
+            "n": 27
+          },
+          "steering": {
+            "command_position_error_cm": 1.3742377559343975,
+            "command_yaw_error_deg": 1.1609320044517517,
+            "root_relative_accel_rms_m_s2": 4.249738375345866,
+            "seam_step_p95_cm": 1.993761050204436,
+            "seam_accel_p95_m_s2": 10.129885212580362,
+            "ankle_horizontal_speed_cm_frame": 2.458768958846728,
+            "toe_slide_cm_frame": 2.1175171531109895,
+            "toe_contact_fraction": 0.40749601275917063,
+            "clips_without_contact": 0,
+            "n": 6
+          },
+          "curve_mean": [
+            0.0,
+            0.04129065953589531,
+            0.1538355222803978,
+            0.21761822099466707,
+            0.33668987082500124,
+            0.5720567352822127,
+            0.7963570599214899,
+            0.933307659793496,
+            1.0
+          ],
+          "curve_min": [
+            0.0,
+            0.041002062690547174,
+            0.14067896096116556,
+            0.19238905807677167,
+            0.28567577695351853,
+            0.48327923780793214,
+            0.749727352480777,
+            0.9237933403646835,
+            1.0
+          ],
+          "curve_max": [
+            0.0,
+            0.041491188585544396,
+            0.1671021484512227,
+            0.24256133483834577,
+            0.38435729336776736,
+            0.6453421769230112,
+            0.8362980502471911,
+            0.9436213278385933,
+            1.0
+          ],
+          "max_slope_mean": 5.166301647933771,
+          "own_max_slope_mean": 5.166301647933771,
+          "own_linear_deviation_mean": 0.16201930119964578,
+          "endpoint_drift_cm": 0.0,
+          "endpoint_span_ratio": 1.0,
+          "late_history_gap_cm": 0.0839412755643328
+        },
+        "-1.5": {
+          "grid": {
+            "command_position_error_cm": 1.342794378598531,
+            "command_yaw_error_deg": 0.6875171297126346,
+            "root_relative_accel_rms_m_s2": 4.530118747993752,
+            "seam_step_p95_cm": 1.8499649333319175,
+            "seam_accel_p95_m_s2": 9.615924315982395,
+            "ankle_horizontal_speed_cm_frame": 2.7494064497726933,
+            "toe_slide_cm_frame": 2.0524958793274655,
+            "toe_contact_fraction": 0.521223470661673,
+            "clips_without_contact": 0,
+            "n": 27
+          },
+          "steering": {
+            "command_position_error_cm": 1.5185200969378154,
+            "command_yaw_error_deg": 1.1564456820487976,
+            "root_relative_accel_rms_m_s2": 4.567050139109294,
+            "seam_step_p95_cm": 1.9628034640724457,
+            "seam_accel_p95_m_s2": 12.620484081904094,
+            "ankle_horizontal_speed_cm_frame": 2.458983100950718,
+            "toe_slide_cm_frame": 2.183365453624357,
+            "toe_contact_fraction": 0.4130781499202552,
+            "clips_without_contact": 0,
+            "n": 6
+          },
+          "curve_mean": [
+            -0.0032991489323355907,
+            0.03701732426572732,
+            0.15310259981489008,
+            0.21868474585911593,
+            0.33532377578886385,
+            0.5426287391716546,
+            0.7491710234073686,
+            0.9073636371769619,
+            0.986427842643559
+          ],
+          "curve_min": [
+            -0.004074419858338889,
+            0.0355911174281583,
+            0.1348652547526542,
+            0.18661637463627603,
+            0.2768493299923739,
+            0.4510577887269265,
+            0.6907666139259185,
+            0.8930772455770457,
+            0.9845504798441186
+          ],
+          "curve_max": [
+            -0.002610932081717185,
+            0.03939862129172355,
+            0.17198798879251645,
+            0.24994520362647588,
+            0.38702360151052817,
+            0.614315807030089,
+            0.7969664018448879,
+            0.9219021991436138,
+            0.9877389420655573
+          ],
+          "max_slope_mean": 4.582768377418744,
+          "own_max_slope_mean": 4.630574360110317,
+          "own_linear_deviation_mean": 0.1570816211944849,
+          "endpoint_drift_cm": 0.5158759575958053,
+          "endpoint_span_ratio": 1.0028472940127056,
+          "late_history_gap_cm": 0.04218107812145414
+        },
+        "-2.0": {
+          "grid": {
+            "command_position_error_cm": 1.5027265548706055,
+            "command_yaw_error_deg": 0.7373038276478097,
+            "root_relative_accel_rms_m_s2": 4.663354405650386,
+            "seam_step_p95_cm": 1.8216856572501086,
+            "seam_accel_p95_m_s2": 10.918056926020869,
+            "ankle_horizontal_speed_cm_frame": 2.767780699111797,
+            "toe_slide_cm_frame": 2.1767657019186095,
+            "toe_contact_fraction": 0.5235122763212651,
+            "clips_without_contact": 0,
+            "n": 27
+          },
+          "steering": {
+            "command_position_error_cm": 1.6175121863683064,
+            "command_yaw_error_deg": 1.1522762179374695,
+            "root_relative_accel_rms_m_s2": 4.865283012390137,
+            "seam_step_p95_cm": 2.1232812696446977,
+            "seam_accel_p95_m_s2": 14.231012916564941,
+            "ankle_horizontal_speed_cm_frame": 2.4582880238691964,
+            "toe_slide_cm_frame": 2.2362519787680375,
+            "toe_contact_fraction": 0.41188197767145135,
+            "clips_without_contact": 0,
+            "n": 6
+          },
+          "curve_mean": [
+            -0.005874311267788261,
+            0.03379678986868207,
+            0.15185184532326546,
+            0.21920946728903837,
+            0.3338501203192547,
+            0.5194271733316191,
+            0.710322449459612,
+            0.8868074584418398,
+            0.9766346498663415
+          ],
+          "curve_min": [
+            -0.0075499706221328336,
+            0.03190002958024053,
+            0.13271656395656123,
+            0.18501437019552977,
+            0.2734223562533539,
+            0.43097000590592943,
+            0.6453919415599682,
+            0.8692663999160825,
+            0.9739274295850301
+          ],
+          "curve_max": [
+            -0.005000341878181413,
+            0.035932697314550885,
+            0.17098431884726029,
+            0.2514728536336004,
+            0.3858945466937989,
+            0.5892121732655421,
+            0.7638423387840787,
+            0.9048142012238404,
+            0.9787728238879356
+          ],
+          "max_slope_mean": 4.09070296692371,
+          "own_max_slope_mean": 4.163595085171335,
+          "own_linear_deviation_mean": 0.15559299330821616,
+          "endpoint_drift_cm": 0.8781533222645521,
+          "endpoint_span_ratio": 1.0080824693044026,
+          "late_history_gap_cm": 0.048168625244215946
+        }
+      },
+      "Dinosaur_Zombie": {
+        "-1.0": {
+          "grid": {
+            "command_position_error_cm": 1.0758946869108412,
+            "command_yaw_error_deg": 1.1663109461466472,
+            "root_relative_accel_rms_m_s2": 4.794243000171803,
+            "seam_step_p95_cm": 1.6465062147903222,
+            "seam_accel_p95_m_s2": 10.60038400755988,
+            "ankle_horizontal_speed_cm_frame": 2.8575891628861427,
+            "toe_slide_cm_frame": 1.5040899422474023,
+            "toe_contact_fraction": 0.5459841864336247,
+            "clips_without_contact": 0,
+            "n": 27
+          },
+          "steering": {
+            "command_position_error_cm": 1.0571972529093425,
+            "command_yaw_error_deg": 1.1874677340189617,
+            "root_relative_accel_rms_m_s2": 4.554782708485921,
+            "seam_step_p95_cm": 1.6239883455758293,
+            "seam_accel_p95_m_s2": 11.592026408513386,
+            "ankle_horizontal_speed_cm_frame": 2.4755997272829213,
+            "toe_slide_cm_frame": 1.6891934836685532,
+            "toe_contact_fraction": 0.5705741626794258,
+            "clips_without_contact": 0,
+            "n": 6
+          },
+          "curve_mean": [
+            0.0,
+            0.06183635961048959,
+            0.6536753351100236,
+            0.849358724846483,
+            0.8847305667437908,
+            0.9078592240459432,
+            0.9262341882283041,
+            0.9561971454058265,
+            1.0
+          ],
+          "curve_min": [
+            0.0,
+            0.0566946290720786,
+            0.5609902930821561,
+            0.8458388400512523,
+            0.8800407171073273,
+            0.9035122256909468,
+            0.9225828264151377,
+            0.9543164217912419,
+            1.0
+          ],
+          "curve_max": [
+            0.0,
+            0.06717867931323104,
+            0.740773395641027,
+            0.8541376771914015,
+            0.8897015899743966,
+            0.9119744415740456,
+            0.9295379388709192,
+            0.9581697562280438,
+            1.0
+          ],
+          "max_slope_mean": 4.118748332254172,
+          "own_max_slope_mean": 4.118748332254172,
+          "own_linear_deviation_mean": 0.17402431386332015,
+          "endpoint_drift_cm": 0.0,
+          "endpoint_span_ratio": 1.0,
+          "late_history_gap_cm": 0.0024254581508860915
+        },
+        "-1.5": {
+          "grid": {
+            "command_position_error_cm": 1.219181427249202,
+            "command_yaw_error_deg": 1.2144934733708699,
+            "root_relative_accel_rms_m_s2": 5.043409806710702,
+            "seam_step_p95_cm": 1.6891397670325305,
+            "seam_accel_p95_m_s2": 11.630986372629799,
+            "ankle_horizontal_speed_cm_frame": 2.8686969644493527,
+            "toe_slide_cm_frame": 1.6147851268435407,
+            "toe_contact_fraction": 0.5507698709945901,
+            "clips_without_contact": 0,
+            "n": 27
+          },
+          "steering": {
+            "command_position_error_cm": 1.1776187022527058,
+            "command_yaw_error_deg": 1.2430407404899597,
+            "root_relative_accel_rms_m_s2": 4.886130412419637,
+            "seam_step_p95_cm": 1.773306808123986,
+            "seam_accel_p95_m_s2": 13.33119422594706,
+            "ankle_horizontal_speed_cm_frame": 2.492959207544724,
+            "toe_slide_cm_frame": 1.7996356538211289,
+            "toe_contact_fraction": 0.578548644338118,
+            "clips_without_contact": 0,
+            "n": 6
+          },
+          "curve_mean": [
+            0.02099368011332475,
+            0.06678859124294688,
+            0.6567767080175122,
+            0.8389493584929332,
+            0.878694161346306,
+            0.904235323425227,
+            0.9244772411683811,
+            0.9584382732203688,
+            0.9979102285249201
+          ],
+          "curve_min": [
+            0.018741983529647784,
+            0.06377162790227703,
+            0.597952223481105,
+            0.8352430018275747,
+            0.87436246865472,
+            0.9006943797549877,
+            0.9220683956072604,
+            0.9575231662116584,
+            0.9953008410031084
+          ],
+          "curve_max": [
+            0.023272748678385625,
+            0.06876805773802448,
+            0.7171483296220493,
+            0.8426148438172322,
+            0.8824750365742895,
+            0.9072096160371065,
+            0.9266911463634824,
+            0.9592643812737445,
+            0.9993440712412168
+          ],
+          "max_slope_mean": 3.720662223983615,
+          "own_max_slope_mean": 3.809285362519727,
+          "own_linear_deviation_mean": 0.17307702682071913,
+          "endpoint_drift_cm": 0.6722370395436883,
+          "endpoint_span_ratio": 0.9951520959536234,
+          "late_history_gap_cm": 0.017025313930692693
+        },
+        "-2.0": {
+          "grid": {
+            "command_position_error_cm": 1.3174996905856662,
+            "command_yaw_error_deg": 1.2420715932492856,
+            "root_relative_accel_rms_m_s2": 5.285263388245194,
+            "seam_step_p95_cm": 1.859934867049257,
+            "seam_accel_p95_m_s2": 12.587858804066977,
+            "ankle_horizontal_speed_cm_frame": 2.8974935481393778,
+            "toe_slide_cm_frame": 1.7688435046361533,
+            "toe_contact_fraction": 0.5609654598418643,
+            "clips_without_contact": 0,
+            "n": 27
+          },
+          "steering": {
+            "command_position_error_cm": 1.269958734512329,
+            "command_yaw_error_deg": 1.2853590448697407,
+            "root_relative_accel_rms_m_s2": 5.2801633675893145,
+            "seam_step_p95_cm": 2.132229693233967,
+            "seam_accel_p95_m_s2": 14.575845861434935,
+            "ankle_horizontal_speed_cm_frame": 2.520862532158693,
+            "toe_slide_cm_frame": 1.8158018589019775,
+            "toe_contact_fraction": 0.5741626794258373,
+            "clips_without_contact": 0,
+            "n": 6
+          },
+          "curve_mean": [
+            0.037404814308867655,
+            0.06685016024721542,
+            0.6387140373300098,
+            0.8290792930477657,
+            0.8756719942155636,
+            0.9045986476552176,
+            0.9272732062035818,
+            0.9607064626234503,
+            0.9953680589464732
+          ],
+          "curve_min": [
+            0.0371433037399493,
+            0.06620520574510969,
+            0.6041364987017429,
+            0.8270534863326379,
+            0.8729900457263492,
+            0.9028091309485283,
+            0.9258897592444911,
+            0.9571193108411731,
+            0.9921709917237138
+          ],
+          "curve_max": [
+            0.03771750486158017,
+            0.06751797157970778,
+            0.6770732692469104,
+            0.8320122190192883,
+            0.8790867965855592,
+            0.9074803397777533,
+            0.9286927151250651,
+            0.9636921617746073,
+            0.9973686740902352
+          ],
+          "max_slope_mean": 3.8073051143551138,
+          "own_max_slope_mean": 3.975720451552745,
+          "own_linear_deviation_mean": 0.17182067202465454,
+          "endpoint_drift_cm": 1.208322076126933,
+          "endpoint_span_ratio": 0.9719849626223246,
+          "late_history_gap_cm": 0.0023116282439635447
+        }
+      }
+    },
+    "interpretation": "Exploratory paired development diagnostics; continuity and toe sliding are kinematic proxies, not physical validity or paper scores."
+  },
+  "validation": {
+    "status": "pass",
+    "scored_rollouts": 297,
+    "warmups": 18,
+    "archives": 315,
+    "exact_baseline_controls": 9,
+    "paired_rng_and_attention_checks": 297,
+    "gif_frames": {
+      "Aeroplane_Dinosaur/grid.gif": 30,
+      "Aeroplane_Dinosaur/steering.gif": 30,
+      "Dinosaur_Zombie/grid.gif": 30,
+      "Dinosaur_Zombie/steering.gif": 30,
+      "Aeroplane_Zombie/grid.gif": 30,
+      "Aeroplane_Zombie/steering.gif": 30
+    },
+    "finite": true,
+    "unique_rows": true,
+    "links": 11,
+    "focused_tests": 5
+  }
+}

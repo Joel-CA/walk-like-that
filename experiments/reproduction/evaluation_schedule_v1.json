@@ -1,0 +1,3410 @@
+{
+  "version": 1,
+  "styles": [
+    "Aeroplane",
+    "Akimbo",
+    "Angry",
+    "ArmsAboveHead",
+    "ArmsBehindBack",
+    "ArmsBySide",
+    "ArmsFolded",
+    "Balance",
+    "BeatChest",
+    "BentForward",
+    "BentKnees",
+    "BigSteps",
+    "BouncyLeft",
+    "BouncyRight",
+    "Cat",
+    "Chicken",
+    "CrossOver",
+    "Crouched",
+    "CrowdAvoidance",
+    "Depressed",
+    "Dinosaur",
+    "DragLeftLeg",
+    "DragRightLeg",
+    "Drunk",
+    "DuckFoot",
+    "Elated",
+    "FairySteps",
+    "Flapping",
+    "FlickLegs",
+    "Followed",
+    "GracefulArms",
+    "HandsBetweenLegs",
+    "HandsInPockets",
+    "Heavyset",
+    "HighKnees",
+    "InTheDark",
+    "KarateChop",
+    "Kick",
+    "LawnMower",
+    "LeanBack",
+    "LeanLeft",
+    "LeanRight",
+    "LeftHop",
+    "LegsApart",
+    "LimpLeft",
+    "LimpRight",
+    "LookUp",
+    "Lunge",
+    "March",
+    "Monk",
+    "Morris",
+    "Neutral",
+    "Old",
+    "OnHeels",
+    "OnPhoneLeft",
+    "OnPhoneRight",
+    "OnToesBentForward",
+    "OnToesCrouched",
+    "PendulumHands",
+    "Penguin",
+    "PigeonToed",
+    "Proud",
+    "Punch",
+    "Quail",
+    "RaisedLeftArm",
+    "RaisedRightArm",
+    "RightHop",
+    "Roadrunner",
+    "Robot",
+    "Rocket",
+    "Rushed",
+    "ShieldedLeft",
+    "ShieldedRight",
+    "Skip",
+    "SlideFeet",
+    "SpinAntiClock",
+    "SpinClock",
+    "Star",
+    "StartStop",
+    "Stiff",
+    "Strutting",
+    "Superman",
+    "Swat",
+    "Sweep",
+    "Swimming",
+    "SwingArmsRound",
+    "SwingShoulders",
+    "Teapot",
+    "Tiptoe",
+    "TogetherStep",
+    "TwoFootJump",
+    "WalkingStickLeft",
+    "WalkingStickRight",
+    "Waving",
+    "WhirlArms",
+    "WideLegs",
+    "WiggleHips",
+    "WildArms",
+    "WildLegs",
+    "Zombie"
+  ],
+  "dataset_identity": {
+    "content_sha256": "304dbc22700e1af8c97fa3eb4a11238a7ef49b99dde7e68590baea78701a0c93",
+    "skeleton_sha256": "94c122af605e5e958dce3709136c13d8b100aa30e50db6fc9b7c3348f4505559"
+  },
+  "references": {
+    "Aeroplane": [
+      {
+        "filename": "Aeroplane/Aeroplane_ID.bvh",
+        "start": 142,
+        "length": 150
+      },
+      {
+        "filename": "Aeroplane/Aeroplane_TR1.bvh",
+        "start": 1360,
+        "length": 150
+      },
+      {
+        "filename": "Aeroplane/Aeroplane_BR.bvh",
+        "start": 1244,
+        "length": 150
+      },
+      {
+        "filename": "Aeroplane/Aeroplane_SR.bvh",
+        "start": 554,
+        "length": 150
+      },
+      {
+        "filename": "Aeroplane/Aeroplane_SW.bvh",
+        "start": 1281,
+        "length": 150
+      },
+      {
+        "filename": "Aeroplane/Aeroplane_FR.bvh",
+        "start": 957,
+        "length": 150
+      }
+    ],
+    "Akimbo": [
+      {
+        "filename": "Akimbo/Akimbo_SW.bvh",
+        "start": 1388,
+        "length": 150
+      },
+      {
+        "filename": "Akimbo/Akimbo_BW.bvh",
+        "start": 1803,
+        "length": 150
+      },
+      {
+        "filename": "Akimbo/Akimbo_ID.bvh",
+        "start": 104,
+        "length": 150
+      },
+      {
+        "filename": "Akimbo/Akimbo_FR.bvh",
+        "start": 855,
+        "length": 150
+      },
+      {
+        "filename": "Akimbo/Akimbo_FW.bvh",
+        "start": 1630,
+        "length": 150
+      },
+      {
+        "filename": "Akimbo/Akimbo_SR.bvh",
+        "start": 512,
+        "length": 150
+      }
+    ],
+    "Angry": [
+      {
+        "filename": "Angry/Angry_BW.bvh",
+        "start": 926,
+        "length": 150
+      },
+      {
+        "filename": "Angry/Angry_FR.bvh",
+        "start": 567,
+        "length": 150
+      },
+      {
+        "filename": "Angry/Angry_TR1.bvh",
+        "start": 1602,
+        "length": 150
+      },
+      {
+        "filename": "Angry/Angry_BR.bvh",
+        "start": 590,
+        "length": 150
+      },
+      {
+        "filename": "Angry/Angry_FW.bvh",
+        "start": 884,
+        "length": 150
+      },
+      {
+        "filename": "Angry/Angry_ID.bvh",
+        "start": 122,
+        "length": 150
+      }
+    ],
+    "ArmsAboveHead": [
+      {
+        "filename": "ArmsAboveHead/ArmsAboveHead_BR.bvh",
+        "start": 866,
+        "length": 150
+      },
+      {
+        "filename": "ArmsAboveHead/ArmsAboveHead_TR1.bvh",
+        "start": 1289,
+        "length": 150
+      },
+      {
+        "filename": "ArmsAboveHead/ArmsAboveHead_SW.bvh",
+        "start": 1092,
+        "length": 150
+      },
+      {
+        "filename": "ArmsAboveHead/ArmsAboveHead_FW.bvh",
+        "start": 1405,
+        "length": 150
+      },
+      {
+        "filename": "ArmsAboveHead/ArmsAboveHead_BW.bvh",
+        "start": 1512,
+        "length": 150
+      },
+      {
+        "filename": "ArmsAboveHead/ArmsAboveHead_SR.bvh",
+        "start": 505,
+        "length": 150
+      }
+    ],
+    "ArmsBehindBack": [
+      {
+        "filename": "ArmsBehindBack/ArmsBehindBack_FW.bvh",
+        "start": 1545,
+        "length": 150
+      },
+      {
+        "filename": "ArmsBehindBack/ArmsBehindBack_TR1.bvh",
+        "start": 1182,
+        "length": 150
+      },
+      {
+        "filename": "ArmsBehindBack/ArmsBehindBack_SW.bvh",
+        "start": 1070,
+        "length": 150
+      },
+      {
+        "filename": "ArmsBehindBack/ArmsBehindBack_FR.bvh",
+        "start": 896,
+        "length": 150
+      },
+      {
+        "filename": "ArmsBehindBack/ArmsBehindBack_SR.bvh",
+        "start": 558,
+        "length": 150
+      },
+      {
+        "filename": "ArmsBehindBack/ArmsBehindBack_ID.bvh",
+        "start": 188,
+        "length": 150
+      }
+    ],
+    "ArmsBySide": [
+      {
+        "filename": "ArmsBySide/ArmsBySide_FW.bvh",
+        "start": 1617,
+        "length": 150
+      },
+      {
+        "filename": "ArmsBySide/ArmsBySide_BW.bvh",
+        "start": 1589,
+        "length": 150
+      },
+      {
+        "filename": "ArmsBySide/ArmsBySide_FR.bvh",
+        "start": 804,
+        "length": 150
+      },
+      {
+        "filename": "ArmsBySide/ArmsBySide_SR.bvh",
+        "start": 536,
+        "length": 150
+      },
+      {
+        "filename": "ArmsBySide/ArmsBySide_BR.bvh",
+        "start": 873,
+        "length": 150
+      },
+      {
+        "filename": "ArmsBySide/ArmsBySide_SW.bvh",
+        "start": 1108,
+        "length": 150
+      }
+    ],
+    "ArmsFolded": [
+      {
+        "filename": "ArmsFolded/ArmsFolded_FR.bvh",
+        "start": 910,
+        "length": 150
+      },
+      {
+        "filename": "ArmsFolded/ArmsFolded_TR1.bvh",
+        "start": 1227,
+        "length": 150
+      },
+      {
+        "filename": "ArmsFolded/ArmsFolded_SW.bvh",
+        "start": 1216,
+        "length": 150
+      },
+      {
+        "filename": "ArmsFolded/ArmsFolded_BR.bvh",
+        "start": 878,
+        "length": 150
+      },
+      {
+        "filename": "ArmsFolded/ArmsFolded_BW.bvh",
+        "start": 1683,
+        "length": 150
+      },
+      {
+        "filename": "ArmsFolded/ArmsFolded_SR.bvh",
+        "start": 522,
+        "length": 150
+      }
+    ],
+    "Balance": [
+      {
+        "filename": "Balance/Balance_SR.bvh",
+        "start": 525,
+        "length": 150
+      },
+      {
+        "filename": "Balance/Balance_FW.bvh",
+        "start": 3102,
+        "length": 150
+      },
+      {
+        "filename": "Balance/Balance_ID.bvh",
+        "start": 136,
+        "length": 150
+      },
+      {
+        "filename": "Balance/Balance_BW.bvh",
+        "start": 2100,
+        "length": 150
+      },
+      {
+        "filename": "Balance/Balance_SW.bvh",
+        "start": 1462,
+        "length": 150
+      },
+      {
+        "filename": "Balance/Balance_FR.bvh",
+        "start": 1140,
+        "length": 150
+      }
+    ],
+    "BeatChest": [
+      {
+        "filename": "BeatChest/BeatChest_FR.bvh",
+        "start": 761,
+        "length": 150
+      },
+      {
+        "filename": "BeatChest/BeatChest_BR.bvh",
+        "start": 869,
+        "length": 150
+      },
+      {
+        "filename": "BeatChest/BeatChest_BW.bvh",
+        "start": 1610,
+        "length": 150
+      },
+      {
+        "filename": "BeatChest/BeatChest_FW.bvh",
+        "start": 1860,
+        "length": 150
+      },
+      {
+        "filename": "BeatChest/BeatChest_SR.bvh",
+        "start": 429,
+        "length": 150
+      },
+      {
+        "filename": "BeatChest/BeatChest_TR1.bvh",
+        "start": 1422,
+        "length": 150
+      }
+    ],
+    "BentForward": [
+      {
+        "filename": "BentForward/BentForward_BR.bvh",
+        "start": 888,
+        "length": 150
+      },
+      {
+        "filename": "BentForward/BentForward_SR.bvh",
+        "start": 521,
+        "length": 150
+      },
+      {
+        "filename": "BentForward/BentForward_TR1.bvh",
+        "start": 1680,
+        "length": 150
+      },
+      {
+        "filename": "BentForward/BentForward_SW.bvh",
+        "start": 1091,
+        "length": 150
+      },
+      {
+        "filename": "BentForward/BentForward_BW.bvh",
+        "start": 1447,
+        "length": 150
+      },
+      {
+        "filename": "BentForward/BentForward_FW.bvh",
+        "start": 1520,
+        "length": 150
+      }
+    ],
+    "BentKnees": [
+      {
+        "filename": "BentKnees/BentKnees_FW.bvh",
+        "start": 1813,
+        "length": 150
+      },
+      {
+        "filename": "BentKnees/BentKnees_BR.bvh",
+        "start": 1100,
+        "length": 150
+      },
+      {
+        "filename": "BentKnees/BentKnees_FR.bvh",
+        "start": 987,
+        "length": 150
+      },
+      {
+        "filename": "BentKnees/BentKnees_BW.bvh",
+        "start": 1751,
+        "length": 150
+      },
+      {
+        "filename": "BentKnees/BentKnees_ID.bvh",
+        "start": 152,
+        "length": 150
+      },
+      {
+        "filename": "BentKnees/BentKnees_SW.bvh",
+        "start": 1187,
+        "length": 150
+      }
+    ],
+    "BigSteps": [
+      {
+        "filename": "BigSteps/BigSteps_ID.bvh",
+        "start": 137,
+        "length": 150
+      },
+      {
+        "filename": "BigSteps/BigSteps_BR.bvh",
+        "start": 783,
+        "length": 150
+      },
+      {
+        "filename": "BigSteps/BigSteps_FR.bvh",
+        "start": 628,
+        "length": 150
+      },
+      {
+        "filename": "BigSteps/BigSteps_FW.bvh",
+        "start": 1248,
+        "length": 150
+      },
+      {
+        "filename": "BigSteps/BigSteps_BW.bvh",
+        "start": 1221,
+        "length": 150
+      },
+      {
+        "filename": "BigSteps/BigSteps_TR1.bvh",
+        "start": 1892,
+        "length": 150
+      }
+    ],
+    "BouncyLeft": [
+      {
+        "filename": "BouncyLeft/BouncyLeft_BW.bvh",
+        "start": 1263,
+        "length": 150
+      },
+      {
+        "filename": "BouncyLeft/BouncyLeft_FW.bvh",
+        "start": 1271,
+        "length": 150
+      },
+      {
+        "filename": "BouncyLeft/BouncyLeft_BR.bvh",
+        "start": 953,
+        "length": 150
+      },
+      {
+        "filename": "BouncyLeft/BouncyLeft_SW.bvh",
+        "start": 1057,
+        "length": 150
+      },
+      {
+        "filename": "BouncyLeft/BouncyLeft_TR2.bvh",
+        "start": 1497,
+        "length": 150
+      },
+      {
+        "filename": "BouncyLeft/BouncyLeft_SR.bvh",
+        "start": 533,
+        "length": 150
+      },
+      {
+        "filename": "BouncyLeft/BouncyLeft_FR.bvh",
+        "start": 841,
+        "length": 150
+      }
+    ],
+    "BouncyRight": [
+      {
+        "filename": "BouncyRight/BouncyRight_BR.bvh",
+        "start": 874,
+        "length": 150
+      },
+      {
+        "filename": "BouncyRight/BouncyRight_ID.bvh",
+        "start": 64,
+        "length": 150
+      },
+      {
+        "filename": "BouncyRight/BouncyRight_SW.bvh",
+        "start": 1014,
+        "length": 150
+      },
+      {
+        "filename": "BouncyRight/BouncyRight_SR.bvh",
+        "start": 588,
+        "length": 150
+      },
+      {
+        "filename": "BouncyRight/BouncyRight_FR.bvh",
+        "start": 904,
+        "length": 150
+      },
+      {
+        "filename": "BouncyRight/BouncyRight_FW.bvh",
+        "start": 1449,
+        "length": 150
+      },
+      {
+        "filename": "BouncyRight/BouncyRight_TR2.bvh",
+        "start": 1380,
+        "length": 150
+      }
+    ],
+    "Cat": [
+      {
+        "filename": "Cat/Cat_SR.bvh",
+        "start": 422,
+        "length": 150
+      },
+      {
+        "filename": "Cat/Cat_SW.bvh",
+        "start": 1359,
+        "length": 150
+      },
+      {
+        "filename": "Cat/Cat_BW.bvh",
+        "start": 2044,
+        "length": 150
+      },
+      {
+        "filename": "Cat/Cat_FR.bvh",
+        "start": 954,
+        "length": 150
+      },
+      {
+        "filename": "Cat/Cat_TR1.bvh",
+        "start": 3139,
+        "length": 150
+      },
+      {
+        "filename": "Cat/Cat_BR.bvh",
+        "start": 1070,
+        "length": 150
+      }
+    ],
+    "Chicken": [
+      {
+        "filename": "Chicken/Chicken_ID.bvh",
+        "start": 56,
+        "length": 150
+      },
+      {
+        "filename": "Chicken/Chicken_BR.bvh",
+        "start": 834,
+        "length": 150
+      },
+      {
+        "filename": "Chicken/Chicken_FW.bvh",
+        "start": 1826,
+        "length": 150
+      },
+      {
+        "filename": "Chicken/Chicken_SR.bvh",
+        "start": 509,
+        "length": 150
+      },
+      {
+        "filename": "Chicken/Chicken_SW.bvh",
+        "start": 1133,
+        "length": 150
+      },
+      {
+        "filename": "Chicken/Chicken_TR1.bvh",
+        "start": 1783,
+        "length": 150
+      }
+    ],
+    "CrossOver": [
+      {
+        "filename": "CrossOver/CrossOver_SW.bvh",
+        "start": 1442,
+        "length": 150
+      },
+      {
+        "filename": "CrossOver/CrossOver_BR.bvh",
+        "start": 1275,
+        "length": 150
+      },
+      {
+        "filename": "CrossOver/CrossOver_SR.bvh",
+        "start": 581,
+        "length": 150
+      },
+      {
+        "filename": "CrossOver/CrossOver_BW.bvh",
+        "start": 2284,
+        "length": 150
+      },
+      {
+        "filename": "CrossOver/CrossOver_TR1.bvh",
+        "start": 2749,
+        "length": 150
+      },
+      {
+        "filename": "CrossOver/CrossOver_FR.bvh",
+        "start": 1042,
+        "length": 150
+      }
+    ],
+    "Crouched": [
+      {
+        "filename": "Crouched/Crouched_SW.bvh",
+        "start": 1087,
+        "length": 150
+      },
+      {
+        "filename": "Crouched/Crouched_ID.bvh",
+        "start": 95,
+        "length": 150
+      },
+      {
+        "filename": "Crouched/Crouched_BW.bvh",
+        "start": 1696,
+        "length": 150
+      },
+      {
+        "filename": "Crouched/Crouched_FW.bvh",
+        "start": 1508,
+        "length": 150
+      },
+      {
+        "filename": "Crouched/Crouched_FR.bvh",
+        "start": 930,
+        "length": 150
+      },
+      {
+        "filename": "Crouched/Crouched_BR.bvh",
+        "start": 1031,
+        "length": 150
+      }
+    ],
+    "CrowdAvoidance": [
+      {
+        "filename": "CrowdAvoidance/CrowdAvoidance_SR.bvh",
+        "start": 523,
+        "length": 150
+      },
+      {
+        "filename": "CrowdAvoidance/CrowdAvoidance_SW.bvh",
+        "start": 1558,
+        "length": 150
+      },
+      {
+        "filename": "CrowdAvoidance/CrowdAvoidance_FW.bvh",
+        "start": 1724,
+        "length": 150
+      },
+      {
+        "filename": "CrowdAvoidance/CrowdAvoidance_FR.bvh",
+        "start": 809,
+        "length": 150
+      },
+      {
+        "filename": "CrowdAvoidance/CrowdAvoidance_ID.bvh",
+        "start": 112,
+        "length": 150
+      },
+      {
+        "filename": "CrowdAvoidance/CrowdAvoidance_TR1.bvh",
+        "start": 2569,
+        "length": 150
+      }
+    ],
+    "Depressed": [
+      {
+        "filename": "Depressed/Depressed_ID.bvh",
+        "start": 130,
+        "length": 150
+      },
+      {
+        "filename": "Depressed/Depressed_BW.bvh",
+        "start": 2096,
+        "length": 150
+      },
+      {
+        "filename": "Depressed/Depressed_BR.bvh",
+        "start": 1099,
+        "length": 150
+      },
+      {
+        "filename": "Depressed/Depressed_SW.bvh",
+        "start": 1683,
+        "length": 150
+      },
+      {
+        "filename": "Depressed/Depressed_SR.bvh",
+        "start": 552,
+        "length": 150
+      },
+      {
+        "filename": "Depressed/Depressed_FW.bvh",
+        "start": 2111,
+        "length": 150
+      }
+    ],
+    "Dinosaur": [
+      {
+        "filename": "Dinosaur/Dinosaur_BW.bvh",
+        "start": 1704,
+        "length": 150
+      },
+      {
+        "filename": "Dinosaur/Dinosaur_TR1.bvh",
+        "start": 2065,
+        "length": 150
+      },
+      {
+        "filename": "Dinosaur/Dinosaur_SR.bvh",
+        "start": 780,
+        "length": 150
+      },
+      {
+        "filename": "Dinosaur/Dinosaur_BR.bvh",
+        "start": 1148,
+        "length": 150
+      },
+      {
+        "filename": "Dinosaur/Dinosaur_FW.bvh",
+        "start": 2070,
+        "length": 150
+      },
+      {
+        "filename": "Dinosaur/Dinosaur_FR.bvh",
+        "start": 1034,
+        "length": 150
+      }
+    ],
+    "DragLeftLeg": [
+      {
+        "filename": "DragLeftLeg/DragLeftLeg_FW.bvh",
+        "start": 2346,
+        "length": 150
+      },
+      {
+        "filename": "DragLeftLeg/DragLeftLeg_BW.bvh",
+        "start": 1734,
+        "length": 150
+      },
+      {
+        "filename": "DragLeftLeg/DragLeftLeg_SW.bvh",
+        "start": 1247,
+        "length": 150
+      },
+      {
+        "filename": "DragLeftLeg/DragLeftLeg_TR1.bvh",
+        "start": 2569,
+        "length": 150
+      },
+      {
+        "filename": "DragLeftLeg/DragLeftLeg_SR.bvh",
+        "start": 584,
+        "length": 150
+      },
+      {
+        "filename": "DragLeftLeg/DragLeftLeg_ID.bvh",
+        "start": 160,
+        "length": 150
+      }
+    ],
+    "DragRightLeg": [
+      {
+        "filename": "DragRightLeg/DragRightLeg_BR.bvh",
+        "start": 1161,
+        "length": 150
+      },
+      {
+        "filename": "DragRightLeg/DragRightLeg_ID.bvh",
+        "start": 87,
+        "length": 150
+      },
+      {
+        "filename": "DragRightLeg/DragRightLeg_FW.bvh",
+        "start": 2594,
+        "length": 150
+      },
+      {
+        "filename": "DragRightLeg/DragRightLeg_SW.bvh",
+        "start": 1497,
+        "length": 150
+      },
+      {
+        "filename": "DragRightLeg/DragRightLeg_FR.bvh",
+        "start": 1119,
+        "length": 150
+      },
+      {
+        "filename": "DragRightLeg/DragRightLeg_BW.bvh",
+        "start": 1998,
+        "length": 150
+      }
+    ],
+    "Drunk": [
+      {
+        "filename": "Drunk/Drunk_ID.bvh",
+        "start": 107,
+        "length": 150
+      },
+      {
+        "filename": "Drunk/Drunk_SW.bvh",
+        "start": 1034,
+        "length": 150
+      },
+      {
+        "filename": "Drunk/Drunk_FR.bvh",
+        "start": 825,
+        "length": 150
+      },
+      {
+        "filename": "Drunk/Drunk_SR.bvh",
+        "start": 543,
+        "length": 150
+      },
+      {
+        "filename": "Drunk/Drunk_BW.bvh",
+        "start": 1485,
+        "length": 150
+      },
+      {
+        "filename": "Drunk/Drunk_FW.bvh",
+        "start": 1652,
+        "length": 150
+      }
+    ],
+    "DuckFoot": [
+      {
+        "filename": "DuckFoot/DuckFoot_TR1.bvh",
+        "start": 1999,
+        "length": 150
+      },
+      {
+        "filename": "DuckFoot/DuckFoot_SR.bvh",
+        "start": 629,
+        "length": 150
+      },
+      {
+        "filename": "DuckFoot/DuckFoot_ID.bvh",
+        "start": 160,
+        "length": 150
+      },
+      {
+        "filename": "DuckFoot/DuckFoot_FR.bvh",
+        "start": 1099,
+        "length": 150
+      },
+      {
+        "filename": "DuckFoot/DuckFoot_FW.bvh",
+        "start": 2568,
+        "length": 150
+      },
+      {
+        "filename": "DuckFoot/DuckFoot_BW.bvh",
+        "start": 3225,
+        "length": 150
+      }
+    ],
+    "Elated": [
+      {
+        "filename": "Elated/Elated_SW.bvh",
+        "start": 791,
+        "length": 150
+      },
+      {
+        "filename": "Elated/Elated_BW.bvh",
+        "start": 962,
+        "length": 150
+      },
+      {
+        "filename": "Elated/Elated_SR.bvh",
+        "start": 366,
+        "length": 150
+      },
+      {
+        "filename": "Elated/Elated_FW.bvh",
+        "start": 1043,
+        "length": 150
+      },
+      {
+        "filename": "Elated/Elated_BR.bvh",
+        "start": 812,
+        "length": 150
+      },
+      {
+        "filename": "Elated/Elated_FR.bvh",
+        "start": 841,
+        "length": 150
+      }
+    ],
+    "FairySteps": [
+      {
+        "filename": "FairySteps/FairySteps_BR.bvh",
+        "start": 1698,
+        "length": 150
+      },
+      {
+        "filename": "FairySteps/FairySteps_SR.bvh",
+        "start": 1387,
+        "length": 150
+      },
+      {
+        "filename": "FairySteps/FairySteps_ID.bvh",
+        "start": 55,
+        "length": 150
+      },
+      {
+        "filename": "FairySteps/FairySteps_FW.bvh",
+        "start": 3062,
+        "length": 150
+      },
+      {
+        "filename": "FairySteps/FairySteps_BW.bvh",
+        "start": 2573,
+        "length": 150
+      },
+      {
+        "filename": "FairySteps/FairySteps_TR1.bvh",
+        "start": 1996,
+        "length": 150
+      }
+    ],
+    "Flapping": [
+      {
+        "filename": "Flapping/Flapping_BW.bvh",
+        "start": 1151,
+        "length": 150
+      },
+      {
+        "filename": "Flapping/Flapping_FW.bvh",
+        "start": 1225,
+        "length": 150
+      },
+      {
+        "filename": "Flapping/Flapping_SW.bvh",
+        "start": 976,
+        "length": 150
+      },
+      {
+        "filename": "Flapping/Flapping_FR.bvh",
+        "start": 787,
+        "length": 150
+      },
+      {
+        "filename": "Flapping/Flapping_SR.bvh",
+        "start": 454,
+        "length": 150
+      },
+      {
+        "filename": "Flapping/Flapping_ID.bvh",
+        "start": 86,
+        "length": 150
+      }
+    ],
+    "FlickLegs": [
+      {
+        "filename": "FlickLegs/FlickLegs_FR.bvh",
+        "start": 1056,
+        "length": 150
+      },
+      {
+        "filename": "FlickLegs/FlickLegs_ID.bvh",
+        "start": 124,
+        "length": 150
+      },
+      {
+        "filename": "FlickLegs/FlickLegs_TR1.bvh",
+        "start": 2571,
+        "length": 150
+      },
+      {
+        "filename": "FlickLegs/FlickLegs_SW.bvh",
+        "start": 2122,
+        "length": 150
+      },
+      {
+        "filename": "FlickLegs/FlickLegs_SR.bvh",
+        "start": 513,
+        "length": 150
+      },
+      {
+        "filename": "FlickLegs/FlickLegs_BW.bvh",
+        "start": 2612,
+        "length": 150
+      }
+    ],
+    "Followed": [
+      {
+        "filename": "Followed/Followed_FR.bvh",
+        "start": 732,
+        "length": 150
+      },
+      {
+        "filename": "Followed/Followed_FW.bvh",
+        "start": 1129,
+        "length": 150
+      },
+      {
+        "filename": "Followed/Followed_SR.bvh",
+        "start": 507,
+        "length": 150
+      },
+      {
+        "filename": "Followed/Followed_ID.bvh",
+        "start": 125,
+        "length": 150
+      },
+      {
+        "filename": "Followed/Followed_BW.bvh",
+        "start": 1261,
+        "length": 150
+      },
+      {
+        "filename": "Followed/Followed_SW.bvh",
+        "start": 1035,
+        "length": 150
+      }
+    ],
+    "GracefulArms": [
+      {
+        "filename": "GracefulArms/GracefulArms_BW.bvh",
+        "start": 1358,
+        "length": 150
+      },
+      {
+        "filename": "GracefulArms/GracefulArms_SR.bvh",
+        "start": 413,
+        "length": 150
+      },
+      {
+        "filename": "GracefulArms/GracefulArms_ID.bvh",
+        "start": 86,
+        "length": 150
+      },
+      {
+        "filename": "GracefulArms/GracefulArms_SW.bvh",
+        "start": 1136,
+        "length": 150
+      },
+      {
+        "filename": "GracefulArms/GracefulArms_BR.bvh",
+        "start": 832,
+        "length": 150
+      },
+      {
+        "filename": "GracefulArms/GracefulArms_TR1.bvh",
+        "start": 2271,
+        "length": 150
+      }
+    ],
+    "HandsBetweenLegs": [
+      {
+        "filename": "HandsBetweenLegs/HandsBetweenLegs_TR1.bvh",
+        "start": 1344,
+        "length": 150
+      },
+      {
+        "filename": "HandsBetweenLegs/HandsBetweenLegs_ID.bvh",
+        "start": 91,
+        "length": 150
+      },
+      {
+        "filename": "HandsBetweenLegs/HandsBetweenLegs_TR2.bvh",
+        "start": 82,
+        "length": 150
+      },
+      {
+        "filename": "HandsBetweenLegs/HandsBetweenLegs_SR.bvh",
+        "start": 434,
+        "length": 150
+      },
+      {
+        "filename": "HandsBetweenLegs/HandsBetweenLegs_FW.bvh",
+        "start": 1538,
+        "length": 150
+      },
+      {
+        "filename": "HandsBetweenLegs/HandsBetweenLegs_FR.bvh",
+        "start": 806,
+        "length": 150
+      },
+      {
+        "filename": "HandsBetweenLegs/HandsBetweenLegs_BR.bvh",
+        "start": 830,
+        "length": 150
+      }
+    ],
+    "HandsInPockets": [
+      {
+        "filename": "HandsInPockets/HandsInPockets_TR1.bvh",
+        "start": 1449,
+        "length": 150
+      },
+      {
+        "filename": "HandsInPockets/HandsInPockets_BW.bvh",
+        "start": 1620,
+        "length": 150
+      },
+      {
+        "filename": "HandsInPockets/HandsInPockets_BR.bvh",
+        "start": 895,
+        "length": 150
+      },
+      {
+        "filename": "HandsInPockets/HandsInPockets_SW.bvh",
+        "start": 1162,
+        "length": 150
+      },
+      {
+        "filename": "HandsInPockets/HandsInPockets_FW.bvh",
+        "start": 1554,
+        "length": 150
+      },
+      {
+        "filename": "HandsInPockets/HandsInPockets_FR.bvh",
+        "start": 800,
+        "length": 150
+      }
+    ],
+    "Heavyset": [
+      {
+        "filename": "Heavyset/Heavyset_FW.bvh",
+        "start": 1555,
+        "length": 150
+      },
+      {
+        "filename": "Heavyset/Heavyset_FR.bvh",
+        "start": 900,
+        "length": 150
+      },
+      {
+        "filename": "Heavyset/Heavyset_SW.bvh",
+        "start": 1178,
+        "length": 150
+      },
+      {
+        "filename": "Heavyset/Heavyset_BR.bvh",
+        "start": 916,
+        "length": 150
+      },
+      {
+        "filename": "Heavyset/Heavyset_TR1.bvh",
+        "start": 1878,
+        "length": 150
+      },
+      {
+        "filename": "Heavyset/Heavyset_BW.bvh",
+        "start": 1585,
+        "length": 150
+      }
+    ],
+    "HighKnees": [
+      {
+        "filename": "HighKnees/HighKnees_FR.bvh",
+        "start": 1072,
+        "length": 150
+      },
+      {
+        "filename": "HighKnees/HighKnees_ID.bvh",
+        "start": 76,
+        "length": 150
+      },
+      {
+        "filename": "HighKnees/HighKnees_SW.bvh",
+        "start": 2040,
+        "length": 150
+      },
+      {
+        "filename": "HighKnees/HighKnees_FW.bvh",
+        "start": 2287,
+        "length": 150
+      },
+      {
+        "filename": "HighKnees/HighKnees_BW.bvh",
+        "start": 2345,
+        "length": 150
+      },
+      {
+        "filename": "HighKnees/HighKnees_SR.bvh",
+        "start": 794,
+        "length": 150
+      }
+    ],
+    "InTheDark": [
+      {
+        "filename": "InTheDark/InTheDark_SR.bvh",
+        "start": 516,
+        "length": 150
+      },
+      {
+        "filename": "InTheDark/InTheDark_ID.bvh",
+        "start": 174,
+        "length": 150
+      },
+      {
+        "filename": "InTheDark/InTheDark_FR.bvh",
+        "start": 991,
+        "length": 150
+      },
+      {
+        "filename": "InTheDark/InTheDark_TR1.bvh",
+        "start": 2319,
+        "length": 150
+      },
+      {
+        "filename": "InTheDark/InTheDark_SW.bvh",
+        "start": 1738,
+        "length": 150
+      },
+      {
+        "filename": "InTheDark/InTheDark_BR.bvh",
+        "start": 1103,
+        "length": 150
+      }
+    ],
+    "KarateChop": [
+      {
+        "filename": "KarateChop/KarateChop_ID.bvh",
+        "start": 85,
+        "length": 150
+      },
+      {
+        "filename": "KarateChop/KarateChop_BW.bvh",
+        "start": 1986,
+        "length": 150
+      },
+      {
+        "filename": "KarateChop/KarateChop_FR.bvh",
+        "start": 847,
+        "length": 150
+      },
+      {
+        "filename": "KarateChop/KarateChop_BR.bvh",
+        "start": 898,
+        "length": 150
+      },
+      {
+        "filename": "KarateChop/KarateChop_SR.bvh",
+        "start": 463,
+        "length": 150
+      },
+      {
+        "filename": "KarateChop/KarateChop_SW.bvh",
+        "start": 1270,
+        "length": 150
+      }
+    ],
+    "Kick": [
+      {
+        "filename": "Kick/Kick_FR.bvh",
+        "start": 1020,
+        "length": 150
+      },
+      {
+        "filename": "Kick/Kick_SW.bvh",
+        "start": 1904,
+        "length": 150
+      },
+      {
+        "filename": "Kick/Kick_SR.bvh",
+        "start": 556,
+        "length": 150
+      },
+      {
+        "filename": "Kick/Kick_BR.bvh",
+        "start": 1016,
+        "length": 150
+      },
+      {
+        "filename": "Kick/Kick_FW.bvh",
+        "start": 2113,
+        "length": 150
+      },
+      {
+        "filename": "Kick/Kick_BW.bvh",
+        "start": 2674,
+        "length": 150
+      }
+    ],
+    "LawnMower": [
+      {
+        "filename": "LawnMower/LawnMower_BR.bvh",
+        "start": 975,
+        "length": 150
+      },
+      {
+        "filename": "LawnMower/LawnMower_BW.bvh",
+        "start": 1698,
+        "length": 150
+      },
+      {
+        "filename": "LawnMower/LawnMower_TR1.bvh",
+        "start": 2137,
+        "length": 150
+      },
+      {
+        "filename": "LawnMower/LawnMower_SR.bvh",
+        "start": 536,
+        "length": 150
+      },
+      {
+        "filename": "LawnMower/LawnMower_ID.bvh",
+        "start": 137,
+        "length": 150
+      },
+      {
+        "filename": "LawnMower/LawnMower_FW.bvh",
+        "start": 1579,
+        "length": 150
+      }
+    ],
+    "LeanBack": [
+      {
+        "filename": "LeanBack/LeanBack_FR.bvh",
+        "start": 972,
+        "length": 150
+      },
+      {
+        "filename": "LeanBack/LeanBack_FW.bvh",
+        "start": 1886,
+        "length": 150
+      },
+      {
+        "filename": "LeanBack/LeanBack_BR.bvh",
+        "start": 1011,
+        "length": 150
+      },
+      {
+        "filename": "LeanBack/LeanBack_SR.bvh",
+        "start": 488,
+        "length": 150
+      },
+      {
+        "filename": "LeanBack/LeanBack_TR1.bvh",
+        "start": 1507,
+        "length": 150
+      },
+      {
+        "filename": "LeanBack/LeanBack_ID.bvh",
+        "start": 84,
+        "length": 150
+      }
+    ],
+    "LeanLeft": [
+      {
+        "filename": "LeanLeft/LeanLeft_TR1.bvh",
+        "start": 1799,
+        "length": 150
+      },
+      {
+        "filename": "LeanLeft/LeanLeft_BR.bvh",
+        "start": 1316,
+        "length": 150
+      },
+      {
+        "filename": "LeanLeft/LeanLeft_ID.bvh",
+        "start": 187,
+        "length": 150
+      },
+      {
+        "filename": "LeanLeft/LeanLeft_FR.bvh",
+        "start": 990,
+        "length": 150
+      },
+      {
+        "filename": "LeanLeft/LeanLeft_BW.bvh",
+        "start": 2001,
+        "length": 150
+      },
+      {
+        "filename": "LeanLeft/LeanLeft_SW.bvh",
+        "start": 1311,
+        "length": 150
+      }
+    ],
+    "LeanRight": [
+      {
+        "filename": "LeanRight/LeanRight_SW.bvh",
+        "start": 1376,
+        "length": 150
+      },
+      {
+        "filename": "LeanRight/LeanRight_BR.bvh",
+        "start": 1405,
+        "length": 150
+      },
+      {
+        "filename": "LeanRight/LeanRight_TR1.bvh",
+        "start": 1441,
+        "length": 150
+      },
+      {
+        "filename": "LeanRight/LeanRight_ID.bvh",
+        "start": 181,
+        "length": 150
+      },
+      {
+        "filename": "LeanRight/LeanRight_BW.bvh",
+        "start": 2069,
+        "length": 150
+      },
+      {
+        "filename": "LeanRight/LeanRight_FW.bvh",
+        "start": 2053,
+        "length": 150
+      }
+    ],
+    "LeftHop": [
+      {
+        "filename": "LeftHop/LeftHop_BR.bvh",
+        "start": 433,
+        "length": 150
+      },
+      {
+        "filename": "LeftHop/LeftHop_BW.bvh",
+        "start": 603,
+        "length": 150
+      },
+      {
+        "filename": "LeftHop/LeftHop_ID.bvh",
+        "start": 121,
+        "length": 150
+      },
+      {
+        "filename": "LeftHop/LeftHop_SR.bvh",
+        "start": 212,
+        "length": 150
+      },
+      {
+        "filename": "LeftHop/LeftHop_TR2.bvh",
+        "start": 366,
+        "length": 150
+      },
+      {
+        "filename": "LeftHop/LeftHop_SW.bvh",
+        "start": 368,
+        "length": 150
+      },
+      {
+        "filename": "LeftHop/LeftHop_TR1.bvh",
+        "start": 550,
+        "length": 150
+      }
+    ],
+    "LegsApart": [
+      {
+        "filename": "LegsApart/LegsApart_ID.bvh",
+        "start": 176,
+        "length": 150
+      },
+      {
+        "filename": "LegsApart/LegsApart_TR1.bvh",
+        "start": 1971,
+        "length": 150
+      },
+      {
+        "filename": "LegsApart/LegsApart_BR.bvh",
+        "start": 985,
+        "length": 150
+      },
+      {
+        "filename": "LegsApart/LegsApart_SW.bvh",
+        "start": 1217,
+        "length": 150
+      },
+      {
+        "filename": "LegsApart/LegsApart_SR.bvh",
+        "start": 499,
+        "length": 150
+      },
+      {
+        "filename": "LegsApart/LegsApart_FW.bvh",
+        "start": 2291,
+        "length": 150
+      }
+    ],
+    "LimpLeft": [
+      {
+        "filename": "LimpLeft/LimpLeft_BW.bvh",
+        "start": 2174,
+        "length": 150
+      },
+      {
+        "filename": "LimpLeft/LimpLeft_FR.bvh",
+        "start": 1017,
+        "length": 150
+      },
+      {
+        "filename": "LimpLeft/LimpLeft_SR.bvh",
+        "start": 834,
+        "length": 150
+      },
+      {
+        "filename": "LimpLeft/LimpLeft_BR.bvh",
+        "start": 1414,
+        "length": 150
+      },
+      {
+        "filename": "LimpLeft/LimpLeft_TR1.bvh",
+        "start": 2679,
+        "length": 150
+      },
+      {
+        "filename": "LimpLeft/LimpLeft_ID.bvh",
+        "start": 101,
+        "length": 150
+      }
+    ],
+    "LimpRight": [
+      {
+        "filename": "LimpRight/LimpRight_SW.bvh",
+        "start": 1122,
+        "length": 150
+      },
+      {
+        "filename": "LimpRight/LimpRight_BW.bvh",
+        "start": 2075,
+        "length": 150
+      },
+      {
+        "filename": "LimpRight/LimpRight_ID.bvh",
+        "start": 119,
+        "length": 150
+      },
+      {
+        "filename": "LimpRight/LimpRight_SR.bvh",
+        "start": 708,
+        "length": 150
+      },
+      {
+        "filename": "LimpRight/LimpRight_TR1.bvh",
+        "start": 1851,
+        "length": 150
+      },
+      {
+        "filename": "LimpRight/LimpRight_FW.bvh",
+        "start": 2040,
+        "length": 150
+      }
+    ],
+    "LookUp": [
+      {
+        "filename": "LookUp/LookUp_BW.bvh",
+        "start": 2446,
+        "length": 150
+      },
+      {
+        "filename": "LookUp/LookUp_FR.bvh",
+        "start": 865,
+        "length": 150
+      },
+      {
+        "filename": "LookUp/LookUp_SW.bvh",
+        "start": 1235,
+        "length": 150
+      },
+      {
+        "filename": "LookUp/LookUp_FW.bvh",
+        "start": 1820,
+        "length": 150
+      },
+      {
+        "filename": "LookUp/LookUp_TR1.bvh",
+        "start": 1895,
+        "length": 150
+      },
+      {
+        "filename": "LookUp/LookUp_ID.bvh",
+        "start": 178,
+        "length": 150
+      }
+    ],
+    "Lunge": [
+      {
+        "filename": "Lunge/Lunge_SW.bvh",
+        "start": 1224,
+        "length": 150
+      },
+      {
+        "filename": "Lunge/Lunge_BR.bvh",
+        "start": 968,
+        "length": 150
+      },
+      {
+        "filename": "Lunge/Lunge_TR1.bvh",
+        "start": 2570,
+        "length": 150
+      },
+      {
+        "filename": "Lunge/Lunge_SR.bvh",
+        "start": 488,
+        "length": 150
+      },
+      {
+        "filename": "Lunge/Lunge_BW.bvh",
+        "start": 1589,
+        "length": 150
+      },
+      {
+        "filename": "Lunge/Lunge_FW.bvh",
+        "start": 1798,
+        "length": 150
+      }
+    ],
+    "March": [
+      {
+        "filename": "March/March_ID.bvh",
+        "start": 76,
+        "length": 150
+      },
+      {
+        "filename": "March/March_FW.bvh",
+        "start": 1491,
+        "length": 150
+      },
+      {
+        "filename": "March/March_TR1.bvh",
+        "start": 1962,
+        "length": 150
+      },
+      {
+        "filename": "March/March_BW.bvh",
+        "start": 1681,
+        "length": 150
+      },
+      {
+        "filename": "March/March_SW.bvh",
+        "start": 1117,
+        "length": 150
+      },
+      {
+        "filename": "March/March_FR.bvh",
+        "start": 982,
+        "length": 150
+      }
+    ],
+    "Monk": [
+      {
+        "filename": "Monk/Monk_BR.bvh",
+        "start": 1063,
+        "length": 150
+      },
+      {
+        "filename": "Monk/Monk_FW.bvh",
+        "start": 2081,
+        "length": 150
+      },
+      {
+        "filename": "Monk/Monk_SR.bvh",
+        "start": 553,
+        "length": 150
+      },
+      {
+        "filename": "Monk/Monk_BW.bvh",
+        "start": 2034,
+        "length": 150
+      },
+      {
+        "filename": "Monk/Monk_TR1.bvh",
+        "start": 1807,
+        "length": 150
+      },
+      {
+        "filename": "Monk/Monk_SW.bvh",
+        "start": 1470,
+        "length": 150
+      }
+    ],
+    "Morris": [
+      {
+        "filename": "Morris/Morris_ID.bvh",
+        "start": 121,
+        "length": 150
+      },
+      {
+        "filename": "Morris/Morris_FR.bvh",
+        "start": 873,
+        "length": 150
+      },
+      {
+        "filename": "Morris/Morris_SR.bvh",
+        "start": 547,
+        "length": 150
+      },
+      {
+        "filename": "Morris/Morris_SW.bvh",
+        "start": 1054,
+        "length": 150
+      },
+      {
+        "filename": "Morris/Morris_BR.bvh",
+        "start": 898,
+        "length": 150
+      },
+      {
+        "filename": "Morris/Morris_FW.bvh",
+        "start": 1172,
+        "length": 150
+      }
+    ],
+    "Neutral": [
+      {
+        "filename": "Neutral/Neutral_BR.bvh",
+        "start": 1211,
+        "length": 150
+      },
+      {
+        "filename": "Neutral/Neutral_ID.bvh",
+        "start": 150,
+        "length": 150
+      },
+      {
+        "filename": "Neutral/Neutral_BW.bvh",
+        "start": 1889,
+        "length": 150
+      },
+      {
+        "filename": "Neutral/Neutral_FW.bvh",
+        "start": 1704,
+        "length": 150
+      },
+      {
+        "filename": "Neutral/Neutral_FR.bvh",
+        "start": 892,
+        "length": 150
+      },
+      {
+        "filename": "Neutral/Neutral_SW.bvh",
+        "start": 1269,
+        "length": 150
+      }
+    ],
+    "Old": [
+      {
+        "filename": "Old/Old_TR1.bvh",
+        "start": 1925,
+        "length": 150
+      },
+      {
+        "filename": "Old/Old_FW.bvh",
+        "start": 3662,
+        "length": 150
+      },
+      {
+        "filename": "Old/Old_FR.bvh",
+        "start": 1820,
+        "length": 150
+      },
+      {
+        "filename": "Old/Old_SR.bvh",
+        "start": 884,
+        "length": 150
+      },
+      {
+        "filename": "Old/Old_SW.bvh",
+        "start": 2486,
+        "length": 150
+      },
+      {
+        "filename": "Old/Old_BR.bvh",
+        "start": 2208,
+        "length": 150
+      }
+    ],
+    "OnHeels": [
+      {
+        "filename": "OnHeels/OnHeels_FW.bvh",
+        "start": 1834,
+        "length": 150
+      },
+      {
+        "filename": "OnHeels/OnHeels_BR.bvh",
+        "start": 1119,
+        "length": 150
+      },
+      {
+        "filename": "OnHeels/OnHeels_SR.bvh",
+        "start": 538,
+        "length": 150
+      },
+      {
+        "filename": "OnHeels/OnHeels_ID.bvh",
+        "start": 148,
+        "length": 150
+      },
+      {
+        "filename": "OnHeels/OnHeels_SW.bvh",
+        "start": 966,
+        "length": 150
+      },
+      {
+        "filename": "OnHeels/OnHeels_BW.bvh",
+        "start": 1630,
+        "length": 150
+      }
+    ],
+    "OnPhoneLeft": [
+      {
+        "filename": "OnPhoneLeft/OnPhoneLeft_BW.bvh",
+        "start": 1732,
+        "length": 150
+      },
+      {
+        "filename": "OnPhoneLeft/OnPhoneLeft_BR.bvh",
+        "start": 848,
+        "length": 150
+      },
+      {
+        "filename": "OnPhoneLeft/OnPhoneLeft_SR.bvh",
+        "start": 480,
+        "length": 150
+      },
+      {
+        "filename": "OnPhoneLeft/OnPhoneLeft_SW.bvh",
+        "start": 1258,
+        "length": 150
+      },
+      {
+        "filename": "OnPhoneLeft/OnPhoneLeft_FW.bvh",
+        "start": 1561,
+        "length": 150
+      },
+      {
+        "filename": "OnPhoneLeft/OnPhoneLeft_ID.bvh",
+        "start": 163,
+        "length": 150
+      }
+    ],
+    "OnPhoneRight": [
+      {
+        "filename": "OnPhoneRight/OnPhoneRight_SW.bvh",
+        "start": 1443,
+        "length": 150
+      },
+      {
+        "filename": "OnPhoneRight/OnPhoneRight_ID.bvh",
+        "start": 179,
+        "length": 150
+      },
+      {
+        "filename": "OnPhoneRight/OnPhoneRight_FW.bvh",
+        "start": 1722,
+        "length": 150
+      },
+      {
+        "filename": "OnPhoneRight/OnPhoneRight_BR.bvh",
+        "start": 919,
+        "length": 150
+      },
+      {
+        "filename": "OnPhoneRight/OnPhoneRight_TR1.bvh",
+        "start": 1545,
+        "length": 150
+      },
+      {
+        "filename": "OnPhoneRight/OnPhoneRight_SR.bvh",
+        "start": 531,
+        "length": 150
+      }
+    ],
+    "OnToesBentForward": [
+      {
+        "filename": "OnToesBentForward/OnToesBentForward_BW.bvh",
+        "start": 1794,
+        "length": 150
+      },
+      {
+        "filename": "OnToesBentForward/OnToesBentForward_SW.bvh",
+        "start": 1002,
+        "length": 150
+      },
+      {
+        "filename": "OnToesBentForward/OnToesBentForward_TR1.bvh",
+        "start": 1449,
+        "length": 150
+      },
+      {
+        "filename": "OnToesBentForward/OnToesBentForward_FW.bvh",
+        "start": 1628,
+        "length": 150
+      },
+      {
+        "filename": "OnToesBentForward/OnToesBentForward_BR.bvh",
+        "start": 903,
+        "length": 150
+      },
+      {
+        "filename": "OnToesBentForward/OnToesBentForward_ID.bvh",
+        "start": 73,
+        "length": 150
+      }
+    ],
+    "OnToesCrouched": [
+      {
+        "filename": "OnToesCrouched/OnToesCrouched_FW.bvh",
+        "start": 2070,
+        "length": 150
+      },
+      {
+        "filename": "OnToesCrouched/OnToesCrouched_BR.bvh",
+        "start": 1071,
+        "length": 150
+      },
+      {
+        "filename": "OnToesCrouched/OnToesCrouched_SR.bvh",
+        "start": 512,
+        "length": 150
+      },
+      {
+        "filename": "OnToesCrouched/OnToesCrouched_FR.bvh",
+        "start": 994,
+        "length": 150
+      },
+      {
+        "filename": "OnToesCrouched/OnToesCrouched_ID.bvh",
+        "start": 26,
+        "length": 150
+      },
+      {
+        "filename": "OnToesCrouched/OnToesCrouched_TR1.bvh",
+        "start": 1681,
+        "length": 150
+      }
+    ],
+    "PendulumHands": [
+      {
+        "filename": "PendulumHands/PendulumHands_ID.bvh",
+        "start": 124,
+        "length": 150
+      },
+      {
+        "filename": "PendulumHands/PendulumHands_FW.bvh",
+        "start": 1648,
+        "length": 150
+      },
+      {
+        "filename": "PendulumHands/PendulumHands_BW.bvh",
+        "start": 1634,
+        "length": 150
+      },
+      {
+        "filename": "PendulumHands/PendulumHands_TR1.bvh",
+        "start": 1971,
+        "length": 150
+      },
+      {
+        "filename": "PendulumHands/PendulumHands_BR.bvh",
+        "start": 953,
+        "length": 150
+      },
+      {
+        "filename": "PendulumHands/PendulumHands_FR.bvh",
+        "start": 1147,
+        "length": 150
+      }
+    ],
+    "Penguin": [
+      {
+        "filename": "Penguin/Penguin_TR1.bvh",
+        "start": 2104,
+        "length": 150
+      },
+      {
+        "filename": "Penguin/Penguin_SW.bvh",
+        "start": 1820,
+        "length": 150
+      },
+      {
+        "filename": "Penguin/Penguin_FW.bvh",
+        "start": 4027,
+        "length": 150
+      },
+      {
+        "filename": "Penguin/Penguin_ID.bvh",
+        "start": 95,
+        "length": 150
+      },
+      {
+        "filename": "Penguin/Penguin_SR.bvh",
+        "start": 751,
+        "length": 150
+      },
+      {
+        "filename": "Penguin/Penguin_BW.bvh",
+        "start": 4421,
+        "length": 150
+      }
+    ],
+    "PigeonToed": [
+      {
+        "filename": "PigeonToed/PigeonToed_SW.bvh",
+        "start": 1545,
+        "length": 150
+      },
+      {
+        "filename": "PigeonToed/PigeonToed_FW.bvh",
+        "start": 3789,
+        "length": 150
+      },
+      {
+        "filename": "PigeonToed/PigeonToed_ID.bvh",
+        "start": 299,
+        "length": 150
+      },
+      {
+        "filename": "PigeonToed/PigeonToed_BW.bvh",
+        "start": 2778,
+        "length": 150
+      },
+      {
+        "filename": "PigeonToed/PigeonToed_TR1.bvh",
+        "start": 1798,
+        "length": 150
+      },
+      {
+        "filename": "PigeonToed/PigeonToed_SR.bvh",
+        "start": 668,
+        "length": 150
+      }
+    ],
+    "Proud": [
+      {
+        "filename": "Proud/Proud_BR.bvh",
+        "start": 891,
+        "length": 150
+      },
+      {
+        "filename": "Proud/Proud_SR.bvh",
+        "start": 411,
+        "length": 150
+      },
+      {
+        "filename": "Proud/Proud_FW.bvh",
+        "start": 1346,
+        "length": 150
+      },
+      {
+        "filename": "Proud/Proud_SW.bvh",
+        "start": 1180,
+        "length": 150
+      },
+      {
+        "filename": "Proud/Proud_FR.bvh",
+        "start": 910,
+        "length": 150
+      },
+      {
+        "filename": "Proud/Proud_ID.bvh",
+        "start": 35,
+        "length": 150
+      }
+    ],
+    "Punch": [
+      {
+        "filename": "Punch/Punch_BW.bvh",
+        "start": 1561,
+        "length": 150
+      },
+      {
+        "filename": "Punch/Punch_FW.bvh",
+        "start": 1782,
+        "length": 150
+      },
+      {
+        "filename": "Punch/Punch_TR1.bvh",
+        "start": 1749,
+        "length": 150
+      },
+      {
+        "filename": "Punch/Punch_SW.bvh",
+        "start": 1055,
+        "length": 150
+      },
+      {
+        "filename": "Punch/Punch_FR.bvh",
+        "start": 710,
+        "length": 150
+      },
+      {
+        "filename": "Punch/Punch_SR.bvh",
+        "start": 527,
+        "length": 150
+      }
+    ],
+    "Quail": [
+      {
+        "filename": "Quail/Quail_ID.bvh",
+        "start": 103,
+        "length": 150
+      },
+      {
+        "filename": "Quail/Quail_SW.bvh",
+        "start": 1259,
+        "length": 150
+      },
+      {
+        "filename": "Quail/Quail_TR1.bvh",
+        "start": 2061,
+        "length": 150
+      },
+      {
+        "filename": "Quail/Quail_BR.bvh",
+        "start": 1206,
+        "length": 150
+      },
+      {
+        "filename": "Quail/Quail_BW.bvh",
+        "start": 2042,
+        "length": 150
+      },
+      {
+        "filename": "Quail/Quail_FW.bvh",
+        "start": 1846,
+        "length": 150
+      }
+    ],
+    "RaisedLeftArm": [
+      {
+        "filename": "RaisedLeftArm/RaisedLeftArm_TR1.bvh",
+        "start": 1179,
+        "length": 150
+      },
+      {
+        "filename": "RaisedLeftArm/RaisedLeftArm_SR.bvh",
+        "start": 428,
+        "length": 150
+      },
+      {
+        "filename": "RaisedLeftArm/RaisedLeftArm_BR.bvh",
+        "start": 715,
+        "length": 150
+      },
+      {
+        "filename": "RaisedLeftArm/RaisedLeftArm_FR.bvh",
+        "start": 709,
+        "length": 150
+      },
+      {
+        "filename": "RaisedLeftArm/RaisedLeftArm_FW.bvh",
+        "start": 1317,
+        "length": 150
+      },
+      {
+        "filename": "RaisedLeftArm/RaisedLeftArm_SW.bvh",
+        "start": 1085,
+        "length": 150
+      }
+    ],
+    "RaisedRightArm": [
+      {
+        "filename": "RaisedRightArm/RaisedRightArm_ID.bvh",
+        "start": 175,
+        "length": 150
+      },
+      {
+        "filename": "RaisedRightArm/RaisedRightArm_FR.bvh",
+        "start": 888,
+        "length": 150
+      },
+      {
+        "filename": "RaisedRightArm/RaisedRightArm_SR.bvh",
+        "start": 557,
+        "length": 150
+      },
+      {
+        "filename": "RaisedRightArm/RaisedRightArm_TR1.bvh",
+        "start": 1342,
+        "length": 150
+      },
+      {
+        "filename": "RaisedRightArm/RaisedRightArm_FW.bvh",
+        "start": 1405,
+        "length": 150
+      },
+      {
+        "filename": "RaisedRightArm/RaisedRightArm_BW.bvh",
+        "start": 1456,
+        "length": 150
+      }
+    ],
+    "RightHop": [
+      {
+        "filename": "RightHop/RightHop_FW.bvh",
+        "start": 838,
+        "length": 150
+      },
+      {
+        "filename": "RightHop/RightHop_TR1.bvh",
+        "start": 604,
+        "length": 150
+      },
+      {
+        "filename": "RightHop/RightHop_ID.bvh",
+        "start": 144,
+        "length": 150
+      },
+      {
+        "filename": "RightHop/RightHop_SR.bvh",
+        "start": 294,
+        "length": 150
+      },
+      {
+        "filename": "RightHop/RightHop_SW.bvh",
+        "start": 348,
+        "length": 150
+      },
+      {
+        "filename": "RightHop/RightHop_BW.bvh",
+        "start": 694,
+        "length": 150
+      },
+      {
+        "filename": "RightHop/RightHop_TR2.bvh",
+        "start": 361,
+        "length": 150
+      }
+    ],
+    "Roadrunner": [
+      {
+        "filename": "Roadrunner/Roadrunner_SW.bvh",
+        "start": 793,
+        "length": 150
+      },
+      {
+        "filename": "Roadrunner/Roadrunner_BW.bvh",
+        "start": 1056,
+        "length": 150
+      },
+      {
+        "filename": "Roadrunner/Roadrunner_SR.bvh",
+        "start": 377,
+        "length": 150
+      },
+      {
+        "filename": "Roadrunner/Roadrunner_ID.bvh",
+        "start": 61,
+        "length": 150
+      },
+      {
+        "filename": "Roadrunner/Roadrunner_FR.bvh",
+        "start": 719,
+        "length": 150
+      },
+      {
+        "filename": "Roadrunner/Roadrunner_TR1.bvh",
+        "start": 1814,
+        "length": 150
+      }
+    ],
+    "Robot": [
+      {
+        "filename": "Robot/Robot_BW.bvh",
+        "start": 2559,
+        "length": 150
+      },
+      {
+        "filename": "Robot/Robot_TR1.bvh",
+        "start": 1834,
+        "length": 150
+      },
+      {
+        "filename": "Robot/Robot_SR.bvh",
+        "start": 673,
+        "length": 150
+      },
+      {
+        "filename": "Robot/Robot_FW.bvh",
+        "start": 3767,
+        "length": 150
+      },
+      {
+        "filename": "Robot/Robot_SW.bvh",
+        "start": 1428,
+        "length": 150
+      },
+      {
+        "filename": "Robot/Robot_FR.bvh",
+        "start": 1254,
+        "length": 150
+      }
+    ],
+    "Rocket": [
+      {
+        "filename": "Rocket/Rocket_FR.bvh",
+        "start": 733,
+        "length": 150
+      },
+      {
+        "filename": "Rocket/Rocket_BW.bvh",
+        "start": 1798,
+        "length": 150
+      },
+      {
+        "filename": "Rocket/Rocket_FW.bvh",
+        "start": 1436,
+        "length": 150
+      },
+      {
+        "filename": "Rocket/Rocket_SW.bvh",
+        "start": 1069,
+        "length": 150
+      },
+      {
+        "filename": "Rocket/Rocket_TR1.bvh",
+        "start": 1435,
+        "length": 150
+      },
+      {
+        "filename": "Rocket/Rocket_BR.bvh",
+        "start": 833,
+        "length": 150
+      }
+    ],
+    "Rushed": [
+      {
+        "filename": "Rushed/Rushed_FR.bvh",
+        "start": 506,
+        "length": 150
+      },
+      {
+        "filename": "Rushed/Rushed_FW.bvh",
+        "start": 655,
+        "length": 150
+      },
+      {
+        "filename": "Rushed/Rushed_BR.bvh",
+        "start": 553,
+        "length": 150
+      },
+      {
+        "filename": "Rushed/Rushed_TR1.bvh",
+        "start": 1550,
+        "length": 150
+      },
+      {
+        "filename": "Rushed/Rushed_BW.bvh",
+        "start": 681,
+        "length": 150
+      },
+      {
+        "filename": "Rushed/Rushed_ID.bvh",
+        "start": 49,
+        "length": 150
+      }
+    ],
+    "ShieldedLeft": [
+      {
+        "filename": "ShieldedLeft/ShieldedLeft_BW.bvh",
+        "start": 1418,
+        "length": 150
+      },
+      {
+        "filename": "ShieldedLeft/ShieldedLeft_SW.bvh",
+        "start": 983,
+        "length": 150
+      },
+      {
+        "filename": "ShieldedLeft/ShieldedLeft_FR.bvh",
+        "start": 960,
+        "length": 150
+      },
+      {
+        "filename": "ShieldedLeft/ShieldedLeft_FW.bvh",
+        "start": 1272,
+        "length": 150
+      },
+      {
+        "filename": "ShieldedLeft/ShieldedLeft_SR.bvh",
+        "start": 394,
+        "length": 150
+      },
+      {
+        "filename": "ShieldedLeft/ShieldedLeft_BR.bvh",
+        "start": 882,
+        "length": 150
+      }
+    ],
+    "ShieldedRight": [
+      {
+        "filename": "ShieldedRight/ShieldedRight_ID.bvh",
+        "start": 65,
+        "length": 150
+      },
+      {
+        "filename": "ShieldedRight/ShieldedRight_SR.bvh",
+        "start": 374,
+        "length": 150
+      },
+      {
+        "filename": "ShieldedRight/ShieldedRight_FR.bvh",
+        "start": 976,
+        "length": 150
+      },
+      {
+        "filename": "ShieldedRight/ShieldedRight_FW.bvh",
+        "start": 1292,
+        "length": 150
+      },
+      {
+        "filename": "ShieldedRight/ShieldedRight_BR.bvh",
+        "start": 977,
+        "length": 150
+      },
+      {
+        "filename": "ShieldedRight/ShieldedRight_TR1.bvh",
+        "start": 1608,
+        "length": 150
+      }
+    ],
+    "Skip": [
+      {
+        "filename": "Skip/Skip_FW.bvh",
+        "start": 1240,
+        "length": 150
+      },
+      {
+        "filename": "Skip/Skip_ID.bvh",
+        "start": 88,
+        "length": 150
+      },
+      {
+        "filename": "Skip/Skip_SR.bvh",
+        "start": 462,
+        "length": 150
+      },
+      {
+        "filename": "Skip/Skip_BR.bvh",
+        "start": 815,
+        "length": 150
+      },
+      {
+        "filename": "Skip/Skip_BW.bvh",
+        "start": 1146,
+        "length": 150
+      },
+      {
+        "filename": "Skip/Skip_TR1.bvh",
+        "start": 1769,
+        "length": 150
+      }
+    ],
+    "SlideFeet": [
+      {
+        "filename": "SlideFeet/SlideFeet_BR.bvh",
+        "start": 1123,
+        "length": 150
+      },
+      {
+        "filename": "SlideFeet/SlideFeet_BW.bvh",
+        "start": 1803,
+        "length": 150
+      },
+      {
+        "filename": "SlideFeet/SlideFeet_SW.bvh",
+        "start": 1397,
+        "length": 150
+      },
+      {
+        "filename": "SlideFeet/SlideFeet_SR.bvh",
+        "start": 568,
+        "length": 150
+      },
+      {
+        "filename": "SlideFeet/SlideFeet_FR.bvh",
+        "start": 1135,
+        "length": 150
+      },
+      {
+        "filename": "SlideFeet/SlideFeet_FW.bvh",
+        "start": 2649,
+        "length": 150
+      }
+    ],
+    "SpinAntiClock": [
+      {
+        "filename": "SpinAntiClock/SpinAntiClock_BW.bvh",
+        "start": 1091,
+        "length": 150
+      },
+      {
+        "filename": "SpinAntiClock/SpinAntiClock_FR.bvh",
+        "start": 656,
+        "length": 150
+      },
+      {
+        "filename": "SpinAntiClock/SpinAntiClock_BR.bvh",
+        "start": 565,
+        "length": 150
+      },
+      {
+        "filename": "SpinAntiClock/SpinAntiClock_SR.bvh",
+        "start": 574,
+        "length": 150
+      },
+      {
+        "filename": "SpinAntiClock/SpinAntiClock_ID.bvh",
+        "start": 139,
+        "length": 150
+      },
+      {
+        "filename": "SpinAntiClock/SpinAntiClock_TR3.bvh",
+        "start": 828,
+        "length": 150
+      },
+      {
+        "filename": "SpinAntiClock/SpinAntiClock_TR2.bvh",
+        "start": 439,
+        "length": 150
+      },
+      {
+        "filename": "SpinAntiClock/SpinAntiClock_SW.bvh",
+        "start": 740,
+        "length": 150
+      }
+    ],
+    "SpinClock": [
+      {
+        "filename": "SpinClock/SpinClock_TR2.bvh",
+        "start": 489,
+        "length": 150
+      },
+      {
+        "filename": "SpinClock/SpinClock_SR.bvh",
+        "start": 526,
+        "length": 150
+      },
+      {
+        "filename": "SpinClock/SpinClock_FR.bvh",
+        "start": 546,
+        "length": 150
+      },
+      {
+        "filename": "SpinClock/SpinClock_TR3.bvh",
+        "start": 687,
+        "length": 150
+      },
+      {
+        "filename": "SpinClock/SpinClock_BR.bvh",
+        "start": 617,
+        "length": 150
+      },
+      {
+        "filename": "SpinClock/SpinClock_ID.bvh",
+        "start": 130,
+        "length": 150
+      },
+      {
+        "filename": "SpinClock/SpinClock_FW.bvh",
+        "start": 1336,
+        "length": 150
+      },
+      {
+        "filename": "SpinClock/SpinClock_TR1.bvh",
+        "start": 787,
+        "length": 150
+      }
+    ],
+    "Star": [
+      {
+        "filename": "Star/Star_FW.bvh",
+        "start": 1679,
+        "length": 150
+      },
+      {
+        "filename": "Star/Star_FR.bvh",
+        "start": 962,
+        "length": 150
+      },
+      {
+        "filename": "Star/Star_BR.bvh",
+        "start": 949,
+        "length": 150
+      },
+      {
+        "filename": "Star/Star_BW.bvh",
+        "start": 1720,
+        "length": 150
+      },
+      {
+        "filename": "Star/Star_SW.bvh",
+        "start": 1125,
+        "length": 150
+      },
+      {
+        "filename": "Star/Star_ID.bvh",
+        "start": 133,
+        "length": 150
+      }
+    ],
+    "StartStop": [
+      {
+        "filename": "StartStop/StartStop_BW.bvh",
+        "start": 3804,
+        "length": 150
+      },
+      {
+        "filename": "StartStop/StartStop_ID.bvh",
+        "start": 79,
+        "length": 150
+      },
+      {
+        "filename": "StartStop/StartStop_FW.bvh",
+        "start": 4225,
+        "length": 150
+      },
+      {
+        "filename": "StartStop/StartStop_FR.bvh",
+        "start": 1601,
+        "length": 150
+      },
+      {
+        "filename": "StartStop/StartStop_SW.bvh",
+        "start": 2230,
+        "length": 150
+      },
+      {
+        "filename": "StartStop/StartStop_SR.bvh",
+        "start": 2358,
+        "length": 150
+      }
+    ],
+    "Stiff": [
+      {
+        "filename": "Stiff/Stiff_BR.bvh",
+        "start": 1105,
+        "length": 150
+      },
+      {
+        "filename": "Stiff/Stiff_SR.bvh",
+        "start": 618,
+        "length": 150
+      },
+      {
+        "filename": "Stiff/Stiff_FR.bvh",
+        "start": 1084,
+        "length": 150
+      },
+      {
+        "filename": "Stiff/Stiff_FW.bvh",
+        "start": 2097,
+        "length": 150
+      },
+      {
+        "filename": "Stiff/Stiff_SW.bvh",
+        "start": 1571,
+        "length": 150
+      },
+      {
+        "filename": "Stiff/Stiff_TR1.bvh",
+        "start": 1944,
+        "length": 150
+      }
+    ],
+    "Strutting": [
+      {
+        "filename": "Strutting/Strutting_SW.bvh",
+        "start": 1581,
+        "length": 150
+      },
+      {
+        "filename": "Strutting/Strutting_ID.bvh",
+        "start": 84,
+        "length": 150
+      },
+      {
+        "filename": "Strutting/Strutting_BR.bvh",
+        "start": 929,
+        "length": 150
+      },
+      {
+        "filename": "Strutting/Strutting_SR.bvh",
+        "start": 483,
+        "length": 150
+      },
+      {
+        "filename": "Strutting/Strutting_TR1.bvh",
+        "start": 2505,
+        "length": 150
+      },
+      {
+        "filename": "Strutting/Strutting_FW.bvh",
+        "start": 1911,
+        "length": 150
+      }
+    ],
+    "Superman": [
+      {
+        "filename": "Superman/Superman_SW.bvh",
+        "start": 1051,
+        "length": 150
+      },
+      {
+        "filename": "Superman/Superman_ID.bvh",
+        "start": 105,
+        "length": 150
+      },
+      {
+        "filename": "Superman/Superman_FR.bvh",
+        "start": 645,
+        "length": 150
+      },
+      {
+        "filename": "Superman/Superman_TR1.bvh",
+        "start": 1845,
+        "length": 150
+      },
+      {
+        "filename": "Superman/Superman_SR.bvh",
+        "start": 404,
+        "length": 150
+      },
+      {
+        "filename": "Superman/Superman_FW.bvh",
+        "start": 1232,
+        "length": 150
+      }
+    ],
+    "Swat": [
+      {
+        "filename": "Swat/Swat_BR.bvh",
+        "start": 761,
+        "length": 150
+      },
+      {
+        "filename": "Swat/Swat_FW.bvh",
+        "start": 1155,
+        "length": 150
+      },
+      {
+        "filename": "Swat/Swat_SR.bvh",
+        "start": 430,
+        "length": 150
+      },
+      {
+        "filename": "Swat/Swat_SW.bvh",
+        "start": 763,
+        "length": 150
+      },
+      {
+        "filename": "Swat/Swat_BW.bvh",
+        "start": 1207,
+        "length": 150
+      },
+      {
+        "filename": "Swat/Swat_FR.bvh",
+        "start": 854,
+        "length": 150
+      }
+    ],
+    "Sweep": [
+      {
+        "filename": "Sweep/Sweep_FW.bvh",
+        "start": 2025,
+        "length": 150
+      },
+      {
+        "filename": "Sweep/Sweep_FR.bvh",
+        "start": 965,
+        "length": 150
+      },
+      {
+        "filename": "Sweep/Sweep_SW.bvh",
+        "start": 1415,
+        "length": 150
+      },
+      {
+        "filename": "Sweep/Sweep_SR.bvh",
+        "start": 559,
+        "length": 150
+      },
+      {
+        "filename": "Sweep/Sweep_ID.bvh",
+        "start": 108,
+        "length": 150
+      },
+      {
+        "filename": "Sweep/Sweep_TR1.bvh",
+        "start": 2036,
+        "length": 150
+      }
+    ],
+    "Swimming": [
+      {
+        "filename": "Swimming/Swimming_BR.bvh",
+        "start": 992,
+        "length": 150
+      },
+      {
+        "filename": "Swimming/Swimming_SW.bvh",
+        "start": 959,
+        "length": 150
+      },
+      {
+        "filename": "Swimming/Swimming_FW.bvh",
+        "start": 1762,
+        "length": 150
+      },
+      {
+        "filename": "Swimming/Swimming_FR.bvh",
+        "start": 839,
+        "length": 150
+      },
+      {
+        "filename": "Swimming/Swimming_ID.bvh",
+        "start": 115,
+        "length": 150
+      },
+      {
+        "filename": "Swimming/Swimming_SR.bvh",
+        "start": 504,
+        "length": 150
+      }
+    ],
+    "SwingArmsRound": [
+      {
+        "filename": "SwingArmsRound/SwingArmsRound_BW.bvh",
+        "start": 2415,
+        "length": 150
+      },
+      {
+        "filename": "SwingArmsRound/SwingArmsRound_SR.bvh",
+        "start": 538,
+        "length": 150
+      },
+      {
+        "filename": "SwingArmsRound/SwingArmsRound_ID.bvh",
+        "start": 152,
+        "length": 150
+      },
+      {
+        "filename": "SwingArmsRound/SwingArmsRound_FR.bvh",
+        "start": 1096,
+        "length": 150
+      },
+      {
+        "filename": "SwingArmsRound/SwingArmsRound_FW.bvh",
+        "start": 2040,
+        "length": 150
+      },
+      {
+        "filename": "SwingArmsRound/SwingArmsRound_TR1.bvh",
+        "start": 1653,
+        "length": 150
+      }
+    ],
+    "SwingShoulders": [
+      {
+        "filename": "SwingShoulders/SwingShoulders_BR.bvh",
+        "start": 1109,
+        "length": 150
+      },
+      {
+        "filename": "SwingShoulders/SwingShoulders_ID.bvh",
+        "start": 270,
+        "length": 150
+      },
+      {
+        "filename": "SwingShoulders/SwingShoulders_FW.bvh",
+        "start": 1742,
+        "length": 150
+      },
+      {
+        "filename": "SwingShoulders/SwingShoulders_SW.bvh",
+        "start": 1660,
+        "length": 150
+      },
+      {
+        "filename": "SwingShoulders/SwingShoulders_BW.bvh",
+        "start": 2440,
+        "length": 150
+      },
+      {
+        "filename": "SwingShoulders/SwingShoulders_SR.bvh",
+        "start": 604,
+        "length": 150
+      }
+    ],
+    "Teapot": [
+      {
+        "filename": "Teapot/Teapot_SR.bvh",
+        "start": 409,
+        "length": 150
+      },
+      {
+        "filename": "Teapot/Teapot_BR.bvh",
+        "start": 686,
+        "length": 150
+      },
+      {
+        "filename": "Teapot/Teapot_BW.bvh",
+        "start": 1419,
+        "length": 150
+      },
+      {
+        "filename": "Teapot/Teapot_ID.bvh",
+        "start": 116,
+        "length": 150
+      },
+      {
+        "filename": "Teapot/Teapot_FR.bvh",
+        "start": 719,
+        "length": 150
+      },
+      {
+        "filename": "Teapot/Teapot_SW.bvh",
+        "start": 967,
+        "length": 150
+      }
+    ],
+    "Tiptoe": [
+      {
+        "filename": "Tiptoe/Tiptoe_SW.bvh",
+        "start": 1118,
+        "length": 150
+      },
+      {
+        "filename": "Tiptoe/Tiptoe_FW.bvh",
+        "start": 1731,
+        "length": 150
+      },
+      {
+        "filename": "Tiptoe/Tiptoe_SR.bvh",
+        "start": 547,
+        "length": 150
+      },
+      {
+        "filename": "Tiptoe/Tiptoe_FR.bvh",
+        "start": 1124,
+        "length": 150
+      },
+      {
+        "filename": "Tiptoe/Tiptoe_TR1.bvh",
+        "start": 1148,
+        "length": 150
+      },
+      {
+        "filename": "Tiptoe/Tiptoe_ID.bvh",
+        "start": 221,
+        "length": 150
+      }
+    ],
+    "TogetherStep": [
+      {
+        "filename": "TogetherStep/TogetherStep_ID.bvh",
+        "start": 142,
+        "length": 150
+      },
+      {
+        "filename": "TogetherStep/TogetherStep_SR.bvh",
+        "start": 996,
+        "length": 150
+      },
+      {
+        "filename": "TogetherStep/TogetherStep_SW.bvh",
+        "start": 1646,
+        "length": 150
+      },
+      {
+        "filename": "TogetherStep/TogetherStep_TR1.bvh",
+        "start": 3288,
+        "length": 150
+      },
+      {
+        "filename": "TogetherStep/TogetherStep_FR.bvh",
+        "start": 1626,
+        "length": 150
+      },
+      {
+        "filename": "TogetherStep/TogetherStep_BR.bvh",
+        "start": 1791,
+        "length": 150
+      }
+    ],
+    "TwoFootJump": [
+      {
+        "filename": "TwoFootJump/TwoFootJump_SW.bvh",
+        "start": 659,
+        "length": 150
+      },
+      {
+        "filename": "TwoFootJump/TwoFootJump_ID.bvh",
+        "start": 20,
+        "length": 150
+      },
+      {
+        "filename": "TwoFootJump/TwoFootJump_BR.bvh",
+        "start": 660,
+        "length": 150
+      },
+      {
+        "filename": "TwoFootJump/TwoFootJump_SR.bvh",
+        "start": 324,
+        "length": 150
+      },
+      {
+        "filename": "TwoFootJump/TwoFootJump_BW.bvh",
+        "start": 1305,
+        "length": 150
+      },
+      {
+        "filename": "TwoFootJump/TwoFootJump_FR.bvh",
+        "start": 754,
+        "length": 150
+      }
+    ],
+    "WalkingStickLeft": [
+      {
+        "filename": "WalkingStickLeft/WalkingStickLeft_ID.bvh",
+        "start": 169,
+        "length": 150
+      },
+      {
+        "filename": "WalkingStickLeft/WalkingStickLeft_SW.bvh",
+        "start": 1485,
+        "length": 150
+      },
+      {
+        "filename": "WalkingStickLeft/WalkingStickLeft_BR.bvh",
+        "start": 1045,
+        "length": 150
+      },
+      {
+        "filename": "WalkingStickLeft/WalkingStickLeft_TR1.bvh",
+        "start": 2271,
+        "length": 150
+      },
+      {
+        "filename": "WalkingStickLeft/WalkingStickLeft_BW.bvh",
+        "start": 1990,
+        "length": 150
+      },
+      {
+        "filename": "WalkingStickLeft/WalkingStickLeft_FW.bvh",
+        "start": 1825,
+        "length": 150
+      }
+    ],
+    "WalkingStickRight": [
+      {
+        "filename": "WalkingStickRight/WalkingStickRight_BR.bvh",
+        "start": 1099,
+        "length": 150
+      },
+      {
+        "filename": "WalkingStickRight/WalkingStickRight_FR.bvh",
+        "start": 1033,
+        "length": 150
+      },
+      {
+        "filename": "WalkingStickRight/WalkingStickRight_BW.bvh",
+        "start": 1764,
+        "length": 150
+      },
+      {
+        "filename": "WalkingStickRight/WalkingStickRight_TR1.bvh",
+        "start": 2494,
+        "length": 150
+      },
+      {
+        "filename": "WalkingStickRight/WalkingStickRight_FW.bvh",
+        "start": 1841,
+        "length": 150
+      },
+      {
+        "filename": "WalkingStickRight/WalkingStickRight_ID.bvh",
+        "start": 144,
+        "length": 150
+      }
+    ],
+    "Waving": [
+      {
+        "filename": "Waving/Waving_BR.bvh",
+        "start": 976,
+        "length": 150
+      },
+      {
+        "filename": "Waving/Waving_FR.bvh",
+        "start": 843,
+        "length": 150
+      },
+      {
+        "filename": "Waving/Waving_TR1.bvh",
+        "start": 1682,
+        "length": 150
+      },
+      {
+        "filename": "Waving/Waving_FW.bvh",
+        "start": 1855,
+        "length": 150
+      },
+      {
+        "filename": "Waving/Waving_ID.bvh",
+        "start": 118,
+        "length": 150
+      },
+      {
+        "filename": "Waving/Waving_SW.bvh",
+        "start": 1608,
+        "length": 150
+      }
+    ],
+    "WhirlArms": [
+      {
+        "filename": "WhirlArms/WhirlArms_BW.bvh",
+        "start": 1462,
+        "length": 150
+      },
+      {
+        "filename": "WhirlArms/WhirlArms_TR1.bvh",
+        "start": 1271,
+        "length": 150
+      },
+      {
+        "filename": "WhirlArms/WhirlArms_FR.bvh",
+        "start": 834,
+        "length": 150
+      },
+      {
+        "filename": "WhirlArms/WhirlArms_ID.bvh",
+        "start": 119,
+        "length": 150
+      },
+      {
+        "filename": "WhirlArms/WhirlArms_FW.bvh",
+        "start": 1769,
+        "length": 150
+      },
+      {
+        "filename": "WhirlArms/WhirlArms_BR.bvh",
+        "start": 1049,
+        "length": 150
+      },
+      {
+        "filename": "WhirlArms/WhirlArms_SR.bvh",
+        "start": 515,
+        "length": 150
+      }
+    ],
+    "WideLegs": [
+      {
+        "filename": "WideLegs/WideLegs_TR1.bvh",
+        "start": 1829,
+        "length": 150
+      },
+      {
+        "filename": "WideLegs/WideLegs_FR.bvh",
+        "start": 1210,
+        "length": 150
+      },
+      {
+        "filename": "WideLegs/WideLegs_SR.bvh",
+        "start": 408,
+        "length": 150
+      },
+      {
+        "filename": "WideLegs/WideLegs_SW.bvh",
+        "start": 1061,
+        "length": 150
+      },
+      {
+        "filename": "WideLegs/WideLegs_FW.bvh",
+        "start": 2596,
+        "length": 150
+      },
+      {
+        "filename": "WideLegs/WideLegs_ID.bvh",
+        "start": 95,
+        "length": 150
+      }
+    ],
+    "WiggleHips": [
+      {
+        "filename": "WiggleHips/WiggleHips_SW.bvh",
+        "start": 2599,
+        "length": 150
+      },
+      {
+        "filename": "WiggleHips/WiggleHips_FR.bvh",
+        "start": 1015,
+        "length": 150
+      },
+      {
+        "filename": "WiggleHips/WiggleHips_ID.bvh",
+        "start": 252,
+        "length": 150
+      },
+      {
+        "filename": "WiggleHips/WiggleHips_BR.bvh",
+        "start": 1365,
+        "length": 150
+      },
+      {
+        "filename": "WiggleHips/WiggleHips_SR.bvh",
+        "start": 579,
+        "length": 150
+      },
+      {
+        "filename": "WiggleHips/WiggleHips_BW.bvh",
+        "start": 3656,
+        "length": 150
+      }
+    ],
+    "WildArms": [
+      {
+        "filename": "WildArms/WildArms_SW.bvh",
+        "start": 1591,
+        "length": 150
+      },
+      {
+        "filename": "WildArms/WildArms_BR.bvh",
+        "start": 863,
+        "length": 150
+      },
+      {
+        "filename": "WildArms/WildArms_FR.bvh",
+        "start": 890,
+        "length": 150
+      },
+      {
+        "filename": "WildArms/WildArms_SR.bvh",
+        "start": 482,
+        "length": 150
+      },
+      {
+        "filename": "WildArms/WildArms_BW.bvh",
+        "start": 1642,
+        "length": 150
+      },
+      {
+        "filename": "WildArms/WildArms_ID.bvh",
+        "start": 189,
+        "length": 150
+      }
+    ],
+    "WildLegs": [
+      {
+        "filename": "WildLegs/WildLegs_BR.bvh",
+        "start": 1042,
+        "length": 150
+      },
+      {
+        "filename": "WildLegs/WildLegs_FW.bvh",
+        "start": 2528,
+        "length": 150
+      },
+      {
+        "filename": "WildLegs/WildLegs_BW.bvh",
+        "start": 2488,
+        "length": 150
+      },
+      {
+        "filename": "WildLegs/WildLegs_ID.bvh",
+        "start": 111,
+        "length": 150
+      },
+      {
+        "filename": "WildLegs/WildLegs_SR.bvh",
+        "start": 661,
+        "length": 150
+      },
+      {
+        "filename": "WildLegs/WildLegs_TR1.bvh",
+        "start": 2045,
+        "length": 150
+      }
+    ],
+    "Zombie": [
+      {
+        "filename": "Zombie/Zombie_TR1.bvh",
+        "start": 1695,
+        "length": 150
+      },
+      {
+        "filename": "Zombie/Zombie_BW.bvh",
+        "start": 1805,
+        "length": 150
+      },
+      {
+        "filename": "Zombie/Zombie_BR.bvh",
+        "start": 966,
+        "length": 150
+      },
+      {
+        "filename": "Zombie/Zombie_SR.bvh",
+        "start": 563,
+        "length": 150
+      },
+      {
+        "filename": "Zombie/Zombie_ID.bvh",
+        "start": 187,
+        "length": 150
+      },
+      {
+        "filename": "Zombie/Zombie_FW.bvh",
+        "start": 2334,
+        "length": 150
+      }
+    ]
+  },
+  "classifier_sha256": "3b115bce6309c2a992df64876c6ca57273c634db6614601cf53015d8d84f8b66",
+  "classifier_acceptance_sha256": "11bf66c2de45f4cf44fd23d9716284ddb9a5c189191fc2789f4ac57411030c72",
+  "single": {
+    "seconds": 1200,
+    "count": 100,
+    "seed_base": 20261024,
+    "reference_index": 0
+  },
+  "transition": {
+    "seconds": 10,
+    "switch_seconds": 5,
+    "repeats": 5,
+    "count": 49500,
+    "seed_base": 20261124,
+    "ordered_pairs": true
+  },
+  "commands": {
+    "generator": "numpy.PCG64",
+    "change_seconds": 2,
+    "vx": [
+      0.0,
+      1.2
+    ],
+    "vy": [
+      -0.3,
+      0.3
+    ],
+    "yaw_rate": [
+      -0.6,
+      0.6
+    ],
+    "units": "heading-local metres/second and radians/second",
+    "status": "random commands required by paper; ranges/cadence are implementation assumptions"
+  },
+  "inference": {
+    "style_weight": 2.0,
+    "past_weight": -1.0,
+    "correction": true
+  },
+  "fps": 30,
+  "common_history": {
+    "style": "Neutral",
+    "reference_index": 0,
+    "length": 10
+  },
+  "real_features": "all nonoverlapping eight-frame windows of frozen classifier test clips",
+  "transition_success": "any complete post-switch eight-frame window predicts destination, no extra deadline",
+  "transition_coverage": "all directed pairs and five repetitions; missing outputs are incomplete, not failures",
+  "foot_metric": "ankle-centre proxy; not measured heel geometry"
+}

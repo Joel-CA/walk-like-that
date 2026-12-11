@@ -1,0 +1,20 @@
+{
+  "epoch_0026.pt": {
+    "sha256": "4608516ddf9b69cf1b683e6006936b11a26415cfc1d5e04f8337359c32004f34",
+    "epoch": 26,
+    "step": 319280,
+    "source": "$REMOTE_REPO/runs/loss-ablation-20261019-v1/inputs/epoch_0026.pt"
+  },
+  "control_0029.pt": {
+    "sha256": "4a090db25759bd4b0680eab44a0fec64da60a951213a4705456a16e3358ce782",
+    "epoch": 29,
+    "step": 356120,
+    "source": "$REMOTE_REPO/runs/loss-ablation-20261019-v1/results/control/epoch_0029.pt"
+  },
+  "velocity_003_0029.pt": {
+    "sha256": "52f0eac4938322c5c603390a79ffa84a1a17864e0f60f55b3e7203694dc79188",
+    "epoch": 29,
+    "step": 356120,
+    "source": "$REMOTE_REPO/runs/loss-ablation-20261019-v1/results/velocity_003/epoch_0029.pt"
+  }
+}

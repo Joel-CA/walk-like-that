@@ -1,0 +1,1107 @@
+{
+  "manifest": {
+    "status": "complete",
+    "checkpoint_sha256": "3aac342b6b27639a908da579bae40049e0c36d7f096a52297727c1e48d35ab47",
+    "data_sha256": "62f9d5562a76fa716d38f8f5591969d5bd6fab664f85b3b3b45435c13aa62e84",
+    "weights": [
+      0.0,
+      0.25,
+      0.5,
+      0.75,
+      1.0
+    ],
+    "continuous_schedule": [
+      0.0,
+      0.25,
+      0.5,
+      0.75,
+      1.0,
+      0.75,
+      0.5,
+      0.25,
+      0.0
+    ],
+    "seconds_per_weight": 4,
+    "seeds": [
+      2026,
+      2027,
+      2028
+    ],
+    "references": [
+      {
+        "case": "Aeroplane_Dinosaur",
+        "style": "Aeroplane",
+        "filename": "100STYLE/Aeroplane/Aeroplane_FW.bvh",
+        "start": 1690,
+        "length": 150
+      },
+      {
+        "case": "Aeroplane_Dinosaur",
+        "style": "Dinosaur",
+        "filename": "100STYLE/Dinosaur/Dinosaur_FW.bvh",
+        "start": 2070,
+        "length": 150
+      },
+      {
+        "case": "Aeroplane_FlickLegs",
+        "style": "Aeroplane",
+        "filename": "100STYLE/Aeroplane/Aeroplane_FW.bvh",
+        "start": 1690,
+        "length": 150
+      },
+      {
+        "case": "Aeroplane_FlickLegs",
+        "style": "FlickLegs",
+        "filename": "100STYLE/FlickLegs/FlickLegs_FW.bvh",
+        "start": 2978,
+        "length": 150
+      }
+    ],
+    "initial_history": {
+      "filename": "100STYLE/Neutral/Neutral_FW.bvh",
+      "start": 1779
+    },
+    "command": [
+      0.800000011920929,
+      0.0,
+      0.0
+    ],
+    "source_sha256": {
+      "scripts/diagnostics/figure3_style_preview.py": "8864ae3d2e422b87fb31013c0ddba3846d26471ab5b06d8e5f317abbabee096e",
+      "walk_like_that/inference/streaming.py": "d96a43d578affee37a64cbf3430c9d315328b9d79c9970cf1017713406d6f318"
+    },
+    "scope": "Parent kinematic approximation, not exact author demo; centered FW150-frame references; independent Neutral starts vs ascending/descending continuous history. Style changes at nominal sampling calls.",
+    "offline_checks": [
+      {
+        "case": "Aeroplane_Dinosaur",
+        "weight": 0.0,
+        "offline_feature_error": 0.0
+      },
+      {
+        "case": "Aeroplane_Dinosaur",
+        "weight": 0.25,
+        "offline_feature_error": 0.0
+      },
+      {
+        "case": "Aeroplane_Dinosaur",
+        "weight": 0.5,
+        "offline_feature_error": 0.0
+      },
+      {
+        "case": "Aeroplane_Dinosaur",
+        "weight": 0.75,
+        "offline_feature_error": 0.0
+      },
+      {
+        "case": "Aeroplane_Dinosaur",
+        "weight": 1.0,
+        "offline_feature_error": 0.0
+      },
+      {
+        "case": "Aeroplane_FlickLegs",
+        "weight": 0.0,
+        "offline_feature_error": 0.0
+      },
+      {
+        "case": "Aeroplane_FlickLegs",
+        "weight": 0.25,
+        "offline_feature_error": 0.0
+      },
+      {
+        "case": "Aeroplane_FlickLegs",
+        "weight": 0.5,
+        "offline_feature_error": 0.0
+      },
+      {
+        "case": "Aeroplane_FlickLegs",
+        "weight": 0.75,
+        "offline_feature_error": 0.0
+      },
+      {
+        "case": "Aeroplane_FlickLegs",
+        "weight": 1.0,
+        "offline_feature_error": 0.0
+      }
+    ],
+    "archive_sha256": {
+      "Aeroplane_Dinosaur_2026_continuous.npz": "c9055ab3660cb67a7731e14f94aa210a126e44b8e7c7b2cbdc60c1fdb012ef65",
+      "Aeroplane_Dinosaur_2028_independent_B0.00.npz": "bfa9094881a06a5ed80ed3d98b6acc421045b54d6e82b12b1bc204e22f66c8fe",
+      "Aeroplane_Dinosaur_2026_independent_B0.25.npz": "b407c288e662b53674d371cd1153bad43b01d890fa7588d4d8a2fb2031fcd1e0",
+      "Aeroplane_Dinosaur_2027_independent_B0.00.npz": "4779ac7ce680bf5262c5be22f994de459346e0b5d8729068040db6370a5d857b",
+      "Aeroplane_FlickLegs_2026_independent_B0.00.npz": "68fb365bf6f3ecb88fbbf78592cc88ba80d1266df853a19fec15e42a6d81d6d7",
+      "Aeroplane_FlickLegs_references.npz": "a49722c06a53982f97208fc7393531cdaee1ba26eaa43f01745383a93cf18fa2",
+      "Aeroplane_Dinosaur_2027_continuous.npz": "31b34045099741fcb22a94d3a8a21cde3ff9b3fe501c06014adafe678b7b22be",
+      "Aeroplane_Dinosaur_2028_independent_B1.00.npz": "3657853981b13f145e8032bd490b23958568f8b7cd0692518f94416dc2315dfe",
+      "Aeroplane_FlickLegs_2027_independent_B0.25.npz": "048e73cfab64259b914039abc290f093fa5b2bde1257f1e9c2b181d9b64e703f",
+      "Aeroplane_Dinosaur_2028_independent_B0.50.npz": "dcdf645fd96a89e94730ed10863e711c98ee85ad2b64f2bb500736a40d30ef21",
+      "Aeroplane_FlickLegs_2028_independent_B0.00.npz": "bfa9094881a06a5ed80ed3d98b6acc421045b54d6e82b12b1bc204e22f66c8fe",
+      "Aeroplane_Dinosaur_2027_independent_B0.50.npz": "da8355b82debfe0423a23b9a9330656862c17705028a9f6b774bfeb1cc11d707",
+      "Aeroplane_Dinosaur_references.npz": "d83e0dc44d6bbe636f773be127688f5f83172c0b9225b5f4d28389a7bb49e9ca",
+      "Aeroplane_FlickLegs_2027_independent_B1.00.npz": "b20b1090b834b0de226e219e978b6fdbc8511d5a46edb8adade645ab6e89adcf",
+      "Aeroplane_FlickLegs_2027_independent_B0.50.npz": "b148bb473c248619c50534297f42dfb688a88f361acf02b8ce83bd2cf364d92e",
+      "Aeroplane_FlickLegs_2027_independent_B0.00.npz": "4779ac7ce680bf5262c5be22f994de459346e0b5d8729068040db6370a5d857b",
+      "Aeroplane_FlickLegs_2028_independent_B1.00.npz": "19ac807dc9c8c61a714d3c3f11f1ba164adbf516b16184dd8869f558b490eee6",
+      "Aeroplane_Dinosaur_2026_independent_B0.00.npz": "68fb365bf6f3ecb88fbbf78592cc88ba80d1266df853a19fec15e42a6d81d6d7",
+      "Aeroplane_FlickLegs_2027_continuous.npz": "02833e03f5bfec04e32232e8d79edc9f5d8d1a50db1e8e21facaa890ebd47335",
+      "Aeroplane_Dinosaur_2027_independent_B0.25.npz": "acd775c97ebbbb5a4e3f2a6fa3586526c3e951e7f6cdf063d40b1076d70fa1f4",
+      "Aeroplane_FlickLegs_2028_independent_B0.75.npz": "d28c0577f8bb2fcef2816f57482d890feab5bdff2f5e0d95d93e344cd26c2ce3",
+      "Aeroplane_Dinosaur_2026_independent_B0.75.npz": "604d52a459a0cf7f552cf78ff74d961f96c4b2df0318712e8d74d0fbde1f4836",
+      "Aeroplane_Dinosaur_2028_continuous.npz": "0a81be54a425c99ed6df8494cb21834111d44333741d1542f1859c9c1974e9e7",
+      "Aeroplane_Dinosaur_2027_independent_B1.00.npz": "4725d40678838d04bbac21242a8c22eac4a507eea70ef20e02b2c949518e0735",
+      "Aeroplane_FlickLegs_2026_independent_B0.75.npz": "409b6f8707b40432ee13b4df6d369a5c2656d9924bd725e76a915f96311a3eca",
+      "Aeroplane_Dinosaur_2026_independent_B1.00.npz": "776eacf5d52e439be790cbc7f1c05cb009f94505aa59b0a1dea24b11916b0f7c",
+      "Aeroplane_FlickLegs_2026_independent_B0.25.npz": "0ce020969af6fb7039847eec4201457c2589575896a8e1cb09fa6034fbcda69f",
+      "Aeroplane_Dinosaur_2027_independent_B0.75.npz": "0eeda949d20bcde535753d60b21f93b9a374d95c0327c495ed096bbb6a57806e",
+      "Aeroplane_Dinosaur_2028_independent_B0.75.npz": "abf3d0447ae666b13f85aae6f0fbb8004acea485aa1d0e67dc7356bf623127c0",
+      "Aeroplane_Dinosaur_2028_independent_B0.25.npz": "f81d824e0ceb15deb7e63798cfc48832fa3835cf5ec67b57b9845a8a1ad30099",
+      "Aeroplane_FlickLegs_2026_independent_B0.50.npz": "9517618b80c77876759605f1dc196dfaa75746ed50c0fa331d2eee482055264b",
+      "Aeroplane_Dinosaur_2026_independent_B0.50.npz": "015655f7b34ccabf080640cdbfa97a08976b647804f541edc82af1992720bbfe",
+      "Aeroplane_FlickLegs_2028_independent_B0.25.npz": "e9b310de1212f1a366184217b097a2644291698c327b35af9f43f7f14747772c",
+      "Aeroplane_FlickLegs_2028_independent_B0.50.npz": "470e8247eb83bfad782cae624fbd1af796116b936d9681d617700640dbf1524b",
+      "Aeroplane_FlickLegs_2026_continuous.npz": "5e79922c0aa173f2191f2950f327f206f12ba35cee42801b7d3ddb5919ef7430",
+      "Aeroplane_FlickLegs_2027_independent_B0.75.npz": "7d669d5e4e29b0efe32bb0e709339dcce1eb6485980178179af439f209765438",
+      "Aeroplane_FlickLegs_2026_independent_B1.00.npz": "65d2d173474930942d0b26273990c3bc1df7c0d7093822ebf4b4fbede339e5c4",
+      "Aeroplane_FlickLegs_2028_continuous.npz": "998cc17eecdd2c0f6fec2b4bbd6171161487efcbd8ba7c30e5a164959cce342e"
+    }
+  },
+  "ui_smoke": {
+    "constant_until_frame5_then_velocity_change_call_starts": [
+      0,
+      10,
+      27
+    ],
+    "style_change_frame15_active_at_call27": true,
+    "pause_and_reset_verified": true,
+    "backend": "Agg; actual parent and actual UI draw callback, no window interaction"
+  },
+  "metrics": [
+    {
+      "case": "Aeroplane_Dinosaur",
+      "seed": "2026",
+      "mode": "independent",
+      "weight": "0.0",
+      "pelvis_height_m": "0.9806292057037354",
+      "wrist_separation_m": "1.357503890991211",
+      "wrist_forward_m": "0.14961108565330505",
+      "torso_forward_lean_deg": "12.504973411560059",
+      "knee_flexion_deg": "22.643871307373047"
+    },
+    {
+      "case": "Aeroplane_Dinosaur",
+      "seed": "2026",
+      "mode": "independent",
+      "weight": "0.25",
+      "pelvis_height_m": "0.9745919704437256",
+      "wrist_separation_m": "1.3558006286621094",
+      "wrist_forward_m": "0.15000532567501068",
+      "torso_forward_lean_deg": "12.33578872680664",
+      "knee_flexion_deg": "25.886560440063477"
+    },
+    {
+      "case": "Aeroplane_Dinosaur",
+      "seed": "2026",
+      "mode": "independent",
+      "weight": "0.5",
+      "pelvis_height_m": "0.9657252430915833",
+      "wrist_separation_m": "1.343143343925476",
+      "wrist_forward_m": "0.15823544561862946",
+      "torso_forward_lean_deg": "12.533124923706055",
+      "knee_flexion_deg": "30.46424102783203"
+    },
+    {
+      "case": "Aeroplane_Dinosaur",
+      "seed": "2026",
+      "mode": "independent",
+      "weight": "0.75",
+      "pelvis_height_m": "0.9009925723075867",
+      "wrist_separation_m": "0.35118380188941956",
+      "wrist_forward_m": "0.29379308223724365",
+      "torso_forward_lean_deg": "22.199190139770508",
+      "knee_flexion_deg": "58.245235443115234"
+    },
+    {
+      "case": "Aeroplane_Dinosaur",
+      "seed": "2026",
+      "mode": "independent",
+      "weight": "1.0",
+      "pelvis_height_m": "0.898730456829071",
+      "wrist_separation_m": "0.33119523525238037",
+      "wrist_forward_m": "0.2835136651992798",
+      "torso_forward_lean_deg": "20.58840560913086",
+      "knee_flexion_deg": "59.450008392333984"
+    },
+    {
+      "case": "Aeroplane_Dinosaur",
+      "seed": "2026",
+      "mode": "ascending",
+      "weight": "0.0",
+      "pelvis_height_m": "0.9806292057037354",
+      "wrist_separation_m": "1.357503890991211",
+      "wrist_forward_m": "0.14961108565330505",
+      "torso_forward_lean_deg": "12.504973411560059",
+      "knee_flexion_deg": "22.643871307373047"
+    },
+    {
+      "case": "Aeroplane_Dinosaur",
+      "seed": "2026",
+      "mode": "ascending",
+      "weight": "0.25",
+      "pelvis_height_m": "0.9759773015975952",
+      "wrist_separation_m": "1.360768437385559",
+      "wrist_forward_m": "0.15535998344421387",
+      "torso_forward_lean_deg": "12.753362655639648",
+      "knee_flexion_deg": "26.082279205322266"
+    },
+    {
+      "case": "Aeroplane_Dinosaur",
+      "seed": "2026",
+      "mode": "ascending",
+      "weight": "0.5",
+      "pelvis_height_m": "0.9683152437210083",
+      "wrist_separation_m": "1.3382407426834106",
+      "wrist_forward_m": "0.15313902497291565",
+      "torso_forward_lean_deg": "11.989736557006836",
+      "knee_flexion_deg": "30.16196060180664"
+    },
+    {
+      "case": "Aeroplane_Dinosaur",
+      "seed": "2026",
+      "mode": "ascending",
+      "weight": "0.75",
+      "pelvis_height_m": "0.9003084301948547",
+      "wrist_separation_m": "0.34636130928993225",
+      "wrist_forward_m": "0.29277753829956055",
+      "torso_forward_lean_deg": "21.397369384765625",
+      "knee_flexion_deg": "56.821250915527344"
+    },
+    {
+      "case": "Aeroplane_Dinosaur",
+      "seed": "2026",
+      "mode": "ascending",
+      "weight": "1.0",
+      "pelvis_height_m": "0.8965281844139099",
+      "wrist_separation_m": "0.3286641240119934",
+      "wrist_forward_m": "0.2824493646621704",
+      "torso_forward_lean_deg": "21.002765655517578",
+      "knee_flexion_deg": "59.05485916137695"
+    },
+    {
+      "case": "Aeroplane_Dinosaur",
+      "seed": "2026",
+      "mode": "descending",
+      "weight": "0.75",
+      "pelvis_height_m": "0.9046121835708618",
+      "wrist_separation_m": "0.3496069610118866",
+      "wrist_forward_m": "0.29229992628097534",
+      "torso_forward_lean_deg": "21.060855865478516",
+      "knee_flexion_deg": "56.27368927001953"
+    },
+    {
+      "case": "Aeroplane_Dinosaur",
+      "seed": "2026",
+      "mode": "descending",
+      "weight": "0.5",
+      "pelvis_height_m": "0.9269343614578247",
+      "wrist_separation_m": "0.6896693110466003",
+      "wrist_forward_m": "0.30402734875679016",
+      "torso_forward_lean_deg": "19.02229881286621",
+      "knee_flexion_deg": "46.98048400878906"
+    },
+    {
+      "case": "Aeroplane_Dinosaur",
+      "seed": "2026",
+      "mode": "descending",
+      "weight": "0.25",
+      "pelvis_height_m": "0.975420355796814",
+      "wrist_separation_m": "1.3552658557891846",
+      "wrist_forward_m": "0.155276820063591",
+      "torso_forward_lean_deg": "12.34589672088623",
+      "knee_flexion_deg": "24.793764114379883"
+    },
+    {
+      "case": "Aeroplane_Dinosaur",
+      "seed": "2026",
+      "mode": "descending",
+      "weight": "0.0",
+      "pelvis_height_m": "0.9812028408050537",
+      "wrist_separation_m": "1.3560899496078491",
+      "wrist_forward_m": "0.1523870974779129",
+      "torso_forward_lean_deg": "12.029077529907227",
+      "knee_flexion_deg": "23.094499588012695"
+    },
+    {
+      "case": "Aeroplane_Dinosaur",
+      "seed": "2027",
+      "mode": "independent",
+      "weight": "0.0",
+      "pelvis_height_m": "0.9809966683387756",
+      "wrist_separation_m": "1.3572701215744019",
+      "wrist_forward_m": "0.14410220086574554",
+      "torso_forward_lean_deg": "11.843318939208984",
+      "knee_flexion_deg": "23.036115646362305"
+    },
+    {
+      "case": "Aeroplane_Dinosaur",
+      "seed": "2027",
+      "mode": "independent",
+      "weight": "0.25",
+      "pelvis_height_m": "0.9754171371459961",
+      "wrist_separation_m": "1.3564965724945068",
+      "wrist_forward_m": "0.14449654519557953",
+      "torso_forward_lean_deg": "11.862418174743652",
+      "knee_flexion_deg": "25.297224044799805"
+    },
+    {
+      "case": "Aeroplane_Dinosaur",
+      "seed": "2027",
+      "mode": "independent",
+      "weight": "0.5",
+      "pelvis_height_m": "0.9677863717079163",
+      "wrist_separation_m": "1.3449727296829224",
+      "wrist_forward_m": "0.1513272076845169",
+      "torso_forward_lean_deg": "11.934781074523926",
+      "knee_flexion_deg": "29.088960647583008"
+    },
+    {
+      "case": "Aeroplane_Dinosaur",
+      "seed": "2027",
+      "mode": "independent",
+      "weight": "0.75",
+      "pelvis_height_m": "0.9017783403396606",
+      "wrist_separation_m": "0.35151782631874084",
+      "wrist_forward_m": "0.29102933406829834",
+      "torso_forward_lean_deg": "21.22266960144043",
+      "knee_flexion_deg": "56.987525939941406"
+    },
+    {
+      "case": "Aeroplane_Dinosaur",
+      "seed": "2027",
+      "mode": "independent",
+      "weight": "1.0",
+      "pelvis_height_m": "0.9029546976089478",
+      "wrist_separation_m": "0.33146044611930847",
+      "wrist_forward_m": "0.2811170518398285",
+      "torso_forward_lean_deg": "20.434720993041992",
+      "knee_flexion_deg": "58.90262985229492"
+    },
+    {
+      "case": "Aeroplane_Dinosaur",
+      "seed": "2027",
+      "mode": "ascending",
+      "weight": "0.0",
+      "pelvis_height_m": "0.9809966683387756",
+      "wrist_separation_m": "1.3572701215744019",
+      "wrist_forward_m": "0.14410220086574554",
+      "torso_forward_lean_deg": "11.843318939208984",
+      "knee_flexion_deg": "23.036115646362305"
+    },
+    {
+      "case": "Aeroplane_Dinosaur",
+      "seed": "2027",
+      "mode": "ascending",
+      "weight": "0.25",
+      "pelvis_height_m": "0.9755135178565979",
+      "wrist_separation_m": "1.352357029914856",
+      "wrist_forward_m": "0.15122804045677185",
+      "torso_forward_lean_deg": "12.410733222961426",
+      "knee_flexion_deg": "25.529727935791016"
+    },
+    {
+      "case": "Aeroplane_Dinosaur",
+      "seed": "2027",
+      "mode": "ascending",
+      "weight": "0.5",
+      "pelvis_height_m": "0.9679272174835205",
+      "wrist_separation_m": "1.3361202478408813",
+      "wrist_forward_m": "0.1608053594827652",
+      "torso_forward_lean_deg": "12.561078071594238",
+      "knee_flexion_deg": "32.87725067138672"
+    },
+    {
+      "case": "Aeroplane_Dinosaur",
+      "seed": "2027",
+      "mode": "ascending",
+      "weight": "0.75",
+      "pelvis_height_m": "0.9016644954681396",
+      "wrist_separation_m": "0.3462795317173004",
+      "wrist_forward_m": "0.29107287526130676",
+      "torso_forward_lean_deg": "21.56138038635254",
+      "knee_flexion_deg": "56.37251281738281"
+    },
+    {
+      "case": "Aeroplane_Dinosaur",
+      "seed": "2027",
+      "mode": "ascending",
+      "weight": "1.0",
+      "pelvis_height_m": "0.8980022072792053",
+      "wrist_separation_m": "0.330808162689209",
+      "wrist_forward_m": "0.28218209743499756",
+      "torso_forward_lean_deg": "20.89944076538086",
+      "knee_flexion_deg": "58.98944854736328"
+    },
+    {
+      "case": "Aeroplane_Dinosaur",
+      "seed": "2027",
+      "mode": "descending",
+      "weight": "0.75",
+      "pelvis_height_m": "0.9018265008926392",
+      "wrist_separation_m": "0.3456142246723175",
+      "wrist_forward_m": "0.2904221713542938",
+      "torso_forward_lean_deg": "20.84823989868164",
+      "knee_flexion_deg": "57.570858001708984"
+    },
+    {
+      "case": "Aeroplane_Dinosaur",
+      "seed": "2027",
+      "mode": "descending",
+      "weight": "0.5",
+      "pelvis_height_m": "0.9255892038345337",
+      "wrist_separation_m": "0.6648802161216736",
+      "wrist_forward_m": "0.31699296832084656",
+      "torso_forward_lean_deg": "19.85321044921875",
+      "knee_flexion_deg": "48.40443420410156"
+    },
+    {
+      "case": "Aeroplane_Dinosaur",
+      "seed": "2027",
+      "mode": "descending",
+      "weight": "0.25",
+      "pelvis_height_m": "0.9774147868156433",
+      "wrist_separation_m": "1.3574213981628418",
+      "wrist_forward_m": "0.1542937308549881",
+      "torso_forward_lean_deg": "12.21631145477295",
+      "knee_flexion_deg": "25.82328224182129"
+    },
+    {
+      "case": "Aeroplane_Dinosaur",
+      "seed": "2027",
+      "mode": "descending",
+      "weight": "0.0",
+      "pelvis_height_m": "0.980381965637207",
+      "wrist_separation_m": "1.3543376922607422",
+      "wrist_forward_m": "0.15059806406497955",
+      "torso_forward_lean_deg": "11.993051528930664",
+      "knee_flexion_deg": "22.86594581604004"
+    },
+    {
+      "case": "Aeroplane_Dinosaur",
+      "seed": "2028",
+      "mode": "independent",
+      "weight": "0.0",
+      "pelvis_height_m": "0.981326162815094",
+      "wrist_separation_m": "1.354280710220337",
+      "wrist_forward_m": "0.15159864723682404",
+      "torso_forward_lean_deg": "12.29539966583252",
+      "knee_flexion_deg": "21.89219856262207"
+    },
+    {
+      "case": "Aeroplane_Dinosaur",
+      "seed": "2028",
+      "mode": "independent",
+      "weight": "0.25",
+      "pelvis_height_m": "0.9752227663993835",
+      "wrist_separation_m": "1.3520534038543701",
+      "wrist_forward_m": "0.1516081541776657",
+      "torso_forward_lean_deg": "12.205472946166992",
+      "knee_flexion_deg": "25.318269729614258"
+    },
+    {
+      "case": "Aeroplane_Dinosaur",
+      "seed": "2028",
+      "mode": "independent",
+      "weight": "0.5",
+      "pelvis_height_m": "0.9669426679611206",
+      "wrist_separation_m": "1.3360121250152588",
+      "wrist_forward_m": "0.16097943484783173",
+      "torso_forward_lean_deg": "12.452573776245117",
+      "knee_flexion_deg": "30.16810417175293"
+    },
+    {
+      "case": "Aeroplane_Dinosaur",
+      "seed": "2028",
+      "mode": "independent",
+      "weight": "0.75",
+      "pelvis_height_m": "0.902702271938324",
+      "wrist_separation_m": "0.34649619460105896",
+      "wrist_forward_m": "0.2950039505958557",
+      "torso_forward_lean_deg": "21.947446823120117",
+      "knee_flexion_deg": "58.65013885498047"
+    },
+    {
+      "case": "Aeroplane_Dinosaur",
+      "seed": "2028",
+      "mode": "independent",
+      "weight": "1.0",
+      "pelvis_height_m": "0.898148775100708",
+      "wrist_separation_m": "0.32719793915748596",
+      "wrist_forward_m": "0.2851051688194275",
+      "torso_forward_lean_deg": "21.119617462158203",
+      "knee_flexion_deg": "59.117069244384766"
+    },
+    {
+      "case": "Aeroplane_Dinosaur",
+      "seed": "2028",
+      "mode": "ascending",
+      "weight": "0.0",
+      "pelvis_height_m": "0.981326162815094",
+      "wrist_separation_m": "1.354280710220337",
+      "wrist_forward_m": "0.15159864723682404",
+      "torso_forward_lean_deg": "12.29539966583252",
+      "knee_flexion_deg": "21.89219856262207"
+    },
+    {
+      "case": "Aeroplane_Dinosaur",
+      "seed": "2028",
+      "mode": "ascending",
+      "weight": "0.25",
+      "pelvis_height_m": "0.9746474027633667",
+      "wrist_separation_m": "1.3514370918273926",
+      "wrist_forward_m": "0.14634288847446442",
+      "torso_forward_lean_deg": "11.941293716430664",
+      "knee_flexion_deg": "25.322282791137695"
+    },
+    {
+      "case": "Aeroplane_Dinosaur",
+      "seed": "2028",
+      "mode": "ascending",
+      "weight": "0.5",
+      "pelvis_height_m": "0.9673091769218445",
+      "wrist_separation_m": "1.33723783493042",
+      "wrist_forward_m": "0.15139411389827728",
+      "torso_forward_lean_deg": "11.65670394897461",
+      "knee_flexion_deg": "29.607561111450195"
+    },
+    {
+      "case": "Aeroplane_Dinosaur",
+      "seed": "2028",
+      "mode": "ascending",
+      "weight": "0.75",
+      "pelvis_height_m": "0.9019988775253296",
+      "wrist_separation_m": "0.3449521064758301",
+      "wrist_forward_m": "0.2913069427013397",
+      "torso_forward_lean_deg": "21.538501739501953",
+      "knee_flexion_deg": "56.190311431884766"
+    },
+    {
+      "case": "Aeroplane_Dinosaur",
+      "seed": "2028",
+      "mode": "ascending",
+      "weight": "1.0",
+      "pelvis_height_m": "0.9006551504135132",
+      "wrist_separation_m": "0.3295992910861969",
+      "wrist_forward_m": "0.2832515835762024",
+      "torso_forward_lean_deg": "20.445556640625",
+      "knee_flexion_deg": "60.43415832519531"
+    },
+    {
+      "case": "Aeroplane_Dinosaur",
+      "seed": "2028",
+      "mode": "descending",
+      "weight": "0.75",
+      "pelvis_height_m": "0.9021663069725037",
+      "wrist_separation_m": "0.34574541449546814",
+      "wrist_forward_m": "0.29138755798339844",
+      "torso_forward_lean_deg": "21.36260223388672",
+      "knee_flexion_deg": "56.31922149658203"
+    },
+    {
+      "case": "Aeroplane_Dinosaur",
+      "seed": "2028",
+      "mode": "descending",
+      "weight": "0.5",
+      "pelvis_height_m": "0.9252009987831116",
+      "wrist_separation_m": "0.6784374117851257",
+      "wrist_forward_m": "0.3152935802936554",
+      "torso_forward_lean_deg": "18.998647689819336",
+      "knee_flexion_deg": "47.551841735839844"
+    },
+    {
+      "case": "Aeroplane_Dinosaur",
+      "seed": "2028",
+      "mode": "descending",
+      "weight": "0.25",
+      "pelvis_height_m": "0.9759401679039001",
+      "wrist_separation_m": "1.3563450574874878",
+      "wrist_forward_m": "0.14850322902202606",
+      "torso_forward_lean_deg": "11.802553176879883",
+      "knee_flexion_deg": "25.720796585083008"
+    },
+    {
+      "case": "Aeroplane_Dinosaur",
+      "seed": "2028",
+      "mode": "descending",
+      "weight": "0.0",
+      "pelvis_height_m": "0.9800229668617249",
+      "wrist_separation_m": "1.3540445566177368",
+      "wrist_forward_m": "0.1426229327917099",
+      "torso_forward_lean_deg": "12.059677124023438",
+      "knee_flexion_deg": "23.27261734008789"
+    },
+    {
+      "case": "Aeroplane_FlickLegs",
+      "seed": "2026",
+      "mode": "independent",
+      "weight": "0.0",
+      "pelvis_height_m": "0.9806292057037354",
+      "wrist_separation_m": "1.357503890991211",
+      "wrist_forward_m": "0.14961108565330505",
+      "torso_forward_lean_deg": "12.504973411560059",
+      "knee_flexion_deg": "22.643871307373047"
+    },
+    {
+      "case": "Aeroplane_FlickLegs",
+      "seed": "2026",
+      "mode": "independent",
+      "weight": "0.25",
+      "pelvis_height_m": "0.9827137589454651",
+      "wrist_separation_m": "1.338699221611023",
+      "wrist_forward_m": "0.14547210931777954",
+      "torso_forward_lean_deg": "10.935259819030762",
+      "knee_flexion_deg": "24.010440826416016"
+    },
+    {
+      "case": "Aeroplane_FlickLegs",
+      "seed": "2026",
+      "mode": "independent",
+      "weight": "0.5",
+      "pelvis_height_m": "0.9850110411643982",
+      "wrist_separation_m": "1.1656928062438965",
+      "wrist_forward_m": "0.11262331902980804",
+      "torso_forward_lean_deg": "7.952118396759033",
+      "knee_flexion_deg": "26.70067596435547"
+    },
+    {
+      "case": "Aeroplane_FlickLegs",
+      "seed": "2026",
+      "mode": "independent",
+      "weight": "0.75",
+      "pelvis_height_m": "0.9895525574684143",
+      "wrist_separation_m": "0.5205434560775757",
+      "wrist_forward_m": "0.046182554215192795",
+      "torso_forward_lean_deg": "4.025904655456543",
+      "knee_flexion_deg": "46.99336624145508"
+    },
+    {
+      "case": "Aeroplane_FlickLegs",
+      "seed": "2026",
+      "mode": "independent",
+      "weight": "1.0",
+      "pelvis_height_m": "0.9945809841156006",
+      "wrist_separation_m": "0.4924672245979309",
+      "wrist_forward_m": "0.04512413218617439",
+      "torso_forward_lean_deg": "3.209312915802002",
+      "knee_flexion_deg": "49.43457794189453"
+    },
+    {
+      "case": "Aeroplane_FlickLegs",
+      "seed": "2026",
+      "mode": "ascending",
+      "weight": "0.0",
+      "pelvis_height_m": "0.9806292057037354",
+      "wrist_separation_m": "1.357503890991211",
+      "wrist_forward_m": "0.14961108565330505",
+      "torso_forward_lean_deg": "12.504973411560059",
+      "knee_flexion_deg": "22.643871307373047"
+    },
+    {
+      "case": "Aeroplane_FlickLegs",
+      "seed": "2026",
+      "mode": "ascending",
+      "weight": "0.25",
+      "pelvis_height_m": "0.9836946725845337",
+      "wrist_separation_m": "1.3437964916229248",
+      "wrist_forward_m": "0.15005646646022797",
+      "torso_forward_lean_deg": "11.093886375427246",
+      "knee_flexion_deg": "25.22449493408203"
+    },
+    {
+      "case": "Aeroplane_FlickLegs",
+      "seed": "2026",
+      "mode": "ascending",
+      "weight": "0.5",
+      "pelvis_height_m": "0.9845816493034363",
+      "wrist_separation_m": "1.1980030536651611",
+      "wrist_forward_m": "0.11445590108633041",
+      "torso_forward_lean_deg": "7.821563243865967",
+      "knee_flexion_deg": "27.359315872192383"
+    },
+    {
+      "case": "Aeroplane_FlickLegs",
+      "seed": "2026",
+      "mode": "ascending",
+      "weight": "0.75",
+      "pelvis_height_m": "0.9865342974662781",
+      "wrist_separation_m": "0.5183643698692322",
+      "wrist_forward_m": "0.05023997649550438",
+      "torso_forward_lean_deg": "4.16038703918457",
+      "knee_flexion_deg": "48.66966247558594"
+    },
+    {
+      "case": "Aeroplane_FlickLegs",
+      "seed": "2026",
+      "mode": "ascending",
+      "weight": "1.0",
+      "pelvis_height_m": "0.9872461557388306",
+      "wrist_separation_m": "0.48778966069221497",
+      "wrist_forward_m": "0.04310552030801773",
+      "torso_forward_lean_deg": "3.232753038406372",
+      "knee_flexion_deg": "49.26777648925781"
+    },
+    {
+      "case": "Aeroplane_FlickLegs",
+      "seed": "2026",
+      "mode": "descending",
+      "weight": "0.75",
+      "pelvis_height_m": "0.9845684170722961",
+      "wrist_separation_m": "0.5165760517120361",
+      "wrist_forward_m": "0.04434596374630928",
+      "torso_forward_lean_deg": "3.6779470443725586",
+      "knee_flexion_deg": "47.430965423583984"
+    },
+    {
+      "case": "Aeroplane_FlickLegs",
+      "seed": "2026",
+      "mode": "descending",
+      "weight": "0.5",
+      "pelvis_height_m": "0.9864218831062317",
+      "wrist_separation_m": "1.1755162477493286",
+      "wrist_forward_m": "0.11463287472724915",
+      "torso_forward_lean_deg": "7.678312301635742",
+      "knee_flexion_deg": "26.474552154541016"
+    },
+    {
+      "case": "Aeroplane_FlickLegs",
+      "seed": "2026",
+      "mode": "descending",
+      "weight": "0.25",
+      "pelvis_height_m": "0.9817436337471008",
+      "wrist_separation_m": "1.3353129625320435",
+      "wrist_forward_m": "0.1490965038537979",
+      "torso_forward_lean_deg": "10.555562973022461",
+      "knee_flexion_deg": "24.5871639251709"
+    },
+    {
+      "case": "Aeroplane_FlickLegs",
+      "seed": "2026",
+      "mode": "descending",
+      "weight": "0.0",
+      "pelvis_height_m": "0.9799147844314575",
+      "wrist_separation_m": "1.3545725345611572",
+      "wrist_forward_m": "0.15245050191879272",
+      "torso_forward_lean_deg": "11.9935884475708",
+      "knee_flexion_deg": "22.54814910888672"
+    },
+    {
+      "case": "Aeroplane_FlickLegs",
+      "seed": "2027",
+      "mode": "independent",
+      "weight": "0.0",
+      "pelvis_height_m": "0.9809966683387756",
+      "wrist_separation_m": "1.3572701215744019",
+      "wrist_forward_m": "0.14410220086574554",
+      "torso_forward_lean_deg": "11.843318939208984",
+      "knee_flexion_deg": "23.036115646362305"
+    },
+    {
+      "case": "Aeroplane_FlickLegs",
+      "seed": "2027",
+      "mode": "independent",
+      "weight": "0.25",
+      "pelvis_height_m": "0.9831505417823792",
+      "wrist_separation_m": "1.3379836082458496",
+      "wrist_forward_m": "0.14031288027763367",
+      "torso_forward_lean_deg": "10.290559768676758",
+      "knee_flexion_deg": "24.473613739013672"
+    },
+    {
+      "case": "Aeroplane_FlickLegs",
+      "seed": "2027",
+      "mode": "independent",
+      "weight": "0.5",
+      "pelvis_height_m": "0.9863520264625549",
+      "wrist_separation_m": "1.2139620780944824",
+      "wrist_forward_m": "0.11388465762138367",
+      "torso_forward_lean_deg": "7.716892719268799",
+      "knee_flexion_deg": "26.42750358581543"
+    },
+    {
+      "case": "Aeroplane_FlickLegs",
+      "seed": "2027",
+      "mode": "independent",
+      "weight": "0.75",
+      "pelvis_height_m": "0.9886816143989563",
+      "wrist_separation_m": "0.5133491158485413",
+      "wrist_forward_m": "0.03989211097359657",
+      "torso_forward_lean_deg": "3.5858612060546875",
+      "knee_flexion_deg": "45.75978088378906"
+    },
+    {
+      "case": "Aeroplane_FlickLegs",
+      "seed": "2027",
+      "mode": "independent",
+      "weight": "1.0",
+      "pelvis_height_m": "0.9936492443084717",
+      "wrist_separation_m": "0.48712337017059326",
+      "wrist_forward_m": "0.038019780069589615",
+      "torso_forward_lean_deg": "2.6867682933807373",
+      "knee_flexion_deg": "49.2242431640625"
+    },
+    {
+      "case": "Aeroplane_FlickLegs",
+      "seed": "2027",
+      "mode": "ascending",
+      "weight": "0.0",
+      "pelvis_height_m": "0.9809966683387756",
+      "wrist_separation_m": "1.3572701215744019",
+      "wrist_forward_m": "0.14410220086574554",
+      "torso_forward_lean_deg": "11.843318939208984",
+      "knee_flexion_deg": "23.036115646362305"
+    },
+    {
+      "case": "Aeroplane_FlickLegs",
+      "seed": "2027",
+      "mode": "ascending",
+      "weight": "0.25",
+      "pelvis_height_m": "0.9825543761253357",
+      "wrist_separation_m": "1.3336421251296997",
+      "wrist_forward_m": "0.14739617705345154",
+      "torso_forward_lean_deg": "10.920330047607422",
+      "knee_flexion_deg": "24.72684669494629"
+    },
+    {
+      "case": "Aeroplane_FlickLegs",
+      "seed": "2027",
+      "mode": "ascending",
+      "weight": "0.5",
+      "pelvis_height_m": "0.9865734577178955",
+      "wrist_separation_m": "1.1508100032806396",
+      "wrist_forward_m": "0.11080031841993332",
+      "torso_forward_lean_deg": "7.987496852874756",
+      "knee_flexion_deg": "28.118013381958008"
+    },
+    {
+      "case": "Aeroplane_FlickLegs",
+      "seed": "2027",
+      "mode": "ascending",
+      "weight": "0.75",
+      "pelvis_height_m": "0.987764298915863",
+      "wrist_separation_m": "0.5150537490844727",
+      "wrist_forward_m": "0.043008338660001755",
+      "torso_forward_lean_deg": "4.399203300476074",
+      "knee_flexion_deg": "49.82526779174805"
+    },
+    {
+      "case": "Aeroplane_FlickLegs",
+      "seed": "2027",
+      "mode": "ascending",
+      "weight": "1.0",
+      "pelvis_height_m": "0.988279402256012",
+      "wrist_separation_m": "0.49106165766716003",
+      "wrist_forward_m": "0.048368774354457855",
+      "torso_forward_lean_deg": "3.0676920413970947",
+      "knee_flexion_deg": "49.19981384277344"
+    },
+    {
+      "case": "Aeroplane_FlickLegs",
+      "seed": "2027",
+      "mode": "descending",
+      "weight": "0.75",
+      "pelvis_height_m": "0.9876430630683899",
+      "wrist_separation_m": "0.5100420713424683",
+      "wrist_forward_m": "0.04236305505037308",
+      "torso_forward_lean_deg": "3.3277297019958496",
+      "knee_flexion_deg": "50.47883224487305"
+    },
+    {
+      "case": "Aeroplane_FlickLegs",
+      "seed": "2027",
+      "mode": "descending",
+      "weight": "0.5",
+      "pelvis_height_m": "0.9883594512939453",
+      "wrist_separation_m": "1.220239281654358",
+      "wrist_forward_m": "0.12339360266923904",
+      "torso_forward_lean_deg": "7.983535289764404",
+      "knee_flexion_deg": "27.55739974975586"
+    },
+    {
+      "case": "Aeroplane_FlickLegs",
+      "seed": "2027",
+      "mode": "descending",
+      "weight": "0.25",
+      "pelvis_height_m": "0.9827268123626709",
+      "wrist_separation_m": "1.3370609283447266",
+      "wrist_forward_m": "0.15003158152103424",
+      "torso_forward_lean_deg": "10.774645805358887",
+      "knee_flexion_deg": "23.29900360107422"
+    },
+    {
+      "case": "Aeroplane_FlickLegs",
+      "seed": "2027",
+      "mode": "descending",
+      "weight": "0.0",
+      "pelvis_height_m": "0.9807410836219788",
+      "wrist_separation_m": "1.3562251329421997",
+      "wrist_forward_m": "0.15070568025112152",
+      "torso_forward_lean_deg": "12.151388168334961",
+      "knee_flexion_deg": "22.876073837280273"
+    },
+    {
+      "case": "Aeroplane_FlickLegs",
+      "seed": "2028",
+      "mode": "independent",
+      "weight": "0.0",
+      "pelvis_height_m": "0.981326162815094",
+      "wrist_separation_m": "1.354280710220337",
+      "wrist_forward_m": "0.15159864723682404",
+      "torso_forward_lean_deg": "12.29539966583252",
+      "knee_flexion_deg": "21.89219856262207"
+    },
+    {
+      "case": "Aeroplane_FlickLegs",
+      "seed": "2028",
+      "mode": "independent",
+      "weight": "0.25",
+      "pelvis_height_m": "0.9841284155845642",
+      "wrist_separation_m": "1.3335634469985962",
+      "wrist_forward_m": "0.14789055287837982",
+      "torso_forward_lean_deg": "10.77214241027832",
+      "knee_flexion_deg": "24.015514373779297"
+    },
+    {
+      "case": "Aeroplane_FlickLegs",
+      "seed": "2028",
+      "mode": "independent",
+      "weight": "0.5",
+      "pelvis_height_m": "0.9873581528663635",
+      "wrist_separation_m": "1.1377456188201904",
+      "wrist_forward_m": "0.11082723736763",
+      "torso_forward_lean_deg": "7.702121257781982",
+      "knee_flexion_deg": "27.41206932067871"
+    },
+    {
+      "case": "Aeroplane_FlickLegs",
+      "seed": "2028",
+      "mode": "independent",
+      "weight": "0.75",
+      "pelvis_height_m": "0.9893971085548401",
+      "wrist_separation_m": "0.5147210359573364",
+      "wrist_forward_m": "0.05006973445415497",
+      "torso_forward_lean_deg": "4.18311071395874",
+      "knee_flexion_deg": "47.92420196533203"
+    },
+    {
+      "case": "Aeroplane_FlickLegs",
+      "seed": "2028",
+      "mode": "independent",
+      "weight": "1.0",
+      "pelvis_height_m": "0.9934111833572388",
+      "wrist_separation_m": "0.49004629254341125",
+      "wrist_forward_m": "0.049588609486818314",
+      "torso_forward_lean_deg": "3.3696093559265137",
+      "knee_flexion_deg": "50.165401458740234"
+    },
+    {
+      "case": "Aeroplane_FlickLegs",
+      "seed": "2028",
+      "mode": "ascending",
+      "weight": "0.0",
+      "pelvis_height_m": "0.981326162815094",
+      "wrist_separation_m": "1.354280710220337",
+      "wrist_forward_m": "0.15159864723682404",
+      "torso_forward_lean_deg": "12.29539966583252",
+      "knee_flexion_deg": "21.89219856262207"
+    },
+    {
+      "case": "Aeroplane_FlickLegs",
+      "seed": "2028",
+      "mode": "ascending",
+      "weight": "0.25",
+      "pelvis_height_m": "0.9828785061836243",
+      "wrist_separation_m": "1.334167242050171",
+      "wrist_forward_m": "0.14411449432373047",
+      "torso_forward_lean_deg": "10.721285820007324",
+      "knee_flexion_deg": "23.70770263671875"
+    },
+    {
+      "case": "Aeroplane_FlickLegs",
+      "seed": "2028",
+      "mode": "ascending",
+      "weight": "0.5",
+      "pelvis_height_m": "0.9850482940673828",
+      "wrist_separation_m": "1.197701096534729",
+      "wrist_forward_m": "0.11829481273889542",
+      "torso_forward_lean_deg": "7.661790370941162",
+      "knee_flexion_deg": "25.41806983947754"
+    },
+    {
+      "case": "Aeroplane_FlickLegs",
+      "seed": "2028",
+      "mode": "ascending",
+      "weight": "0.75",
+      "pelvis_height_m": "0.9862011075019836",
+      "wrist_separation_m": "0.5142509937286377",
+      "wrist_forward_m": "0.04773208126425743",
+      "torso_forward_lean_deg": "4.422450065612793",
+      "knee_flexion_deg": "48.489830017089844"
+    },
+    {
+      "case": "Aeroplane_FlickLegs",
+      "seed": "2028",
+      "mode": "ascending",
+      "weight": "1.0",
+      "pelvis_height_m": "0.989197850227356",
+      "wrist_separation_m": "0.4876874089241028",
+      "wrist_forward_m": "0.040224503725767136",
+      "torso_forward_lean_deg": "2.7099266052246094",
+      "knee_flexion_deg": "52.14542007446289"
+    },
+    {
+      "case": "Aeroplane_FlickLegs",
+      "seed": "2028",
+      "mode": "descending",
+      "weight": "0.75",
+      "pelvis_height_m": "0.9854179620742798",
+      "wrist_separation_m": "0.5193409323692322",
+      "wrist_forward_m": "0.049201834946870804",
+      "torso_forward_lean_deg": "4.133653163909912",
+      "knee_flexion_deg": "48.43574905395508"
+    },
+    {
+      "case": "Aeroplane_FlickLegs",
+      "seed": "2028",
+      "mode": "descending",
+      "weight": "0.5",
+      "pelvis_height_m": "0.985833466053009",
+      "wrist_separation_m": "1.1211789846420288",
+      "wrist_forward_m": "0.10934612900018692",
+      "torso_forward_lean_deg": "7.27475118637085",
+      "knee_flexion_deg": "26.65714454650879"
+    },
+    {
+      "case": "Aeroplane_FlickLegs",
+      "seed": "2028",
+      "mode": "descending",
+      "weight": "0.25",
+      "pelvis_height_m": "0.9818716645240784",
+      "wrist_separation_m": "1.3353849649429321",
+      "wrist_forward_m": "0.1444665491580963",
+      "torso_forward_lean_deg": "10.252460479736328",
+      "knee_flexion_deg": "24.153545379638672"
+    },
+    {
+      "case": "Aeroplane_FlickLegs",
+      "seed": "2028",
+      "mode": "descending",
+      "weight": "0.0",
+      "pelvis_height_m": "0.9800997972488403",
+      "wrist_separation_m": "1.354598879814148",
+      "wrist_forward_m": "0.14306117594242096",
+      "torso_forward_lean_deg": "12.203243255615234",
+      "knee_flexion_deg": "23.451139450073242"
+    }
+  ],
+  "tests": {
+    "passed": 494,
+    "skipped": 3
+  }
+}

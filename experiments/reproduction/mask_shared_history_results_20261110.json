@@ -1,0 +1,2587 @@
+{
+  "manifest": {
+    "status": "complete",
+    "weights": [
+      0.0,
+      0.5,
+      0.55,
+      0.6,
+      0.65,
+      0.7,
+      1.0
+    ],
+    "seeds": [
+      2026,
+      2027,
+      2028
+    ],
+    "cases": [
+      "FW",
+      "SW",
+      "TR1"
+    ],
+    "call": 6,
+    "histories": [
+      "initial_neutral",
+      "parent_B0.55",
+      "parent_B0.85"
+    ],
+    "attention": [
+      2.0,
+      -1.0
+    ],
+    "source_sha256": "9e36370cd5b73266061f9e78b5965bab3f450fafe74f49d464c648511167f485",
+    "checkpoints": {
+      "baseline_epoch0100": "3aac342b6b27639a908da579bae40049e0c36d7f096a52297727c1e48d35ab47",
+      "seed4021_mask015": "e81071ea3f365e6bd154017eaaa9adbd75cabe21bad3fb02dc51eb55c694ba7d",
+      "seed4021_mask030": "20324d206a84d18d66d2bd5788d0287fb1966498ac77601bdcea6fd318f113ad",
+      "seed4022_mask015": "3c7be15b8f21ee5c91e53f1e280b003c8eb050fa1402712c11cab92de3fc8548",
+      "seed4022_mask030": "e4d1d3c43e4f2db4ad02844a7524c2e6eda0893986b2478b0a9864c1805b529f"
+    },
+    "trace_sha256": {
+      "runs/joint_history_replay_20261109/FW/seed2026_B0.55_correction1.npz": "bf8b9d453db6093e6d664465d0e315dbc7ccbb09ce930605672871b82c82e464",
+      "runs/joint_history_replay_20261109/FW/seed2026_B0.60_correction1.npz": "6c3e8180b315e0fc2336e4a953451da9bb82582adba6208bf535bb1dafed2983",
+      "runs/joint_history_replay_20261109/FW/seed2026_B0.85_correction1.npz": "585b033c1d69c9bd1c215497ef558e6961404f696c8e66f3c4de70ea621a501c",
+      "runs/joint_history_replay_20261109/FW/seed2027_B0.55_correction1.npz": "727d6bfa8abcd54995a9693e92e77087e32c7472e2959b9f9a3120fadbcfdb7b",
+      "runs/joint_history_replay_20261109/FW/seed2027_B0.60_correction1.npz": "a43b99bbe144bd20d9c5366490925e0beffb064496683c564d41db51c2630e3b",
+      "runs/joint_history_replay_20261109/FW/seed2027_B0.85_correction1.npz": "3c0b11661114bcd2a77fc0e9693e7ac14ec93bbc410391a4a97e40c9901b05f4",
+      "runs/joint_history_replay_20261109/FW/seed2028_B0.55_correction1.npz": "9d878ff4b8845358a66c85548692348c86dc5e28fd49d4a34d58e535fde9bed7",
+      "runs/joint_history_replay_20261109/FW/seed2028_B0.60_correction1.npz": "3d5c99b2e58136c7c5398162cc79342c189941da75613a79616901620e09c769",
+      "runs/joint_history_replay_20261109/FW/seed2028_B0.85_correction1.npz": "1535d4cc1958c8e17c1c649236bb4f66d209d59c12d59be2bd43e1fa622bef28",
+      "runs/joint_history_replay_20261109/SW/seed2026_B0.55_correction1.npz": "65c0c022a9f113f1da57e10dd2a6399f20ef119555a4d1642f4786cdadc1d76f",
+      "runs/joint_history_replay_20261109/SW/seed2026_B0.60_correction1.npz": "3cfcc1037ed396feec22cb26b0bd5fb022dfe17f1200249644c97858ab9caf6e",
+      "runs/joint_history_replay_20261109/SW/seed2026_B0.85_correction1.npz": "ea1b612a65f2ff3b3cec989ff8710a32166d37669bf284782f435b8e5dcae092",
+      "runs/joint_history_replay_20261109/SW/seed2027_B0.55_correction1.npz": "98d9c81a350f0ad6d95d49bbd0327b7538615640c96b92f8ec2d24e949137f1d",
+      "runs/joint_history_replay_20261109/SW/seed2027_B0.60_correction1.npz": "e7be4f5bf9d4bd2c9e533835cc89cdd585f60c6c9c041730b69528eaec2681ce",
+      "runs/joint_history_replay_20261109/SW/seed2027_B0.85_correction1.npz": "74da607ec97836a6515cbaf021ea0d956cec909c70ed84f8899e25370da4f6a1",
+      "runs/joint_history_replay_20261109/SW/seed2028_B0.55_correction1.npz": "42f0e970ca0828c4f97b9da50c44317161bb7c79c7b925f18ab654eca98a655c",
+      "runs/joint_history_replay_20261109/SW/seed2028_B0.60_correction1.npz": "87d8edff3adcbc9d5383663797c65d2df04a3d9af99578a1d77b217f268d8813",
+      "runs/joint_history_replay_20261109/SW/seed2028_B0.85_correction1.npz": "ed4b1c74e3ee79a18093837e44b7bb9daf3974c7bc4126dd3a2f4e617658e6de",
+      "runs/joint_history_replay_20261109/TR1/seed2026_B0.55_correction1.npz": "991f1af38f0f89c856ebaf1697a26e05ac58492b48ab30609c447662b56c04cb",
+      "runs/joint_history_replay_20261109/TR1/seed2026_B0.60_correction1.npz": "508655f5ce3d691b9c79639f0d5cd8f44c951990d4aa63c70b7d7f54a145c31c",
+      "runs/joint_history_replay_20261109/TR1/seed2026_B0.85_correction1.npz": "b391ea6d3bb1058208f2df6aa7d832f33ada8fe88c677b2b7294ac7f6aa34b3e",
+      "runs/joint_history_replay_20261109/TR1/seed2027_B0.55_correction1.npz": "f785bf99158d91087ac2c1f249b17fe5cc14f7992df3fe333209fd047699763a",
+      "runs/joint_history_replay_20261109/TR1/seed2027_B0.60_correction1.npz": "39f7b7864a388d5b6da5f77dc44d7b92da066611ebdbeb6dcd7dcd7cfe3d0f25",
+      "runs/joint_history_replay_20261109/TR1/seed2027_B0.85_correction1.npz": "b9d130f660ec74e439c3c67882f60ef2839137f4e646a35f9202027f9e1b09dc",
+      "runs/joint_history_replay_20261109/TR1/seed2028_B0.55_correction1.npz": "bc95121e97aa0655976e1b0fc2cdc2efa7907ac7f837837f36649b36a24bc632",
+      "runs/joint_history_replay_20261109/TR1/seed2028_B0.60_correction1.npz": "3479a85c725e91e2fd97cb5b09fb5d0718f583618967c318ec6a6a0c1ae2a10f",
+      "runs/joint_history_replay_20261109/TR1/seed2028_B0.85_correction1.npz": "e2c5e016bbe95a642a0226dfe0c32a44102c78a584b92191c2e02e7c4e9714b8"
+    },
+    "references": [
+      {
+        "case": "FW",
+        "filename": "100STYLE/Aeroplane/Aeroplane_FW.bvh",
+        "start": 1690,
+        "length": 150
+      },
+      {
+        "case": "FW",
+        "filename": "100STYLE/Dinosaur/Dinosaur_FW.bvh",
+        "start": 2070,
+        "length": 150
+      },
+      {
+        "case": "SW",
+        "filename": "100STYLE/Aeroplane/Aeroplane_SW.bvh",
+        "start": 1281,
+        "length": 150
+      },
+      {
+        "case": "SW",
+        "filename": "100STYLE/Dinosaur/Dinosaur_SW.bvh",
+        "start": 1518,
+        "length": 150
+      },
+      {
+        "case": "TR1",
+        "filename": "100STYLE/Aeroplane/Aeroplane_TR1.bvh",
+        "start": 1360,
+        "length": 150
+      },
+      {
+        "case": "TR1",
+        "filename": "100STYLE/Dinosaur/Dinosaur_TR1.bvh",
+        "start": 2065,
+        "length": 150
+      }
+    ],
+    "scope": "Aeroplane/Dinosaur centered FW/SW/TR1 references; shared parent call6 trajectory and complete CPU RNG. Each checkpoint encodes identical raw references with its own encoder. No training or model default changes.",
+    "data_sha256": "62f9d5562a76fa716d38f8f5591969d5bd6fab664f85b3b3b45435c13aa62e84",
+    "metric_rows": 1260,
+    "exact_parent_replays": 9,
+    "archive_sha256": {
+      "baseline_epoch0100_FW_2027_autoregressive.npz": "fba0838e68454b045bb403d0f244fefabb1b85b124b357ad53069a73f3806403",
+      "seed4022_mask030_SW_2027_initial_neutral.npz": "d9cfeb1e32481640f84c2d38c886436e861b96dca53c7951f647ba3220ae6628",
+      "seed4022_mask030_TR1_2026_initial_neutral.npz": "236e5fe9abfdcc3c2046c60e7ee42137ad04b8c8692f8286708cc01ec52fa41b",
+      "seed4022_mask015_FW_2028_parent_B0.55.npz": "0bd309478752e4bed9d516de299a6427e73c591ec7d0bbd6854e77ef2ee29f87",
+      "seed4022_mask030_TR1_2028_autoregressive.npz": "dfe7d7875a12693acb433203c119dc24872485cee3e95d6b6e01088f0a893020",
+      "seed4022_mask015_TR1_2026_autoregressive.npz": "972a897c8e5cc26d43e270f3225f39a8dcd21d2f1de8d976741c072442cbbffd",
+      "seed4022_mask030_FW_2028_parent_B0.55.npz": "dfcd5293fdbf9d7a3b8f9c721fd1eb9b71417c3093398cb0cc48ec61593eb1dc",
+      "seed4021_mask030_FW_2026_initial_neutral.npz": "5fabbf65ff01ac003f24e058c296fc57b019961e4c6264933a8775abcb81b43a",
+      "seed4022_mask015_FW_2026_autoregressive.npz": "bbd2abefda121ef29ce0c2fb35b21a2e8f177656791bc22dec63708606e617f2",
+      "seed4021_mask030_TR1_2027_parent_B0.55.npz": "d4b8a20823cb62fb5c9bf9d82d9d1c46582f7de5515ca72052b75cd1f60b824a",
+      "seed4021_mask015_TR1_2027_parent_B0.85.npz": "238da3aa16429a305af8c02dad50b42e272b805f99c336a3fac5d3230a7a540a",
+      "seed4022_mask030_SW_2028_initial_neutral.npz": "2558aed43a2ff7acf3a9797157608208557fc4d1e1f92cccf0ce71715ff73c44",
+      "seed4022_mask015_TR1_2026_initial_neutral.npz": "8c3fdb0a1a584393467cd3d23daeee892a3034bcfad394acfb960b8b36770e77",
+      "baseline_epoch0100_TR1_2027_parent_B0.85.npz": "44a9629b70384f984be91cd69250b7fb8dc750d4b6c0b614415b6234928e12a6",
+      "baseline_epoch0100_SW_2027_parent_B0.55.npz": "f86fabde5c406a48a8dab18f6ff092f846c24f4349c92426dfdd569f2b5c6712",
+      "seed4021_mask015_SW_2027_initial_neutral.npz": "afc2e77f8908a85ecd1c4c4357a035b376127a3994d5ac047bccdb88fabb5bb2",
+      "baseline_epoch0100_TR1_2028_parent_B0.55.npz": "b2b856409100cc92712c3411b070278beebd68dfd8a373c37c2abf685028aabe",
+      "seed4022_mask030_FW_2027_autoregressive.npz": "10aa439f8aaea4a4c6a4dbd379ed40701c81cd0d174b16810cb8a35ef95b11a1",
+      "baseline_epoch0100_SW_2026_parent_B0.85.npz": "6353bd355f597837566d6d6b851f8d584541789ed75d1ec9187b2667a0155c11",
+      "seed4021_mask015_TR1_2027_parent_B0.55.npz": "1d4eed2dc53d181ca92975e928ccd3d35e6517981010a2f0eeccddfb0610bb71",
+      "seed4022_mask015_SW_2026_parent_B0.55.npz": "18eab9cab2e215c041bf6557b512755445226624f813aa2af2b1a4b2af6f5242",
+      "seed4022_mask030_FW_2026_autoregressive.npz": "f0d83848b4f8d17bd5a86d3ded709213ab51a83424c8eb2686fa05cde69e97c3",
+      "seed4022_mask015_FW_2028_autoregressive.npz": "9e687f84f5f8feaf935aef05a529a289c11c912aa83b056f9f30193b12990602",
+      "seed4022_mask015_SW_2027_parent_B0.55.npz": "425dd9a50997dd977f40ebcd6665007a925f63ec1562f6e8b1845b6983a498b7",
+      "baseline_epoch0100_FW_2026_initial_neutral.npz": "2c3c9e4f95636a7fe13e4c462b78767ab1ae706e08f32a047db1c66dcffac162",
+      "seed4022_mask030_SW_2026_initial_neutral.npz": "9a1e1c3cebce0755a85c43ed71e2309e8d1cf1af38841f97262a2ca9ddb53cde",
+      "seed4021_mask030_SW_2026_parent_B0.85.npz": "40c7b646ae88485bdd875bd89aa8ce0e7e130dfd72c7b6a146e934598682adcf",
+      "seed4022_mask015_SW_2026_parent_B0.85.npz": "deb7f848332d8349d7e82061f7be28eca8556446b418b93e2af2cdfd74ce7f51",
+      "seed4021_mask030_FW_2028_initial_neutral.npz": "8036f48e8b627c284bf0b8aba6be6e30214dba66bfb6f667a6f99ebcd07d2aad",
+      "seed4022_mask030_FW_2027_initial_neutral.npz": "3d64237aea13efb9b7b8c5ebad4be3753b90c11db778bd30e1bacd9b161903f6",
+      "seed4021_mask015_TR1_2026_autoregressive.npz": "20e8f3fbf9cbb93380eea2c199917ae111a386fa89d4deca290f5e8bd1e6194b",
+      "seed4022_mask030_TR1_2026_autoregressive.npz": "21cdc8928b327fbd9d5ab1d03254708308595ba8b5d78e7f6cd1e38e6de59f72",
+      "baseline_epoch0100_FW_2028_parent_B0.85.npz": "9be8c9fb44bca3ff26f3c973b9f70669bf4e7b6682038359d8c22f027e8baf0c",
+      "seed4021_mask015_FW_2027_autoregressive.npz": "c002c60df94fe8504df79cd126aafe37f40618eb253a25ebb41dee5bbc6267bd",
+      "baseline_epoch0100_TR1_2028_initial_neutral.npz": "07b89f50827d165d6ce8aaa8695e64a0dda7281b96409cc7222bfd10e6d9fad6",
+      "seed4022_mask030_TR1_2027_parent_B0.85.npz": "9843aa07f7671e6bf259bdf48ee1cff7f89894b0d56fbce35158951a54fdaa7f",
+      "baseline_epoch0100_SW_2028_autoregressive.npz": "227f4ad44bb6456108745e6c6d341cc51e68ba2e4f9e9cc52b0d57d8b9df9e60",
+      "seed4022_mask015_FW_2027_parent_B0.55.npz": "e4a92d553581bbe6080810c345acc1778c57919bc39039275dc2669e8f033038",
+      "baseline_epoch0100_TR1_2027_autoregressive.npz": "afb7fa07bc9f135967c15a22166d49c11dd4322264a6598354ddb1fa88c6c592",
+      "seed4021_mask015_FW_2028_parent_B0.85.npz": "264c4dca51259f87f8abe9177eaa7ce4ba3dc8c9d0027dba800d086789005e5b",
+      "seed4022_mask030_FW_2026_parent_B0.55.npz": "f30611b88608ce5087aba96472a3a4966dc315558f71e917620676c8deaefedf",
+      "seed4022_mask030_SW_2026_parent_B0.85.npz": "4395e82c31c6912e162a482aaabeb23954accc9ee15b71cb36368f872f0ffdd8",
+      "seed4022_mask030_FW_2028_initial_neutral.npz": "9bce9af6b5435735b0c632c089b0b4a3ec95ec7dbf4efe32274b3d8bdf016f2b",
+      "seed4022_mask030_FW_2026_parent_B0.85.npz": "bddd468d5e2261beab5e18e714f4ca9d56e14984d6ad070fc5b03e0b69da72c6",
+      "seed4021_mask030_FW_2027_autoregressive.npz": "4268fb3a998a177110c00abf1821b0fb455fdeadb88a4266e3fe1d887af56603",
+      "seed4021_mask030_TR1_2027_initial_neutral.npz": "2c8211a3c5ad09e2c9727b31f6ec189f41bb7f91d779ecdef9e7cc5957a2a3a7",
+      "seed4022_mask030_SW_2028_parent_B0.55.npz": "32e2ea81569e84b7bd468391b86eb1af27c79948528b73fd34e6b17bf12a9ee8",
+      "seed4022_mask030_TR1_2026_parent_B0.85.npz": "ce8cd7c3b67169fd3ff7deee7afa9eb125f10360cfb7faf7ad93150b058fe1f4",
+      "seed4021_mask030_TR1_2028_parent_B0.85.npz": "bae7837807afeb33c5027870001bb1355dc3ec92d57d3908f5419497319711ad",
+      "seed4021_mask030_FW_2026_autoregressive.npz": "026456e35cc7045d88d25e5f5bd3c0f33de2f60ff067511046c94e6e154d144a",
+      "seed4022_mask015_SW_2028_parent_B0.85.npz": "8c869b51abbafb94022801c921ad14b05d0b594235ff777639faec1906aa4697",
+      "seed4021_mask030_TR1_2028_parent_B0.55.npz": "55dac03e2c94e29bae87614571d0d0d6ce0ec5c46ff1607ca8bf256a243cff21",
+      "seed4021_mask030_SW_2028_parent_B0.85.npz": "652ea66c0414b950a73425b05ccffca0b277a36d81a5a4f88431b9cf6e7c108f",
+      "seed4022_mask015_SW_2028_parent_B0.55.npz": "c5e80af5aa9596fbebda28c15f79dd5754e8c5d372aec3882662e8dc68362da7",
+      "seed4021_mask015_TR1_2028_autoregressive.npz": "4a949edcd6f192ebb9beff63cd7f0947e686d605fc5a759b2880ecf7404fe5e2",
+      "seed4021_mask015_FW_2028_autoregressive.npz": "80f915853e1424b9a4cb5868fcf63de80ad358301157bb0878ca9f405438f927",
+      "seed4021_mask015_TR1_2026_parent_B0.85.npz": "ae816e056c55e9c9abe1e602ec18b83bc0efa9052e28a24f4d334c09ca25c7b2",
+      "seed4021_mask030_TR1_2027_autoregressive.npz": "5d5b8aa860b1e7fdbf67d6d465b43acc1b4c64a4cf163bf3c76b982d235ebfdb",
+      "seed4022_mask030_SW_2027_parent_B0.55.npz": "dfbe876f3d73895138d691bd661372b034178b5c3ba2decd1a01ae2039edb767",
+      "baseline_epoch0100_SW_2028_parent_B0.55.npz": "1951272b73f51789e4b68b690c3ca014ce07eefd82e6f09c9df463a116115e07",
+      "seed4021_mask030_FW_2027_parent_B0.55.npz": "ff37b1bb5ffb589931e308a4f01e5b62228d023e056bdc6a41b42d183d1a4d04",
+      "seed4022_mask015_TR1_2028_initial_neutral.npz": "e8ccfda68ddc0fe6b388a120d5c1d34e4d32855038c922d17030508cbc59bb60",
+      "baseline_epoch0100_TR1_2026_initial_neutral.npz": "107e9423230f91dc8bd8077d165748c5bb5776add4ffa9262f22034bdf1b43c5",
+      "seed4021_mask030_SW_2028_parent_B0.55.npz": "42659bb14b978ed5edfff5135603250c25981252c0c286492a8b031a1936602a",
+      "baseline_epoch0100_FW_2026_autoregressive.npz": "ab0e264c094a4367ef67916703ac7a4cd2bdaa55aa723cae375116c28808581c",
+      "seed4022_mask030_TR1_2027_autoregressive.npz": "cea43d38778ae8db1acdb7c70703af8319dded11f7588589901e2a816b62ec6a",
+      "seed4021_mask015_SW_2026_initial_neutral.npz": "705bee4b5acefcf4ece281e121bff33e04ecfa06ac370191540b7ca0fdf00026",
+      "baseline_epoch0100_SW_2026_initial_neutral.npz": "0f5f28efe1f67bddc2a8ce8d65b7699d3d2929a7d2b41ac6e4e51d220f03da76",
+      "seed4021_mask015_TR1_2028_initial_neutral.npz": "99b9fdf33699e469301a306d9896fc2da773f90bf3b43de4994e17ab96658117",
+      "baseline_epoch0100_FW_2028_initial_neutral.npz": "0366355f98142ef9c5258e3d4a04fca7807bc915637718159d41f0b2afa1d9ef",
+      "seed4021_mask015_TR1_2028_parent_B0.55.npz": "9d5e501839a95909e56045057bdab757b67503c432c50b1396579b33d88bf813",
+      "seed4022_mask015_FW_2027_autoregressive.npz": "8a12fcd0a0add1e7ba4e726cc898e816993c4bcc629284e5fde8f538fd48fca2",
+      "seed4022_mask015_FW_2026_initial_neutral.npz": "837fe4b199116cc7dbd69ac5ea2a4d34521e06ed8c48506811bcffd4ed09c74a",
+      "seed4021_mask015_SW_2028_parent_B0.55.npz": "da211059aefd6b2e7003f92969b14b197e3b11865303df7c0d58f964478936fa",
+      "seed4021_mask015_TR1_2028_parent_B0.85.npz": "c219bb216e4c7fd696de754a74365ebf03869e2b808213b1704d44a3d21f0fb0",
+      "seed4022_mask015_TR1_2027_parent_B0.55.npz": "9c0e020f922aa2c2560c29924f4caa1fdf5dda5a76acef51b4151bcdef77dcfb",
+      "seed4021_mask030_TR1_2026_autoregressive.npz": "4ba343e9f364c2024362e6bd5042bf6dea04b32708436808588bfd35bee53539",
+      "seed4022_mask015_FW_2028_parent_B0.85.npz": "649f97ed53c35e29e135903e3109cf8a2017a6f777f3a81213dfd85f08e159d8",
+      "seed4021_mask030_SW_2027_parent_B0.85.npz": "02757c89ca344fd156df34d7944ef036a433ecd1109c50a71223b8b7c6ab1a63",
+      "seed4022_mask030_FW_2028_autoregressive.npz": "83f87e19565eec6b42dbb0dcff656688ad05facdefb0f64c8ca30d34ff4d0401",
+      "seed4022_mask015_TR1_2027_parent_B0.85.npz": "17b86bf1c0418e3fc8af9b0e1234ae6e7cea051b19048e2155226b8b9f1ae335",
+      "baseline_epoch0100_FW_2028_parent_B0.55.npz": "4140eb0bcc313580887b622c41ab8a7da9e9f217b341469b4a6e737f04556c60",
+      "seed4021_mask015_FW_2027_initial_neutral.npz": "9f852f6d0a58595e2bcce9ab6492f113721595b07bc3e49c79634090264c5500",
+      "seed4021_mask030_TR1_2028_initial_neutral.npz": "f0a92bef0bd57d422e5dc45fad6610506d208fa86c877765788c68578513252c",
+      "seed4021_mask015_SW_2027_parent_B0.85.npz": "c41a4b207f63bb1ac7bcf98bf9d87457da1ceda319650170969e7d1c7aef9303",
+      "seed4022_mask030_TR1_2026_parent_B0.55.npz": "f9eafb675dd74d6a32e9bb254d9808a08ef60ae7ee63c2f4970920d335062949",
+      "seed4021_mask015_FW_2026_parent_B0.85.npz": "f735c0412e355402db23f0e1ae0b52f86cc7160fb978f69a2aa62fb228d401d6",
+      "seed4022_mask030_SW_2026_parent_B0.55.npz": "43b08c24cd497e04b3efc03cc679f0338749d367c7e39d7a1fea82d4d7433355",
+      "seed4021_mask015_SW_2027_autoregressive.npz": "cec90653cf92c938b892a63ae91bcadd48563d9e3953dedde3f65b8bbdbb22bc",
+      "baseline_epoch0100_TR1_2028_autoregressive.npz": "ce958be75bc36e6fdf1692e453d11afe63437f7d88aba52322a14ae91d0ab088",
+      "seed4021_mask030_TR1_2027_parent_B0.85.npz": "27749b6de1b589fa20f35c3619cb8cf22759e34df377e7bd544c4ea0c3d168cc",
+      "seed4022_mask015_TR1_2028_autoregressive.npz": "ed022ac3060f968985151f3705404d184ac69e507c3cd96fcc3e863a877e24cb",
+      "seed4022_mask030_FW_2028_parent_B0.85.npz": "df699183f50a49274882c44a00190231296f0b54b42298c3786e078672fa93e7",
+      "seed4021_mask030_SW_2027_initial_neutral.npz": "52866eca7407c5032b558bdb079b96e697a54c251a63d6201c606a931743afc8",
+      "seed4021_mask015_FW_2026_initial_neutral.npz": "dbed57e58a2219315236350c1c5e491ae8270ecf58d7de6497b34856e76341dc",
+      "seed4022_mask030_TR1_2028_parent_B0.55.npz": "01a4e055e473387545c263720cea2378d0e0cd6ea6af5fefeb612b26e3725a65",
+      "seed4022_mask015_TR1_2027_initial_neutral.npz": "a97bf3d34e8f8a0ce69843244ced6e11b0119f30887f898e736cf67ab3c58793",
+      "baseline_epoch0100_TR1_2026_autoregressive.npz": "9792fbabe06f419592f22eaaa86a716c796c9a50a162b8ff1996ebd5834c4bfc",
+      "seed4022_mask015_FW_2026_parent_B0.55.npz": "1cca6228c1f38dc72acb2e3c88a9047ce52d0b603b6c9130f4662dd7b369034d",
+      "seed4021_mask030_SW_2027_autoregressive.npz": "409cbac4b89ff1c90c0850d11f3374b25fe2134e318ee5f0d5d64135f9909377",
+      "seed4021_mask030_FW_2028_autoregressive.npz": "e652121b72ed116a50344f71ce539626beb67b2d91ea92f5127db11f27fec8a9",
+      "seed4021_mask030_SW_2028_autoregressive.npz": "fc24ff2e53ba3190f8382e784555fb2757a7e88cb5d86e38610cb30d8efc4cec",
+      "seed4021_mask015_TR1_2027_autoregressive.npz": "2897ecbc9f6807b0f1aa02bfc292ae5b7df661ba9351046e40f721266fad9a32",
+      "baseline_epoch0100_SW_2026_parent_B0.55.npz": "e645d6656c659f037943d14ce91a39964eaa98edc30cb705e7348805acb44904",
+      "seed4021_mask015_FW_2026_parent_B0.55.npz": "947ce9bb3343b8023f0515b4c38f905443ae8b9285a14e8a61b542975974b447",
+      "seed4022_mask015_SW_2027_autoregressive.npz": "e004c02f12f1490e08b99003a7b122139c9687744ddb9ec618d53b9e12325308",
+      "seed4022_mask015_TR1_2028_parent_B0.55.npz": "287a6a499f68b6b972e33d8d63967ac1e2fb260fb251d1a1b33d11b3bb864943",
+      "seed4022_mask015_TR1_2026_parent_B0.85.npz": "05024523661dd745463ff2b05f4624cdad3bb72db2caa615ee33fd5002571b55",
+      "seed4022_mask030_TR1_2027_parent_B0.55.npz": "433580e0e1ac089d0e81c0daa36f489c72698aa80cf4b3182975c082859b61b4",
+      "baseline_epoch0100_SW_2028_initial_neutral.npz": "2b6dfb4733e9df022d773692e25cfe3f9e738855b0b408dd89ed65864306515c",
+      "seed4021_mask015_TR1_2026_initial_neutral.npz": "5356d51b8f1e4e51210f3d5fa0dbff854a39ebf3b3c4a650053ba8bcdbf1f8f5",
+      "baseline_epoch0100_FW_2026_parent_B0.85.npz": "b982f894403f4c2a58598f665df0a03a894b9e634f0312501b93ef91e11e6e9e",
+      "seed4022_mask015_FW_2027_parent_B0.85.npz": "1313904d7d7f8fd2e9fc4cce04b63b0f02e35b8b845fe032854c6190e5843066",
+      "seed4021_mask015_SW_2028_parent_B0.85.npz": "c62aed495fa32e45d315972c61e7e60d6f3b8854186a1e80a87ed94bd5055aff",
+      "seed4021_mask030_SW_2027_parent_B0.55.npz": "d4c921d3d35e6eb47988920891c100e2d33f1f24d4f1f92b0c6b6f9227364eab",
+      "seed4021_mask015_FW_2028_initial_neutral.npz": "0d695f5efc41bfb6a6f5e189020806dd28f223f263a789753050c740ee145788",
+      "seed4021_mask030_TR1_2026_parent_B0.85.npz": "25a3631faa65acb1f3fd72cabee2deb905dc3af7f779ff4a6c1b46a7b3bdf738",
+      "seed4022_mask030_SW_2028_parent_B0.85.npz": "7a6be4169ba789a22a4433b9f382572289c0f390274a01c808dcf80fadbe67cd",
+      "seed4021_mask030_TR1_2028_autoregressive.npz": "f8ce5b41e8812631c575dc8fd5477642ddc3b3f9ab1c42fb2360b19fb3ce2b2b",
+      "seed4021_mask030_FW_2028_parent_B0.85.npz": "a0f6bc88185a0642deb3574cf80693e22b934bddc05501a6da10ab7297563681",
+      "seed4022_mask015_FW_2028_initial_neutral.npz": "42070f329c05c8cf7c88ad36f65d6b2b027a1ee1465eca0408971aa1a9c008b1",
+      "seed4022_mask030_TR1_2028_initial_neutral.npz": "e419a6769f13a53f9b393371e20844501e69b15960d80b75b038f538aa9695f0",
+      "seed4021_mask030_FW_2028_parent_B0.55.npz": "a5dc19b44312f3e5e7a5583bafb4a4eda4e44a5a3da6c25e134d5a50c15c401c",
+      "seed4022_mask015_SW_2028_initial_neutral.npz": "c4330a91e590864397fbfa2fbc08af519204617368bfbbf4b5d9f2af59b84d3f",
+      "seed4021_mask030_FW_2026_parent_B0.85.npz": "41a7a2440761a6e6a1faa52b3dcd5aa144ba1f3d5cf0f75a4bb9fa8d7cf038b1",
+      "seed4021_mask015_FW_2027_parent_B0.85.npz": "c88563d7e326dea24540238e0f6fefc403abd6a7be091c1f020a0d65a3d4b700",
+      "seed4022_mask015_SW_2028_autoregressive.npz": "4bdf1def2d8f5ad6d1ebd2f684c685a9a8af650c8778a0718996f9181a47f201",
+      "baseline_epoch0100_TR1_2026_parent_B0.85.npz": "e94a4965899198c58f9b8008d76ae99435ed74b93c386b066d60b416b0af2ebe",
+      "seed4022_mask015_SW_2026_autoregressive.npz": "f22a9c3fc0d932c364dddae5735712f3289a12942b056b60ad15f72e001c65ad",
+      "baseline_epoch0100_FW_2027_parent_B0.85.npz": "7ac447ea860be98462cb85670cc697e6293a6fac3900134f4e084bba07b2d285",
+      "seed4022_mask030_TR1_2028_parent_B0.85.npz": "bc036dc3a0a4b6933298108ef812f1a3a20c4e70569448cd86434ac1c969a77f",
+      "seed4021_mask030_SW_2026_autoregressive.npz": "a3ca6cba72c290c7ef04cfc5e8551fd3c6d2d882f0541bbb4f9169209f6c2293",
+      "seed4022_mask030_FW_2027_parent_B0.55.npz": "677035fe1a07e5733dfc0ca3d758f911c35f4bf7279d47d55e7c3197d09d8ff0",
+      "seed4022_mask030_SW_2028_autoregressive.npz": "58b6b44a814165f25e6afaa93913a4bf1fb5348b677362ff25d70abde791a692",
+      "baseline_epoch0100_SW_2026_autoregressive.npz": "cdc5c92f786b03bdca6fb24a86b0e1b32b6d035ae4e32ac5bfdb2fbd676ec4b3",
+      "seed4022_mask015_TR1_2026_parent_B0.55.npz": "bcd3fa84eba23774706c13da55a8fac525b71b25af7c247e90f8683a772141e1",
+      "seed4021_mask030_SW_2026_initial_neutral.npz": "a910f8fa803e7a2c1a6430d79acd043c104c2ae811c98d55767cbbe913b371e9",
+      "baseline_epoch0100_TR1_2027_parent_B0.55.npz": "19ed919d0a8b936e82bb10f442187e585230fb2c9a7bddf0a538c59cc736b210",
+      "seed4021_mask015_FW_2026_autoregressive.npz": "b981de87ee9bd72e2028996ef4708711bcea381c2be0876cc6c1f0a3e3d09cf1",
+      "seed4021_mask015_SW_2026_autoregressive.npz": "82d3b4a2acbf1e63f68c5c539661eb2e0fe09fab9aff30643958e7c4489bc589",
+      "baseline_epoch0100_TR1_2028_parent_B0.85.npz": "72dc31fe5afbdabbb8acf2a82ce86cbd28d30933d017264c08d626070a7d9083",
+      "seed4022_mask015_SW_2027_initial_neutral.npz": "6443494cb3d79173ecb28a181c001f785da5207f38fc9c9c5ee92a8c2001886b",
+      "seed4021_mask015_SW_2026_parent_B0.85.npz": "0646bafaa3364c0b15cc771610f011f730e0c5ec82ee762dda9faf09a5aae967",
+      "baseline_epoch0100_FW_2027_initial_neutral.npz": "aa3daed665082d7da8e46752467c45289979039d62a4a4af088ad0b63b882fcb",
+      "baseline_epoch0100_FW_2026_parent_B0.55.npz": "7447ac372f49b29f27de89fbee49f64e6b8279358964e9325287ecc806b52553",
+      "seed4022_mask015_TR1_2028_parent_B0.85.npz": "04d4ff4bba09e8c1f722e94a35d6333b782d5c331233174505219c39e7be5260",
+      "seed4022_mask030_SW_2026_autoregressive.npz": "2cff491db5d43e0d8c7011f91c2c604c8d76708e4c0af3e2b8a3dd2e3ced9511",
+      "seed4022_mask015_SW_2026_initial_neutral.npz": "6344836269df225617aa98b70251199b5dda0edd5a9fddc5a8bfc98be1078a17",
+      "baseline_epoch0100_FW_2028_autoregressive.npz": "53bc026aa01b5e1f43592e09ec84a4628d7916abeaf7c2e76341f45a9c1589e0",
+      "seed4022_mask030_SW_2027_parent_B0.85.npz": "d6fdcb4b3c04c05aadd484129f04a107d63fa897a9b6a816f2ad1ab383825cf6",
+      "baseline_epoch0100_SW_2027_autoregressive.npz": "4928a2b9fac27ee9738c3d31647483b01839985a4fd8e4cb8ccd56d1a4021565",
+      "baseline_epoch0100_TR1_2027_initial_neutral.npz": "d4ae3ede52aeb525a2fbb0c6d18b0fabff4d7217958c7aa6aebbc0d47ccd541b",
+      "seed4021_mask030_SW_2026_parent_B0.55.npz": "42df1be4b9fda0a69ca7c562a277b01d1c5031a0ee4f7f9068ff4098a9eb8ff9",
+      "seed4021_mask015_SW_2028_initial_neutral.npz": "257db3ff8ab138331fe879d616adf158fbd0bb5c0eaafbf367617562a6345b6d",
+      "seed4021_mask030_TR1_2026_parent_B0.55.npz": "8286c0ff1a5f8fdc20ceae01ee47fbacab96d416d488ca0a991d396e3aecb471",
+      "seed4021_mask015_TR1_2026_parent_B0.55.npz": "6887979b59edbbf1c8b5c748e85836fa442c900abe5ffd8f99dc0c18f0cefcd9",
+      "seed4022_mask015_FW_2027_initial_neutral.npz": "634ccbe6f90d2a8c54a955e7b51eca518ba7ef7da0a37af5ba09c5a8751c7747",
+      "seed4021_mask030_FW_2027_initial_neutral.npz": "6dec0d58b39cee7c31f2238e95119b2e7bb667aee88f4dd42b8eae5a752c51c6",
+      "seed4021_mask015_FW_2028_parent_B0.55.npz": "ffe8cb123443b3b73b84601a749d2980df994f484aa2561518b570897b44a507",
+      "seed4022_mask030_FW_2026_initial_neutral.npz": "3f647c7bb60028952e819308dce7dbe54791fd515ce9bb14c50dae6422820d8c",
+      "seed4021_mask015_TR1_2027_initial_neutral.npz": "cb56dbdea3d3eff9d1885dd6ab8ea55b04becb4e3f993a1dd99f8bad0d9f963c",
+      "seed4021_mask015_FW_2027_parent_B0.55.npz": "8c08202407f7b64b9745f2d9d2b8c228ed735d56eccb69a3df122d496e22e270",
+      "seed4021_mask030_FW_2026_parent_B0.55.npz": "964c0d140129b63ad4d5c0c691ba514ade82087a32aaab40f6a6ea6c2a45054c",
+      "baseline_epoch0100_SW_2028_parent_B0.85.npz": "0ed1efded05e0a665ef9b2cb94775502cb26ab18b6b03dd5de1ca220399e1b93",
+      "seed4022_mask015_SW_2027_parent_B0.85.npz": "d4bad272e3671ee9e4f8fe309575ec34feb86b0f4dbc0675fb9345c610805ee0",
+      "baseline_epoch0100_SW_2027_parent_B0.85.npz": "881f6d98b0fcf59466c1135724f5ac4ddc5eba1da847efd06b3c3ab27fb2fef7",
+      "seed4021_mask015_SW_2026_parent_B0.55.npz": "9b562f7d7d8a3c74ca0cede18b2916c815f33c22f2133577f9f24173d9d6906d",
+      "baseline_epoch0100_SW_2027_initial_neutral.npz": "52c519facc006b758fab8f4ec31ece3e43e603667e3e3ae41016b14bef244bf6",
+      "seed4021_mask030_TR1_2026_initial_neutral.npz": "0242ebca9b87d94b1f2cbf4519dc9c7c1286edc1b553592b34fdb239fd8deaef",
+      "seed4021_mask030_FW_2027_parent_B0.85.npz": "630d2790db9d38d360ed944679ebe769abaf749d520f09b0d8ca5a1ff258f26b",
+      "baseline_epoch0100_TR1_2026_parent_B0.55.npz": "a7f82893ce1087078227f2728ee9b30c02aae05ef39ba6b6f02e6fcac51becb5",
+      "seed4022_mask030_TR1_2027_initial_neutral.npz": "2bc43bb13ba82aaadeb4f8330da24f373acfcf52c74db36a47ca1176f20ff0a6",
+      "seed4022_mask030_SW_2027_autoregressive.npz": "33591e99137f2a3a3990a6d9479aa1fbe189f77e550d94e20b183fe88f2305af",
+      "seed4021_mask015_SW_2028_autoregressive.npz": "734c71ca2a9c9f28ac8800f3749e3670cc21af3aaa801063e2f629dd5a40e27d",
+      "seed4021_mask015_SW_2027_parent_B0.55.npz": "f34c570e408434f9259d6b39fd65263d9509fa3a727ac34e9b8c9499591f27ee",
+      "baseline_epoch0100_FW_2027_parent_B0.55.npz": "3af94b652009c5042fe2fc8be8f2b920475745efc5ac1878315041168237c5ea",
+      "seed4022_mask015_TR1_2027_autoregressive.npz": "03c771f11064a3afbf8da053108064d74b896e7bde2285904a113d9c9f293763",
+      "seed4021_mask030_SW_2028_initial_neutral.npz": "d92bb1b06ff6e85a4411b997f7be52e31c7e775b51d58b07a17a32396b6b8178",
+      "seed4022_mask015_FW_2026_parent_B0.85.npz": "ce438655c5a80bf23d2d866658678cf8e454e52eb76dd693525263d88672d310",
+      "seed4022_mask030_FW_2027_parent_B0.85.npz": "cab3daee7d97cc7540f1c00196ad516c3b6fec0af9d36c937ae79b4938d292e4"
+    }
+  },
+  "analysis": {
+    "baseline_epoch0100": {
+      "FW": {
+        "initial_neutral": {
+          "curves": [
+            [
+              0.0,
+              0.36108049750328064,
+              0.5026165246963501,
+              0.6367179751396179,
+              0.7437230348587036,
+              0.8366283774375916,
+              1.0
+            ],
+            [
+              0.0,
+              0.3554554283618927,
+              0.5050441026687622,
+              0.6543189287185669,
+              0.7885941863059998,
+              0.8839542269706726,
+              1.0
+            ],
+            [
+              0.0,
+              0.3944406509399414,
+              0.5275033116340637,
+              0.6516849994659424,
+              0.7539617419242859,
+              0.8476450443267822,
+              1.0
+            ]
+          ],
+          "mean_max_slope": 2.827915747960406,
+          "response_50_to_70_cm": 5.601461728413899,
+          "endpoint_span_cm": 10.860826323429743
+        },
+        "parent_B0.55": {
+          "curves": [
+            [
+              0.0,
+              0.07302416861057281,
+              0.09223034232854843,
+              0.12618176639080048,
+              0.2062649428844452,
+              0.408518522977829,
+              1.0
+            ],
+            [
+              0.0,
+              0.06262844055891037,
+              0.07823017239570618,
+              0.10626091808080673,
+              0.1813364177942276,
+              0.4178260564804077,
+              1.0
+            ],
+            [
+              0.0,
+              0.07329364120960236,
+              0.09350727498531342,
+              0.13004855811595917,
+              0.2193669229745865,
+              0.44204938411712646,
+              1.0
+            ]
+          ],
+          "mean_max_slope": 4.409504532814032,
+          "response_50_to_70_cm": 4.280554627378781,
+          "endpoint_span_cm": 11.147900174061457
+        },
+        "parent_B0.85": {
+          "curves": [
+            [
+              0.0,
+              0.8414532542228699,
+              0.8889608979225159,
+              0.9186164736747742,
+              0.9397522807121277,
+              0.9558529853820801,
+              1.0
+            ],
+            [
+              0.0,
+              0.8651120066642761,
+              0.9033001065254211,
+              0.9285145998001099,
+              0.9469746947288513,
+              0.9612054228782654,
+              1.0
+            ],
+            [
+              0.0,
+              0.8446192741394043,
+              0.8892931342124939,
+              0.9176349639892578,
+              0.9381310343742371,
+              0.9539609551429749,
+              1.0
+            ]
+          ],
+          "mean_max_slope": 1.7007896900177002,
+          "response_50_to_70_cm": 1.5247376635670662,
+          "endpoint_span_cm": 12.327268968025843
+        },
+        "autoregressive": {
+          "curves": [
+            [
+              0.0,
+              0.07597187161445618,
+              0.10843975841999054,
+              0.9129700660705566,
+              0.9453564286231995,
+              0.9570317268371582,
+              1.0
+            ],
+            [
+              0.0,
+              0.06892748922109604,
+              0.0970531478524208,
+              0.9052759408950806,
+              0.9419790506362915,
+              0.956174373626709,
+              1.0
+            ],
+            [
+              0.0,
+              0.07925668358802795,
+              0.1146412268280983,
+              0.8744704723358154,
+              0.9463080167770386,
+              0.9579367637634277,
+              1.0
+            ]
+          ],
+          "mean_max_slope": 15.817215442657492,
+          "response_50_to_70_cm": 14.451793829600016,
+          "endpoint_span_cm": 14.94983583688736
+        }
+      },
+      "SW": {
+        "initial_neutral": {
+          "curves": [
+            [
+              0.0,
+              0.2054046094417572,
+              0.31385812163352966,
+              0.44016939401626587,
+              0.5565459728240967,
+              0.6603842973709106,
+              1.0
+            ],
+            [
+              0.0,
+              0.20273420214653015,
+              0.3134443759918213,
+              0.4421437382698059,
+              0.5632158517837524,
+              0.7109571099281311,
+              1.0
+            ],
+            [
+              0.0,
+              0.23674818873405457,
+              0.33641543984413147,
+              0.4415821135044098,
+              0.5370016694068909,
+              0.6326728463172913,
+              1.0
+            ]
+          ],
+          "mean_max_slope": 2.5281280279159577,
+          "response_50_to_70_cm": 5.436122789978981,
+          "endpoint_span_cm": 11.610680570205053
+        },
+        "parent_B0.55": {
+          "curves": [
+            [
+              0.0,
+              0.05532941222190857,
+              0.06990575045347214,
+              0.08908094465732574,
+              0.1178283765912056,
+              0.1749011129140854,
+              1.0
+            ],
+            [
+              0.0,
+              0.05049476400017738,
+              0.06413552165031433,
+              0.0825718343257904,
+              0.11182883381843567,
+              0.18038512766361237,
+              1.0
+            ],
+            [
+              0.0,
+              0.06593936681747437,
+              0.08187945932149887,
+              0.10252775996923447,
+              0.13325732946395874,
+              0.19559848308563232,
+              1.0
+            ]
+          ],
+          "mean_max_slope": 2.7212391959296327,
+          "response_50_to_70_cm": 2.1826701859633126,
+          "endpoint_span_cm": 12.5160979727904
+        },
+        "parent_B0.85": {
+          "curves": [
+            [
+              0.0,
+              0.7808935046195984,
+              0.894034206867218,
+              0.9364194273948669,
+              0.9582064151763916,
+              0.9722901582717896,
+              1.0
+            ],
+            [
+              0.0,
+              0.8278970122337341,
+              0.9077883958816528,
+              0.9419596791267395,
+              0.961509108543396,
+              0.9745721817016602,
+              1.0
+            ],
+            [
+              0.0,
+              0.7894419431686401,
+              0.8947778940200806,
+              0.9357419610023499,
+              0.9578303694725037,
+              0.9722356796264648,
+              1.0
+            ]
+          ],
+          "mean_max_slope": 2.0084423621495553,
+          "response_50_to_70_cm": 2.446345550318559,
+          "endpoint_span_cm": 12.87968655427297
+        },
+        "autoregressive": {
+          "curves": [
+            [
+              0.0,
+              0.06059839203953743,
+              0.07963121682405472,
+              0.1125655248761177,
+              0.5715186595916748,
+              0.9787811040878296,
+              1.0
+            ],
+            [
+              0.0,
+              0.05726120248436928,
+              0.07339069247245789,
+              0.09878117591142654,
+              0.4124352037906647,
+              0.9713082909584045,
+              1.0
+            ],
+            [
+              0.0,
+              0.06593772023916245,
+              0.08595992624759674,
+              0.11891747266054153,
+              0.37380996346473694,
+              0.9742100238800049,
+              1.0
+            ]
+          ],
+          "mean_max_slope": 10.78817526499431,
+          "response_50_to_70_cm": 14.692918956279755,
+          "endpoint_span_cm": 15.91153641541799
+        }
+      },
+      "TR1": {
+        "initial_neutral": {
+          "curves": [
+            [
+              0.0,
+              0.17953379452228546,
+              0.28089839220046997,
+              0.42317286133766174,
+              0.5728804469108582,
+              0.7218503355979919,
+              1.0
+            ],
+            [
+              0.0,
+              0.16753531992435455,
+              0.26250502467155457,
+              0.41018688678741455,
+              0.5950658917427063,
+              0.7915692329406738,
+              1.0
+            ],
+            [
+              0.0,
+              0.2104114592075348,
+              0.3077422082424164,
+              0.4309338927268982,
+              0.5562831163406372,
+              0.7130815982818604,
+              1.0
+            ]
+          ],
+          "mean_max_slope": 3.353396058082583,
+          "response_50_to_70_cm": 5.974804113308589,
+          "endpoint_span_cm": 10.95686877767245
+        },
+        "parent_B0.55": {
+          "curves": [
+            [
+              0.0,
+              0.05652498081326485,
+              0.06895311921834946,
+              0.08511412888765335,
+              0.10976003855466843,
+              0.16191360354423523,
+              1.0
+            ],
+            [
+              0.0,
+              0.045257534831762314,
+              0.054860882461071014,
+              0.06766099482774734,
+              0.088936448097229,
+              0.14902372658252716,
+              1.0
+            ],
+            [
+              0.0,
+              0.05392618849873543,
+              0.06585490703582764,
+              0.08176884800195694,
+              0.10761400312185287,
+              0.1716403067111969,
+              1.0
+            ]
+          ],
+          "mean_max_slope": 2.7971359756257796,
+          "response_50_to_70_cm": 1.7020319278041522,
+          "endpoint_span_cm": 11.290483425060907
+        },
+        "parent_B0.85": {
+          "curves": [
+            [
+              0.0,
+              0.7237555980682373,
+              0.8504135608673096,
+              0.9099521040916443,
+              0.9412887692451477,
+              0.9607954621315002,
+              1.0
+            ],
+            [
+              0.0,
+              0.7577101588249207,
+              0.8572918176651001,
+              0.9120610952377319,
+              0.9434183239936829,
+              0.962860643863678,
+              1.0
+            ],
+            [
+              0.0,
+              0.7197449207305908,
+              0.8413143157958984,
+              0.903965175151825,
+              0.9384641647338867,
+              0.9595969319343567,
+              1.0
+            ]
+          ],
+          "mean_max_slope": 2.3187267780303937,
+          "response_50_to_70_cm": 3.1400656948486962,
+          "endpoint_span_cm": 12.849868834018707
+        },
+        "autoregressive": {
+          "curves": [
+            [
+              0.0,
+              0.05184759572148323,
+              0.06657952070236206,
+              0.09143878519535065,
+              0.9326831698417664,
+              0.9642267227172852,
+              1.0
+            ],
+            [
+              0.0,
+              0.04186980798840523,
+              0.05312984064221382,
+              0.07129982858896255,
+              0.894095778465271,
+              0.9441428780555725,
+              1.0
+            ],
+            [
+              0.0,
+              0.05216030403971672,
+              0.0662042424082756,
+              0.0890691950917244,
+              0.9156003594398499,
+              0.9612396359443665,
+              1.0
+            ]
+          ],
+          "mean_max_slope": 16.603809992472318,
+          "response_50_to_70_cm": 14.967121183872223,
+          "endpoint_span_cm": 15.762214859326681
+        }
+      }
+    },
+    "seed4021_mask015": {
+      "FW": {
+        "initial_neutral": {
+          "curves": [
+            [
+              0.0,
+              0.5088034868240356,
+              0.6040061116218567,
+              0.6927691698074341,
+              0.7876535058021545,
+              0.8758775591850281,
+              1.0
+            ],
+            [
+              0.0,
+              0.5173160433769226,
+              0.6191728711128235,
+              0.7304002642631531,
+              0.8447441458702087,
+              0.9139383435249329,
+              1.0
+            ],
+            [
+              0.0,
+              0.5301323533058167,
+              0.61548912525177,
+              0.6950061321258545,
+              0.7824151515960693,
+              0.867554247379303,
+              1.0
+            ]
+          ],
+          "mean_max_slope": 1.9797035058339418,
+          "response_50_to_70_cm": 5.032268663247426,
+          "endpoint_span_cm": 10.912699500719706
+        },
+        "parent_B0.55": {
+          "curves": [
+            [
+              0.0,
+              0.07696596533060074,
+              0.09827903658151627,
+              0.14420513808727264,
+              0.29259341955184937,
+              0.6104181408882141,
+              1.0
+            ],
+            [
+              0.0,
+              0.0704936534166336,
+              0.0890813022851944,
+              0.13130047917366028,
+              0.2914709150791168,
+              0.6150864958763123,
+              1.0
+            ],
+            [
+              0.0,
+              0.07490997761487961,
+              0.09733972698450089,
+              0.14791133999824524,
+              0.31314998865127563,
+              0.625161349773407,
+              1.0
+            ]
+          ],
+          "mean_max_slope": 6.356344421704619,
+          "response_50_to_70_cm": 6.075651198625565,
+          "endpoint_span_cm": 11.213325709104538
+        },
+        "parent_B0.85": {
+          "curves": [
+            [
+              0.0,
+              0.9197510480880737,
+              0.9372236132621765,
+              0.9510757327079773,
+              0.9623207449913025,
+              0.9715642929077148,
+              1.0
+            ],
+            [
+              0.0,
+              0.9261784553527832,
+              0.9423530697822571,
+              0.9552555680274963,
+              0.9657572507858276,
+              0.9743850827217102,
+              1.0
+            ],
+            [
+              0.0,
+              0.9178383946418762,
+              0.9347622394561768,
+              0.9483979344367981,
+              0.9596478343009949,
+              0.9690454602241516,
+              1.0
+            ]
+          ],
+          "mean_max_slope": 1.8425119320551555,
+          "response_50_to_70_cm": 0.920007781436046,
+          "endpoint_span_cm": 10.657911996046701
+        },
+        "autoregressive": {
+          "curves": [
+            [
+              0.0,
+              0.08437962085008621,
+              0.9300469160079956,
+              0.9607968926429749,
+              0.9722514748573303,
+              0.9805994629859924,
+              1.0
+            ],
+            [
+              0.0,
+              0.07510802894830704,
+              0.9306265115737915,
+              0.963503897190094,
+              0.9751284718513489,
+              0.9833411574363708,
+              1.0
+            ],
+            [
+              0.0,
+              0.086719810962677,
+              0.8827348351478577,
+              0.967326283454895,
+              0.9776678085327148,
+              0.9845206141471863,
+              1.0
+            ]
+          ],
+          "mean_max_slope": 16.648005247116075,
+          "response_50_to_70_cm": 13.136588037014008,
+          "endpoint_span_cm": 14.116454124450684
+        }
+      },
+      "SW": {
+        "initial_neutral": {
+          "curves": [
+            [
+              0.0,
+              0.20972590148448944,
+              0.3018071949481964,
+              0.4079495072364807,
+              0.5174203515052795,
+              0.6640205383300781,
+              1.0
+            ],
+            [
+              0.0,
+              0.2149238884449005,
+              0.30782002210617065,
+              0.4136746823787689,
+              0.5374063849449158,
+              0.7518114447593689,
+              1.0
+            ],
+            [
+              0.0,
+              0.24508579075336456,
+              0.3271883428096771,
+              0.41300997138023376,
+              0.501539409160614,
+              0.6311278939247131,
+              1.0
+            ]
+          ],
+          "mean_max_slope": 3.270624876022343,
+          "response_50_to_70_cm": 5.551774303118388,
+          "endpoint_span_cm": 11.964943259954453
+        },
+        "parent_B0.55": {
+          "curves": [
+            [
+              0.0,
+              0.052984632551670074,
+              0.0640287697315216,
+              0.07824026793241501,
+              0.09989568591117859,
+              0.1507788747549057,
+              1.0
+            ],
+            [
+              0.0,
+              0.04561815783381462,
+              0.0551789328455925,
+              0.06771475076675415,
+              0.08820277452468872,
+              0.15172210335731506,
+              1.0
+            ],
+            [
+              0.0,
+              0.04777100309729576,
+              0.05811324715614319,
+              0.07190638780593872,
+              0.0941796824336052,
+              0.15051035583019257,
+              1.0
+            ]
+          ],
+          "mean_max_slope": 2.829987406730652,
+          "response_50_to_70_cm": 1.8045322969555855,
+          "endpoint_span_cm": 12.41316944360733
+        },
+        "parent_B0.85": {
+          "curves": [
+            [
+              0.0,
+              0.9061158895492554,
+              0.9339421987533569,
+              0.9528048634529114,
+              0.9666845202445984,
+              0.9771596789360046,
+              1.0
+            ],
+            [
+              0.0,
+              0.9146026372909546,
+              0.93991619348526,
+              0.9573819637298584,
+              0.9702838659286499,
+              0.9800174832344055,
+              1.0
+            ],
+            [
+              0.0,
+              0.9060718417167664,
+              0.9332291483879089,
+              0.9518205523490906,
+              0.9656335115432739,
+              0.9761672616004944,
+              1.0
+            ]
+          ],
+          "mean_max_slope": 1.8178602457046509,
+          "response_50_to_70_cm": 1.2638002013166745,
+          "endpoint_span_cm": 12.169702847798666
+        },
+        "autoregressive": {
+          "curves": [
+            [
+              0.0,
+              0.08701790869235992,
+              0.10889629274606705,
+              0.14531397819519043,
+              0.9695292115211487,
+              0.9846150279045105,
+              1.0
+            ],
+            [
+              0.0,
+              0.07149919867515564,
+              0.08880443871021271,
+              0.11646340787410736,
+              0.9669174551963806,
+              0.9813913702964783,
+              1.0
+            ],
+            [
+              0.0,
+              0.08160428702831268,
+              0.10310103744268417,
+              0.1388942152261734,
+              0.9641157388687134,
+              0.9849519729614258,
+              1.0
+            ]
+          ],
+          "mean_max_slope": 16.665938695271795,
+          "response_50_to_70_cm": 14.773530761400858,
+          "endpoint_span_cm": 15.677184363206228
+        }
+      },
+      "TR1": {
+        "initial_neutral": {
+          "curves": [
+            [
+              0.0,
+              0.2453642636537552,
+              0.34598785638809204,
+              0.4580487608909607,
+              0.5810344219207764,
+              0.7551568150520325,
+              1.0
+            ],
+            [
+              0.0,
+              0.24822457134723663,
+              0.3490733206272125,
+              0.46921175718307495,
+              0.6384074091911316,
+              0.8177226185798645,
+              1.0
+            ],
+            [
+              0.0,
+              0.27871567010879517,
+              0.367453932762146,
+              0.46008333563804626,
+              0.5649263858795166,
+              0.7292332649230957,
+              1.0
+            ]
+          ],
+          "mean_max_slope": 3.451629877090459,
+          "response_50_to_70_cm": 6.246407702565193,
+          "endpoint_span_cm": 12.403828899065653
+        },
+        "parent_B0.55": {
+          "curves": [
+            [
+              0.0,
+              0.05684415251016617,
+              0.06727522611618042,
+              0.08105334639549255,
+              0.10418770462274551,
+              0.17553679645061493,
+              1.0
+            ],
+            [
+              0.0,
+              0.046167369931936264,
+              0.05481306090950966,
+              0.06659279018640518,
+              0.08914973586797714,
+              0.20093929767608643,
+              1.0
+            ],
+            [
+              0.0,
+              0.05241487920284271,
+              0.06232824549078941,
+              0.075798399746418,
+              0.09974373131990433,
+              0.18096667528152466,
+              1.0
+            ]
+          ],
+          "mean_max_slope": 2.7139524618784585,
+          "response_50_to_70_cm": 2.1888356655836105,
+          "endpoint_span_cm": 13.010644912719727
+        },
+        "parent_B0.85": {
+          "curves": [
+            [
+              0.0,
+              0.8810263872146606,
+              0.9145726561546326,
+              0.9375776052474976,
+              0.9543728232383728,
+              0.9670628309249878,
+              1.0
+            ],
+            [
+              0.0,
+              0.8833635449409485,
+              0.9164826273918152,
+              0.9394897222518921,
+              0.9562159776687622,
+              0.9687619805335999,
+              1.0
+            ],
+            [
+              0.0,
+              0.8807156085968018,
+              0.9142637848854065,
+              0.9372797012329102,
+              0.9540558457374573,
+              0.966732919216156,
+              1.0
+            ]
+          ],
+          "mean_max_slope": 1.7634036938349407,
+          "response_50_to_70_cm": 1.4460060745477676,
+          "endpoint_span_cm": 12.50753179192543
+        },
+        "autoregressive": {
+          "curves": [
+            [
+              0.0,
+              0.0750531256198883,
+              0.09438097476959229,
+              0.8380352854728699,
+              0.9551848769187927,
+              0.9722558856010437,
+              1.0
+            ],
+            [
+              0.0,
+              0.0623895525932312,
+              0.07789277285337448,
+              0.8099320530891418,
+              0.9492897987365723,
+              0.9670811295509338,
+              1.0
+            ],
+            [
+              0.0,
+              0.0727166011929512,
+              0.09214973449707031,
+              0.1597065031528473,
+              0.9588603973388672,
+              0.9722875356674194,
+              1.0
+            ]
+          ],
+          "mean_max_slope": 15.165650049845388,
+          "response_50_to_70_cm": 14.835054675738016,
+          "endpoint_span_cm": 15.952480832735697
+        }
+      }
+    },
+    "seed4021_mask030": {
+      "FW": {
+        "initial_neutral": {
+          "curves": [
+            [
+              0.0,
+              0.3324461281299591,
+              0.44785356521606445,
+              0.5627033710479736,
+              0.6692150235176086,
+              0.7816329598426819,
+              1.0
+            ],
+            [
+              0.0,
+              0.3304574191570282,
+              0.45085608959198,
+              0.5760342478752136,
+              0.7050934433937073,
+              0.8334112763404846,
+              1.0
+            ],
+            [
+              0.0,
+              0.3711298704147339,
+              0.4779515266418457,
+              0.5815944671630859,
+              0.6778345108032227,
+              0.7826443910598755,
+              1.0
+            ]
+          ],
+          "mean_max_slope": 2.3419219255447365,
+          "response_50_to_70_cm": 5.363153790434201,
+          "endpoint_span_cm": 11.080689231554667
+        },
+        "parent_B0.55": {
+          "curves": [
+            [
+              0.0,
+              0.07187438011169434,
+              0.08802956342697144,
+              0.11374266445636749,
+              0.1714584082365036,
+              0.3584476709365845,
+              1.0
+            ],
+            [
+              0.0,
+              0.06734325736761093,
+              0.08114396780729294,
+              0.1026705801486969,
+              0.15306080877780914,
+              0.34572315216064453,
+              1.0
+            ],
+            [
+              0.0,
+              0.07042606174945831,
+              0.08720865845680237,
+              0.1146465390920639,
+              0.1789325326681137,
+              0.3876795172691345,
+              1.0
+            ]
+          ],
+          "mean_max_slope": 3.9226572712262526,
+          "response_50_to_70_cm": 3.65381787220637,
+          "endpoint_span_cm": 11.30278209845225
+        },
+        "parent_B0.85": {
+          "curves": [
+            [
+              0.0,
+              0.8969950675964355,
+              0.9254786968231201,
+              0.9453593492507935,
+              0.9600765705108643,
+              0.9713340997695923,
+              1.0
+            ],
+            [
+              0.0,
+              0.9070538878440857,
+              0.9329653978347778,
+              0.95115727186203,
+              0.9646139144897461,
+              0.9748843312263489,
+              1.0
+            ],
+            [
+              0.0,
+              0.9039545655250549,
+              0.9300820231437683,
+              0.9483216404914856,
+              0.961899995803833,
+              0.9723685383796692,
+              1.0
+            ]
+          ],
+          "mean_max_slope": 1.8053356806437175,
+          "response_50_to_70_cm": 1.042522769421339,
+          "endpoint_span_cm": 11.461178958415985
+        },
+        "autoregressive": {
+          "curves": [
+            [
+              0.0,
+              0.07991345971822739,
+              0.11045802384614944,
+              0.9426811933517456,
+              0.9717390537261963,
+              0.982654869556427,
+              1.0
+            ],
+            [
+              0.0,
+              0.07273683696985245,
+              0.09737737476825714,
+              0.9408753514289856,
+              0.9730468392372131,
+              0.9844831228256226,
+              1.0
+            ],
+            [
+              0.0,
+              0.07835417985916138,
+              0.10998684912919998,
+              0.8891409039497375,
+              0.9744759798049927,
+              0.983919620513916,
+              1.0
+            ]
+          ],
+          "mean_max_slope": 16.36583487192792,
+          "response_50_to_70_cm": 12.99331138531367,
+          "endpoint_span_cm": 14.577113091945648
+        }
+      },
+      "SW": {
+        "initial_neutral": {
+          "curves": [
+            [
+              0.0,
+              0.24129459261894226,
+              0.3252837359905243,
+              0.4135568141937256,
+              0.4998411238193512,
+              0.6122115850448608,
+              1.0
+            ],
+            [
+              0.0,
+              0.23655787110328674,
+              0.3202260732650757,
+              0.40957632660865784,
+              0.5050490498542786,
+              0.667747437953949,
+              1.0
+            ],
+            [
+              0.0,
+              0.26245325803756714,
+              0.33244895935058594,
+              0.4026443362236023,
+              0.47315964102745056,
+              0.5727531313896179,
+              1.0
+            ]
+          ],
+          "mean_max_slope": 2.497748931248986,
+          "response_50_to_70_cm": 4.532197490334511,
+          "endpoint_span_cm": 11.777260651191076
+        },
+        "parent_B0.55": {
+          "curves": [
+            [
+              0.0,
+              0.05932026356458664,
+              0.0721970871090889,
+              0.08850019425153732,
+              0.11295317113399506,
+              0.16722619533538818,
+              1.0
+            ],
+            [
+              0.0,
+              0.04925220087170601,
+              0.060356538742780685,
+              0.07474950700998306,
+              0.09753453731536865,
+              0.15950873494148254,
+              1.0
+            ],
+            [
+              0.0,
+              0.056307148188352585,
+              0.06931135058403015,
+              0.08637038618326187,
+              0.11300372332334518,
+              0.17454585433006287,
+              1.0
+            ]
+          ],
+          "mean_max_slope": 2.7763546837700734,
+          "response_50_to_70_cm": 1.8780892093976338,
+          "endpoint_span_cm": 12.338790049155554
+        },
+        "parent_B0.85": {
+          "curves": [
+            [
+              0.0,
+              0.8842576742172241,
+              0.9179046750068665,
+              0.9405020475387573,
+              0.9569578766822815,
+              0.9693880081176758,
+              1.0
+            ],
+            [
+              0.0,
+              0.8942283391952515,
+              0.9248473644256592,
+              0.9456802606582642,
+              0.9608848094940186,
+              0.9723712801933289,
+              1.0
+            ],
+            [
+              0.0,
+              0.8840253353118896,
+              0.9175969362258911,
+              0.9401847124099731,
+              0.9566605091094971,
+              0.9691452980041504,
+              1.0
+            ]
+          ],
+          "mean_max_slope": 1.7750075658162434,
+          "response_50_to_70_cm": 1.3793966422478359,
+          "endpoint_span_cm": 12.119377901156744
+        },
+        "autoregressive": {
+          "curves": [
+            [
+              0.0,
+              0.08857282996177673,
+              0.11719226837158203,
+              0.2082023024559021,
+              0.9511352181434631,
+              0.9724586009979248,
+              1.0
+            ],
+            [
+              0.0,
+              0.07183948159217834,
+              0.09424903243780136,
+              0.14722312986850739,
+              0.9470587372779846,
+              0.9679552912712097,
+              1.0
+            ],
+            [
+              0.0,
+              0.08734951168298721,
+              0.11526027321815491,
+              0.17441949248313904,
+              0.9432039260864258,
+              0.9727636575698853,
+              1.0
+            ]
+          ],
+          "mean_max_slope": 15.410352945327745,
+          "response_50_to_70_cm": 13.72442344824473,
+          "endpoint_span_cm": 15.58624655008316
+        }
+      },
+      "TR1": {
+        "initial_neutral": {
+          "curves": [
+            [
+              0.0,
+              0.2563416361808777,
+              0.35560452938079834,
+              0.46256083250045776,
+              0.5745324492454529,
+              0.7419272065162659,
+              1.0
+            ],
+            [
+              0.0,
+              0.24985362589359283,
+              0.35013461112976074,
+              0.46687865257263184,
+              0.6191111207008362,
+              0.7975718379020691,
+              1.0
+            ],
+            [
+              0.0,
+              0.2857188880443573,
+              0.3713838756084442,
+              0.4597429037094116,
+              0.5565353631973267,
+              0.7120928168296814,
+              1.0
+            ]
+          ],
+          "mean_max_slope": 3.342752854029342,
+          "response_50_to_70_cm": 5.7995884368817014,
+          "endpoint_span_cm": 11.909949282805124
+        },
+        "parent_B0.55": {
+          "curves": [
+            [
+              0.0,
+              0.07192722707986832,
+              0.08563186973333359,
+              0.10405678302049637,
+              0.1376265585422516,
+              0.2544134557247162,
+              1.0
+            ],
+            [
+              0.0,
+              0.058983929455280304,
+              0.07053371518850327,
+              0.08619225025177002,
+              0.11771988123655319,
+              0.2785056531429291,
+              1.0
+            ],
+            [
+              0.0,
+              0.0669744610786438,
+              0.08036740124225616,
+              0.09888408333063126,
+              0.13418161869049072,
+              0.2639757990837097,
+              1.0
+            ]
+          ],
+          "mean_max_slope": 2.765629092852277,
+          "response_50_to_70_cm": 2.8434701884786286,
+          "endpoint_span_cm": 12.675999104976654
+        },
+        "parent_B0.85": {
+          "curves": [
+            [
+              0.0,
+              0.8745781779289246,
+              0.9099048376083374,
+              0.9342689514160156,
+              0.9520487785339355,
+              0.9654563665390015,
+              1.0
+            ],
+            [
+              0.0,
+              0.8807283639907837,
+              0.9151132702827454,
+              0.9388059973716736,
+              0.9558692574501038,
+              0.9685819149017334,
+              1.0
+            ],
+            [
+              0.0,
+              0.8733204007148743,
+              0.9093140363693237,
+              0.9340355396270752,
+              0.9519591927528381,
+              0.9654169678688049,
+              1.0
+            ]
+          ],
+          "mean_max_slope": 1.7524179617563884,
+          "response_50_to_70_cm": 1.4619249229629834,
+          "endpoint_span_cm": 12.220581620931625
+        },
+        "autoregressive": {
+          "curves": [
+            [
+              0.0,
+              0.09120750427246094,
+              0.12060410529375076,
+              0.9116500616073608,
+              0.9574637413024902,
+              0.9723197817802429,
+              1.0
+            ],
+            [
+              0.0,
+              0.07486230134963989,
+              0.09718865901231766,
+              0.8982292413711548,
+              0.9500961899757385,
+              0.9678906798362732,
+              1.0
+            ],
+            [
+              0.0,
+              0.08958716690540314,
+              0.11798670142889023,
+              0.7735633850097656,
+              0.9561777114868164,
+              0.9718583822250366,
+              1.0
+            ]
+          ],
+          "mean_max_slope": 14.984421730041523,
+          "response_50_to_70_cm": 14.18259342511495,
+          "endpoint_span_cm": 15.739010274410248
+        }
+      }
+    },
+    "seed4022_mask015": {
+      "FW": {
+        "initial_neutral": {
+          "curves": [
+            [
+              0.0,
+              0.42540228366851807,
+              0.5441612005233765,
+              0.6450667977333069,
+              0.7342091202735901,
+              0.8223592638969421,
+              1.0
+            ],
+            [
+              0.0,
+              0.44499900937080383,
+              0.56264328956604,
+              0.6696496605873108,
+              0.772101104259491,
+              0.8592336773872375,
+              1.0
+            ],
+            [
+              0.0,
+              0.43761196732521057,
+              0.5422136187553406,
+              0.6338905096054077,
+              0.7194021344184875,
+              0.8097754716873169,
+              1.0
+            ]
+          ],
+          "mean_max_slope": 2.273365656534829,
+          "response_50_to_70_cm": 4.801456878582637,
+          "endpoint_span_cm": 10.988437136014303
+        },
+        "parent_B0.55": {
+          "curves": [
+            [
+              0.0,
+              0.08767648041248322,
+              0.10459335893392563,
+              0.12864644825458527,
+              0.17240487039089203,
+              0.2791503667831421,
+              1.0
+            ],
+            [
+              0.0,
+              0.08387415111064911,
+              0.09991549700498581,
+              0.12366615980863571,
+              0.17217716574668884,
+              0.3022141754627228,
+              1.0
+            ],
+            [
+              0.0,
+              0.08932287245988846,
+              0.10725760459899902,
+              0.1338026523590088,
+              0.18580380082130432,
+              0.318193644285202,
+              1.0
+            ]
+          ],
+          "mean_max_slope": 2.5504563914404996,
+          "response_50_to_70_cm": 2.8989344214399657,
+          "endpoint_span_cm": 11.352036645015081
+        },
+        "parent_B0.85": {
+          "curves": [
+            [
+              0.0,
+              0.9083382487297058,
+              0.9287106394767761,
+              0.944465696811676,
+              0.9570079445838928,
+              0.9671584963798523,
+              1.0
+            ],
+            [
+              0.0,
+              0.9221397638320923,
+              0.9396474361419678,
+              0.953243613243103,
+              0.9640824794769287,
+              0.9728496074676514,
+              1.0
+            ],
+            [
+              0.0,
+              0.8992776274681091,
+              0.9207219481468201,
+              0.9375696778297424,
+              0.9511441588401794,
+              0.9622517824172974,
+              1.0
+            ]
+          ],
+          "mean_max_slope": 1.8198370933532715,
+          "response_50_to_70_cm": 0.9878724813461304,
+          "endpoint_span_cm": 11.499559134244919
+        },
+        "autoregressive": {
+          "curves": [
+            [
+              0.0,
+              0.10667020827531815,
+              0.6801118850708008,
+              0.9665317535400391,
+              0.97525954246521,
+              0.9811398386955261,
+              1.0
+            ],
+            [
+              0.0,
+              0.09661571681499481,
+              0.22907204926013947,
+              0.9605062007904053,
+              0.9709768891334534,
+              0.9775003790855408,
+              1.0
+            ],
+            [
+              0.0,
+              0.10213376581668854,
+              0.21718628704547882,
+              0.9621007442474365,
+              0.9748288989067078,
+              0.9811881184577942,
+              1.0
+            ]
+          ],
+          "mean_max_slope": 13.665268818537404,
+          "response_50_to_70_cm": 13.546720643838247,
+          "endpoint_span_cm": 14.862921833992004
+        }
+      },
+      "SW": {
+        "initial_neutral": {
+          "curves": [
+            [
+              0.0,
+              0.305314302444458,
+              0.3796280026435852,
+              0.44717130064964294,
+              0.5106241106987,
+              0.589272141456604,
+              1.0
+            ],
+            [
+              0.0,
+              0.30863893032073975,
+              0.3748444616794586,
+              0.43671897053718567,
+              0.5066104531288147,
+              0.6214415431022644,
+              1.0
+            ],
+            [
+              0.0,
+              0.2862793505191803,
+              0.3436492383480072,
+              0.39846155047416687,
+              0.45464974641799927,
+              0.5290259718894958,
+              1.0
+            ]
+          ],
+          "mean_max_slope": 1.8131652805540313,
+          "response_50_to_70_cm": 3.63523376484712,
+          "endpoint_span_cm": 11.524813125530878
+        },
+        "parent_B0.55": {
+          "curves": [
+            [
+              0.0,
+              0.07523372769355774,
+              0.08944620192050934,
+              0.10587891936302185,
+              0.12599724531173706,
+              0.1544002741575241,
+              1.0
+            ],
+            [
+              0.0,
+              0.06512249261140823,
+              0.07765897363424301,
+              0.0926104485988617,
+              0.11200223863124847,
+              0.14323516190052032,
+              1.0
+            ],
+            [
+              0.0,
+              0.07025223225355148,
+              0.08369721472263336,
+              0.09966085106134415,
+              0.11993507295846939,
+              0.1501646190881729,
+              1.0
+            ]
+          ],
+          "mean_max_slope": 2.8357777330610485,
+          "response_50_to_70_cm": 1.4858266959587734,
+          "endpoint_span_cm": 12.03128695487976
+        },
+        "parent_B0.85": {
+          "curves": [
+            [
+              0.0,
+              0.928644597530365,
+              0.9477851986885071,
+              0.9614056348800659,
+              0.9716098308563232,
+              0.9794472455978394,
+              1.0
+            ],
+            [
+              0.0,
+              0.9337723255157471,
+              0.9508001804351807,
+              0.9634354710578918,
+              0.9731370806694031,
+              0.9806864857673645,
+              1.0
+            ],
+            [
+              0.0,
+              0.924626350402832,
+              0.9442834854125977,
+              0.9586001634597778,
+              0.9695126414299011,
+              0.9779831767082214,
+              1.0
+            ]
+          ],
+          "mean_max_slope": 1.8580288489659627,
+          "response_50_to_70_cm": 0.9649334475398064,
+          "endpoint_span_cm": 11.105222254991531
+        },
+        "autoregressive": {
+          "curves": [
+            [
+              0.0,
+              0.12272897362709045,
+              0.15812243521213531,
+              0.30084067583084106,
+              0.9703516960144043,
+              0.9862821698188782,
+              1.0
+            ],
+            [
+              0.0,
+              0.1053745299577713,
+              0.13455727696418762,
+              0.22222298383712769,
+              0.9710943102836609,
+              0.9854956865310669,
+              1.0
+            ],
+            [
+              0.0,
+              0.12223333865404129,
+              0.15759044885635376,
+              0.24933093786239624,
+              0.9533219337463379,
+              0.9856106042861938,
+              1.0
+            ]
+          ],
+          "mean_max_slope": 14.149155616760241,
+          "response_50_to_70_cm": 13.476969798405966,
+          "endpoint_span_cm": 15.952648719151815
+        }
+      },
+      "TR1": {
+        "initial_neutral": {
+          "curves": [
+            [
+              0.0,
+              0.3024002015590668,
+              0.4113999903202057,
+              0.5158725380897522,
+              0.6117294430732727,
+              0.7210721373558044,
+              1.0
+            ],
+            [
+              0.0,
+              0.3235166072845459,
+              0.43186768889427185,
+              0.5406376719474792,
+              0.6548848748207092,
+              0.7754533290863037,
+              1.0
+            ],
+            [
+              0.0,
+              0.3169085383415222,
+              0.4054434299468994,
+              0.4911831021308899,
+              0.5774452090263367,
+              0.6876579523086548,
+              1.0
+            ]
+          ],
+          "mean_max_slope": 2.267492612202965,
+          "response_50_to_70_cm": 5.068682258327802,
+          "endpoint_span_cm": 11.720372984806696
+        },
+        "parent_B0.55": {
+          "curves": [
+            [
+              0.0,
+              0.08298638463020325,
+              0.09751185774803162,
+              0.11487922072410583,
+              0.13847395777702332,
+              0.18139848113059998,
+              1.0
+            ],
+            [
+              0.0,
+              0.0665614902973175,
+              0.0796460509300232,
+              0.09584452956914902,
+              0.11984676867723465,
+              0.17355093359947205,
+              1.0
+            ],
+            [
+              0.0,
+              0.0697421133518219,
+              0.08291549235582352,
+              0.09902248531579971,
+              0.12186210602521896,
+              0.167006254196167,
+              1.0
+            ]
+          ],
+          "mean_max_slope": 2.753382523854573,
+          "response_50_to_70_cm": 1.7755068217714627,
+          "endpoint_span_cm": 12.391619880994162
+        },
+        "parent_B0.85": {
+          "curves": [
+            [
+              0.0,
+              0.9026503562927246,
+              0.9281074404716492,
+              0.9459439516067505,
+              0.9591801762580872,
+              0.9693821668624878,
+              1.0
+            ],
+            [
+              0.0,
+              0.9061983823776245,
+              0.9306513667106628,
+              0.9480199217796326,
+              0.9609693884849548,
+              0.9709525108337402,
+              1.0
+            ],
+            [
+              0.0,
+              0.902076780796051,
+              0.9278833866119385,
+              0.9460029602050781,
+              0.9594182968139648,
+              0.9697163701057434,
+              1.0
+            ]
+          ],
+          "mean_max_slope": 1.8072836796442668,
+          "response_50_to_70_cm": 1.002665888518095,
+          "endpoint_span_cm": 11.486066629489263
+        },
+        "autoregressive": {
+          "curves": [
+            [
+              0.0,
+              0.10477764904499054,
+              0.13590288162231445,
+              0.9425951242446899,
+              0.9685959815979004,
+              0.9787588119506836,
+              1.0
+            ],
+            [
+              0.0,
+              0.0873568058013916,
+              0.11319407820701599,
+              0.9296993613243103,
+              0.9646191000938416,
+              0.976294755935669,
+              1.0
+            ],
+            [
+              0.0,
+              0.10577788203954697,
+              0.1363973468542099,
+              0.8962452411651611,
+              0.9692967534065247,
+              0.9793150424957275,
+              1.0
+            ]
+          ],
+          "mean_max_slope": 15.886969566345236,
+          "response_50_to_70_cm": 13.87611081202825,
+          "endpoint_span_cm": 15.999401609102884
+        }
+      }
+    },
+    "seed4022_mask030": {
+      "FW": {
+        "initial_neutral": {
+          "curves": [
+            [
+              0.0,
+              0.37048327922821045,
+              0.4951333999633789,
+              0.5976940393447876,
+              0.6893223524093628,
+              0.7940700650215149,
+              1.0
+            ],
+            [
+              0.0,
+              0.3753330707550049,
+              0.5010425448417664,
+              0.6124457120895386,
+              0.7319720387458801,
+              0.8458359241485596,
+              1.0
+            ],
+            [
+              0.0,
+              0.3759644627571106,
+              0.48657527565956116,
+              0.5805128216743469,
+              0.6687695980072021,
+              0.7774654626846313,
+              1.0
+            ]
+          ],
+          "mean_max_slope": 2.4064693848292014,
+          "response_50_to_70_cm": 5.008347084124883,
+          "endpoint_span_cm": 10.567585130532583
+        },
+        "parent_B0.55": {
+          "curves": [
+            [
+              0.0,
+              0.09351591020822525,
+              0.11107440292835236,
+              0.13481490314006805,
+              0.17691440880298615,
+              0.2844397723674774,
+              1.0
+            ],
+            [
+              0.0,
+              0.09011320024728775,
+              0.10665641725063324,
+              0.12946021556854248,
+              0.17454484105110168,
+              0.30480319261550903,
+              1.0
+            ],
+            [
+              0.0,
+              0.09500126540660858,
+              0.11329129338264465,
+              0.1386449635028839,
+              0.1866125613451004,
+              0.31698527932167053,
+              1.0
+            ]
+          ],
+          "mean_max_slope": 2.5326073500845188,
+          "response_50_to_70_cm": 2.8128533313671746,
+          "endpoint_span_cm": 10.83193322022756
+        },
+        "parent_B0.85": {
+          "curves": [
+            [
+              0.0,
+              0.8960716724395752,
+              0.9214078783988953,
+              0.9393829107284546,
+              0.9534797072410583,
+              0.9648784399032593,
+              1.0
+            ],
+            [
+              0.0,
+              0.917715311050415,
+              0.9387518167495728,
+              0.9536279439926147,
+              0.9650815725326538,
+              0.9741765856742859,
+              1.0
+            ],
+            [
+              0.0,
+              0.8848822116851807,
+              0.9116818308830261,
+              0.9309574961662292,
+              0.9461468458175659,
+              0.9585421085357666,
+              1.0
+            ]
+          ],
+          "mean_max_slope": 1.7991127967834473,
+          "response_50_to_70_cm": 1.2953668211897214,
+          "endpoint_span_cm": 11.687550445397695
+        },
+        "autoregressive": {
+          "curves": [
+            [
+              0.0,
+              0.1271630972623825,
+              0.1762716919183731,
+              0.9613543748855591,
+              0.9773058295249939,
+              0.9837541580200195,
+              1.0
+            ],
+            [
+              0.0,
+              0.11448238790035248,
+              0.15542155504226685,
+              0.9545107483863831,
+              0.9769184589385986,
+              0.9835312366485596,
+              1.0
+            ],
+            [
+              0.0,
+              0.1178007498383522,
+              0.17118044197559357,
+              0.930621862411499,
+              0.9769672751426697,
+              0.9837251305580139,
+              1.0
+            ]
+          ],
+          "mean_max_slope": 15.624088843663555,
+          "response_50_to_70_cm": 12.783994774023691,
+          "endpoint_span_cm": 14.135404924551645
+        }
+      },
+      "SW": {
+        "initial_neutral": {
+          "curves": [
+            [
+              0.0,
+              0.28560003638267517,
+              0.3826599717140198,
+              0.47162485122680664,
+              0.5502948760986328,
+              0.6466186046600342,
+              1.0
+            ],
+            [
+              0.0,
+              0.2932676076889038,
+              0.38660600781440735,
+              0.47283482551574707,
+              0.5650879740715027,
+              0.7002876996994019,
+              1.0
+            ],
+            [
+              0.0,
+              0.29325971007347107,
+              0.3730211555957794,
+              0.44647058844566345,
+              0.5157915353775024,
+              0.6065737009048462,
+              1.0
+            ]
+          ],
+          "mean_max_slope": 2.153612176577252,
+          "response_50_to_70_cm": 4.511464635531108,
+          "endpoint_span_cm": 11.462833235661188
+        },
+        "parent_B0.55": {
+          "curves": [
+            [
+              0.0,
+              0.07323982566595078,
+              0.08708364516496658,
+              0.10294322669506073,
+              0.12257367372512817,
+              0.1522989273071289,
+              1.0
+            ],
+            [
+              0.0,
+              0.06467702239751816,
+              0.0771443173289299,
+              0.09184825420379639,
+              0.11118803918361664,
+              0.1455788016319275,
+              1.0
+            ],
+            [
+              0.0,
+              0.07137514650821686,
+              0.08471404016017914,
+              0.10040725022554398,
+              0.12063249945640564,
+              0.15329694747924805,
+              1.0
+            ]
+          ],
+          "mean_max_slope": 2.8320281373129945,
+          "response_50_to_70_cm": 1.447735633701086,
+          "endpoint_span_cm": 11.469028641780218
+        },
+        "parent_B0.85": {
+          "curves": [
+            [
+              0.0,
+              0.9179056882858276,
+              0.9422831535339355,
+              0.9582028388977051,
+              0.9697080850601196,
+              0.978383481502533,
+              1.0
+            ],
+            [
+              0.0,
+              0.9240995645523071,
+              0.9458416104316711,
+              0.9605787396430969,
+              0.9714195728302002,
+              0.9796732068061829,
+              1.0
+            ],
+            [
+              0.0,
+              0.916007936000824,
+              0.9401141405105591,
+              0.9562014937400818,
+              0.9680055379867554,
+              0.9770148396492004,
+              1.0
+            ]
+          ],
+          "mean_max_slope": 1.8386754592259724,
+          "response_50_to_70_cm": 1.0838946948448818,
+          "endpoint_span_cm": 11.479622622330984
+        },
+        "autoregressive": {
+          "curves": [
+            [
+              0.0,
+              0.11947809904813766,
+              0.1494704931974411,
+              0.2518575191497803,
+              0.9655049443244934,
+              0.979699432849884,
+              1.0
+            ],
+            [
+              0.0,
+              0.0983988344669342,
+              0.12465047836303711,
+              0.18874168395996094,
+              0.9652495384216309,
+              0.9793277978897095,
+              1.0
+            ],
+            [
+              0.0,
+              0.11626549810171127,
+              0.1467142254114151,
+              0.21992388367652893,
+              0.9578283429145813,
+              0.980299711227417,
+              1.0
+            ]
+          ],
+          "mean_max_slope": 14.853731393814073,
+          "response_50_to_70_cm": 12.717106938362122,
+          "endpoint_span_cm": 14.952685435612997
+        }
+      },
+      "TR1": {
+        "initial_neutral": {
+          "curves": [
+            [
+              0.0,
+              0.2713821530342102,
+              0.386813223361969,
+              0.5044136643409729,
+              0.6126308441162109,
+              0.7306289672851562,
+              1.0
+            ],
+            [
+              0.0,
+              0.2807992398738861,
+              0.39691871404647827,
+              0.5234304070472717,
+              0.654884934425354,
+              0.7847711443901062,
+              1.0
+            ],
+            [
+              0.0,
+              0.2880108654499054,
+              0.3862309455871582,
+              0.48547813296318054,
+              0.5839146375656128,
+              0.7047418355941772,
+              1.0
+            ]
+          ],
+          "mean_max_slope": 2.4685323238372816,
+          "response_50_to_70_cm": 5.519445985555649,
+          "endpoint_span_cm": 11.580403397480646
+        },
+        "parent_B0.55": {
+          "curves": [
+            [
+              0.0,
+              0.07947806268930435,
+              0.09298620373010635,
+              0.10868962109088898,
+              0.12954670190811157,
+              0.1682349145412445,
+              1.0
+            ],
+            [
+              0.0,
+              0.06997642666101456,
+              0.08277570456266403,
+              0.09793643653392792,
+              0.1197490245103836,
+              0.17152279615402222,
+              1.0
+            ],
+            [
+              0.0,
+              0.06812985241413116,
+              0.0805608481168747,
+              0.09522871673107147,
+              0.11545972526073456,
+              0.15711407363414764,
+              1.0
+            ]
+          ],
+          "mean_max_slope": 2.7812535232967797,
+          "response_50_to_70_cm": 1.6568086110055447,
+          "endpoint_span_cm": 11.91174884637197
+        },
+        "parent_B0.85": {
+          "curves": [
+            [
+              0.0,
+              0.8960181474685669,
+              0.9280767440795898,
+              0.9480571150779724,
+              0.9620020389556885,
+              0.9723401069641113,
+              1.0
+            ],
+            [
+              0.0,
+              0.8976291418075562,
+              0.9291273951530457,
+              0.949100136756897,
+              0.9630128145217896,
+              0.9732837080955505,
+              1.0
+            ],
+            [
+              0.0,
+              0.8935457468032837,
+              0.9265096187591553,
+              0.9471153020858765,
+              0.9614039659500122,
+              0.9719357490539551,
+              1.0
+            ]
+          ],
+          "mean_max_slope": 1.7914620240529378,
+          "response_50_to_70_cm": 1.1744624003767967,
+          "endpoint_span_cm": 11.825264741977056
+        },
+        "autoregressive": {
+          "curves": [
+            [
+              0.0,
+              0.09983870387077332,
+              0.1233883649110794,
+              0.8882427215576172,
+              0.9616243839263916,
+              0.9749137759208679,
+              1.0
+            ],
+            [
+              0.0,
+              0.08037559688091278,
+              0.10143228620290756,
+              0.78873610496521,
+              0.95879065990448,
+              0.9731395244598389,
+              1.0
+            ],
+            [
+              0.0,
+              0.09842973947525024,
+              0.12235013395547867,
+              0.6876795887947083,
+              0.9652831554412842,
+              0.9757586717605591,
+              1.0
+            ]
+          ],
+          "mean_max_slope": 13.449917634328223,
+          "response_50_to_70_cm": 13.338439166545868,
+          "endpoint_span_cm": 15.187891821066538
+        }
+      }
+    }
+  },
+  "contrasts": {
+    "4021": {
+      "FW": {
+        "initial_neutral": {
+          "response_50_to_70_cm": 6.575267525030126,
+          "mean_max_slope": 18.29659939699968,
+          "endpoint_span_cm": 1.5393966527153191
+        },
+        "parent_B0.55": {
+          "response_50_to_70_cm": -39.861296299679985,
+          "mean_max_slope": -38.28752800380364,
+          "endpoint_span_cm": 0.797768580601188
+        },
+        "parent_B0.85": {
+          "response_50_to_70_cm": 13.316733886104593,
+          "mean_max_slope": -2.0176939299367924,
+          "endpoint_span_cm": 7.536813614779669
+        },
+        "autoregressive": {
+          "response_50_to_70_cm": -1.0906686827404366,
+          "mean_max_slope": -1.6949200279537058,
+          "endpoint_span_cm": 3.263276765069989
+        },
+        "history_only_joint_trajectory_cm_at_60": {
+          "015": [
+            16.127225756645203,
+            16.5975883603096,
+            16.44778400659561
+          ],
+          "030": [
+            16.412940621376038,
+            17.037805914878845,
+            16.826927661895752
+          ]
+        }
+      },
+      "SW": {
+        "initial_neutral": {
+          "response_50_to_70_cm": -18.364882236138257,
+          "mean_max_slope": -23.63083429223196,
+          "endpoint_span_cm": -1.5686042523204602
+        },
+        "parent_B0.55": {
+          "response_50_to_70_cm": 4.076231418309639,
+          "mean_max_slope": -1.895157654518953,
+          "endpoint_span_cm": -0.5991974474341966
+        },
+        "parent_B0.85": {
+          "response_50_to_70_cm": 9.14673385957121,
+          "mean_max_slope": -2.357314319935333,
+          "endpoint_span_cm": -0.4135265032459312
+        },
+        "autoregressive": {
+          "response_50_to_70_cm": -7.101263266714508,
+          "mean_max_slope": -7.533843565020826,
+          "endpoint_span_cm": -0.5800647043259555
+        },
+        "history_only_joint_trajectory_cm_at_60": {
+          "015": [
+            15.176407992839813,
+            14.542776346206665,
+            14.061614871025085
+          ],
+          "030": [
+            14.524045586585999,
+            13.925467431545258,
+            13.426966965198517
+          ]
+        }
+      },
+      "TR1": {
+        "initial_neutral": {
+          "response_50_to_70_cm": -7.153219689774614,
+          "mean_max_slope": -3.1543655298549744,
+          "endpoint_span_cm": -3.981670662175385
+        },
+        "parent_B0.55": {
+          "response_50_to_70_cm": 29.907888161191522,
+          "mean_max_slope": 1.9041096592403273,
+          "endpoint_span_cm": -2.5720923904080206
+        },
+        "parent_B0.85": {
+          "response_50_to_70_cm": 1.1008839240315371,
+          "mean_max_slope": -0.6229845223166719,
+          "endpoint_span_cm": -2.2942190015383668
+        },
+        "autoregressive": {
+          "response_50_to_70_cm": -4.398104792226576,
+          "mean_max_slope": -1.1949920986453977,
+          "endpoint_span_cm": -1.338165270742031
+        },
+        "history_only_joint_trajectory_cm_at_60": {
+          "015": [
+            15.91627299785614,
+            15.384712815284729,
+            15.445861220359802
+          ],
+          "030": [
+            15.50358533859253,
+            15.01961350440979,
+            14.86438512802124
+          ]
+        }
+      }
+    },
+    "4022": {
+      "FW": {
+        "initial_neutral": {
+          "response_50_to_70_cm": 4.308904792316248,
+          "mean_max_slope": 5.854919463209263,
+          "endpoint_span_cm": -3.8299532524273983
+        },
+        "parent_B0.55": {
+          "response_50_to_70_cm": -2.9694045314082262,
+          "mean_max_slope": -0.6998371513382229,
+          "endpoint_span_cm": -4.58158690860031
+        },
+        "parent_B0.85": {
+          "response_50_to_70_cm": 31.126926364481978,
+          "mean_max_slope": -1.1387995467021295,
+          "endpoint_span_cm": 1.6347697242840464
+        },
+        "autoregressive": {
+          "response_50_to_70_cm": -5.630335856681912,
+          "mean_max_slope": 14.33429558640622,
+          "endpoint_span_cm": -4.894844483246241
+        },
+        "history_only_joint_trajectory_cm_at_60": {
+          "015": [
+            16.439540684223175,
+            16.9337198138237,
+            16.924728453159332
+          ],
+          "030": [
+            16.015110909938812,
+            16.63244366645813,
+            16.499896347522736
+          ]
+        }
+      },
+      "SW": {
+        "initial_neutral": {
+          "response_50_to_70_cm": 24.103838359920115,
+          "mean_max_slope": 18.776385124647522,
+          "endpoint_span_cm": -0.537795183267542
+        },
+        "parent_B0.55": {
+          "response_50_to_70_cm": -2.5636275321536006,
+          "mean_max_slope": -0.13222459942255904,
+          "endpoint_span_cm": -4.6733014947457185
+        },
+        "parent_B0.85": {
+          "response_50_to_70_cm": 12.328440640997451,
+          "mean_max_slope": -1.0416086785068446,
+          "endpoint_span_cm": 3.371390132882479
+        },
+        "autoregressive": {
+          "response_50_to_70_cm": -5.638232268901566,
+          "mean_max_slope": 4.979631266612361,
+          "endpoint_span_cm": -6.268321337373406
+        },
+        "history_only_joint_trajectory_cm_at_60": {
+          "015": [
+            14.791156351566315,
+            14.448069036006927,
+            13.918077945709229
+          ],
+          "030": [
+            13.990022242069244,
+            13.655751943588257,
+            13.131830096244812
+          ]
+        }
+      },
+      "TR1": {
+        "initial_neutral": {
+          "response_50_to_70_cm": 8.893114704265503,
+          "mean_max_slope": 8.866168319684098,
+          "endpoint_span_cm": -1.1942417490253487
+        },
+        "parent_B0.55": {
+          "response_50_to_70_cm": -6.68531426128175,
+          "mean_max_slope": 1.0122458176711646,
+          "endpoint_span_cm": -3.8725448265097495
+        },
+        "parent_B0.85": {
+          "response_50_to_70_cm": 17.13397392152345,
+          "mean_max_slope": -0.8754384145406191,
+          "endpoint_span_cm": 2.9531268051060877
+        },
+        "autoregressive": {
+          "response_50_to_70_cm": -3.8748007476007706,
+          "mean_max_slope": -15.339942094303716,
+          "endpoint_span_cm": -5.072125869849009
+        },
+        "history_only_joint_trajectory_cm_at_60": {
+          "015": [
+            15.92753380537033,
+            15.517513453960419,
+            15.526126325130463
+          ],
+          "030": [
+            15.438301861286163,
+            14.996060729026794,
+            15.064142644405365
+          ]
+        }
+      }
+    }
+  }
+}

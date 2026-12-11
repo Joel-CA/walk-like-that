@@ -1,0 +1,16 @@
+{
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "summary",
+    "alert"
+  ],
+  "properties": {
+    "summary": {
+      "type": "string"
+    },
+    "alert": {
+      "type": "boolean"
+    }
+  }
+}

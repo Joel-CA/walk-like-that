@@ -1,0 +1,62 @@
+{
+  "version": 1,
+  "status": "intent_prepared_unsubmitted",
+  "created_at": "2026-11-10T11:33:00Z",
+  "protocol": {
+    "source_protocol": "experiments/reproduction/HISTORY_MASK_PILOT_V1.md",
+    "evaluation_schedule": "experiments/reproduction/POSE_ATTENTION_ABLATION_20261109.md",
+    "pairs": [
+      ["Aeroplane", "Dinosaur"],
+      ["Aeroplane", "Zombie"],
+      ["Dinosaur", "Zombie"]
+    ],
+    "seeds": [2026, 2027, 2028],
+    "weights": [0.0, 0.25, 0.5, 0.55, 0.6, 0.65, 0.7, 0.8, 1.0],
+    "neutral_clip": "100STYLE/Neutral/Neutral_FW.bvh",
+    "straight_seconds": 4,
+    "steering_seconds": 8,
+    "warmup_seconds": 4
+  },
+  "execution": {
+    "slurm_script": "scripts/slurm/evaluate_history_mask_pilot.slurm",
+    "data": "$REMOTE_REPO/data/100style.pkl",
+    "remote_root": "$REMOTE_REPO/runs/history_mask_pilot_v1_20261110",
+    "output_dir": "$REMOTE_REPO/runs/history_mask_pilot_v1_20261110/evaluations",
+    "tasks": [
+      {
+        "index": 0,
+        "name": "baseline_epoch0100",
+        "checkpoint": "$REMOTE_REPO/runs/partition_v3_resume_e11_20_20261101/train/epoch_0100.pt",
+        "checkpoint_sha256": "3aac342b6b27639a908da579bae40049e0c36d7f096a52297727c1e48d35ab47"
+      },
+      {
+        "index": 1,
+        "name": "seed4021_mask015",
+        "checkpoint": "$REMOTE_REPO/runs/history_mask_pilot_v1_20261110/outputs/seed4021_mask015/pilot.pt",
+        "checkpoint_sha256": "e81071ea3f365e6bd154017eaaa9adbd75cabe21bad3fb02dc51eb55c694ba7d"
+      },
+      {
+        "index": 2,
+        "name": "seed4021_mask030",
+        "checkpoint": "$REMOTE_REPO/runs/history_mask_pilot_v1_20261110/outputs/seed4021_mask030/pilot.pt",
+        "checkpoint_sha256": "20324d206a84d18d66d2bd5788d0287fb1966498ac77601bdcea6fd318f113ad"
+      },
+      {
+        "index": 3,
+        "name": "seed4022_mask015",
+        "checkpoint": "$REMOTE_REPO/runs/history_mask_pilot_v1_20261110/outputs/seed4022_mask015/pilot.pt",
+        "checkpoint_sha256": "3c7be15b8f21ee5c91e53f1e280b003c8eb050fa1402712c11cab92de3fc8548"
+      },
+      {
+        "index": 4,
+        "name": "seed4022_mask030",
+        "checkpoint": "$REMOTE_REPO/runs/history_mask_pilot_v1_20261110/outputs/seed4022_mask030/pilot.pt",
+        "checkpoint_sha256": "e4d1d3c43e4f2db4ad02844a7524c2e6eda0893986b2478b0a9864c1805b529f"
+      }
+    ]
+  },
+  "gate_status": {
+    "gate_5_dev_mse_cleared": true,
+    "dev_mse_audit": "runs/history_mask_pilot_v1_20261110/dev_mse_audit.json"
+  }
+}

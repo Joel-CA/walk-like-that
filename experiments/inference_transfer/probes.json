@@ -1,0 +1,315 @@
+{
+  "fps": 30,
+  "past_frames": 10,
+  "future_frames": 20,
+  "diffusion_steps": 8,
+  "version": 1,
+  "seeds": [
+    101,
+    202,
+    303
+  ],
+  "memorized_segments": [
+    {
+      "style": "Neutral",
+      "filename": "Neutral/Neutral_FW.bvh",
+      "start": 829,
+      "reference_start": 679,
+      "reference_length": 150
+    },
+    {
+      "style": "Zombie",
+      "filename": "Zombie/Zombie_FW.bvh",
+      "start": 1081,
+      "reference_start": 931,
+      "reference_length": 150
+    }
+  ],
+  "memorized_horizon": 300,
+  "common_history": {
+    "filename": "Neutral/Neutral_FW.bvh",
+    "start": 1779
+  },
+  "cases": [
+    {
+      "id": 0,
+      "group": "memorized",
+      "style": "Neutral",
+      "filename": "Neutral/Neutral_FW.bvh",
+      "start": 829,
+      "reference": {
+        "filename": "Neutral/Neutral_FW.bvh",
+        "start": 679,
+        "length": 150
+      },
+      "wrong_reference": {
+        "filename": "Zombie/Zombie_FW.bvh",
+        "start": 931,
+        "length": 150
+      }
+    },
+    {
+      "id": 1,
+      "group": "memorized",
+      "style": "Neutral",
+      "filename": "Neutral/Neutral_FW.bvh",
+      "start": 969,
+      "reference": {
+        "filename": "Neutral/Neutral_FW.bvh",
+        "start": 679,
+        "length": 150
+      },
+      "wrong_reference": {
+        "filename": "Zombie/Zombie_FW.bvh",
+        "start": 931,
+        "length": 150
+      }
+    },
+    {
+      "id": 2,
+      "group": "memorized",
+      "style": "Neutral",
+      "filename": "Neutral/Neutral_FW.bvh",
+      "start": 1109,
+      "reference": {
+        "filename": "Neutral/Neutral_FW.bvh",
+        "start": 679,
+        "length": 150
+      },
+      "wrong_reference": {
+        "filename": "Zombie/Zombie_FW.bvh",
+        "start": 931,
+        "length": 150
+      }
+    },
+    {
+      "id": 3,
+      "group": "new_same_clip",
+      "style": "Neutral",
+      "filename": "Neutral/Neutral_FW.bvh",
+      "start": 0,
+      "reference": {
+        "filename": "Neutral/Neutral_FW.bvh",
+        "start": 679,
+        "length": 150
+      },
+      "wrong_reference": {
+        "filename": "Zombie/Zombie_FW.bvh",
+        "start": 931,
+        "length": 150
+      }
+    },
+    {
+      "id": 4,
+      "group": "new_same_clip",
+      "style": "Neutral",
+      "filename": "Neutral/Neutral_FW.bvh",
+      "start": 1500,
+      "reference": {
+        "filename": "Neutral/Neutral_FW.bvh",
+        "start": 679,
+        "length": 150
+      },
+      "wrong_reference": {
+        "filename": "Zombie/Zombie_FW.bvh",
+        "start": 931,
+        "length": 150
+      }
+    },
+    {
+      "id": 5,
+      "group": "new_same_clip",
+      "style": "Neutral",
+      "filename": "Neutral/Neutral_FW.bvh",
+      "start": 2500,
+      "reference": {
+        "filename": "Neutral/Neutral_FW.bvh",
+        "start": 679,
+        "length": 150
+      },
+      "wrong_reference": {
+        "filename": "Zombie/Zombie_FW.bvh",
+        "start": 931,
+        "length": 150
+      }
+    },
+    {
+      "id": 6,
+      "group": "new_action",
+      "style": "Neutral",
+      "filename": "Neutral/Neutral_BW.bvh",
+      "start": 500,
+      "reference": {
+        "filename": "Neutral/Neutral_FW.bvh",
+        "start": 679,
+        "length": 150
+      },
+      "wrong_reference": {
+        "filename": "Zombie/Zombie_FW.bvh",
+        "start": 931,
+        "length": 150
+      }
+    },
+    {
+      "id": 7,
+      "group": "new_action",
+      "style": "Neutral",
+      "filename": "Neutral/Neutral_BW.bvh",
+      "start": 1000,
+      "reference": {
+        "filename": "Neutral/Neutral_FW.bvh",
+        "start": 679,
+        "length": 150
+      },
+      "wrong_reference": {
+        "filename": "Zombie/Zombie_FW.bvh",
+        "start": 931,
+        "length": 150
+      }
+    },
+    {
+      "id": 8,
+      "group": "memorized",
+      "style": "Zombie",
+      "filename": "Zombie/Zombie_FW.bvh",
+      "start": 1081,
+      "reference": {
+        "filename": "Zombie/Zombie_FW.bvh",
+        "start": 931,
+        "length": 150
+      },
+      "wrong_reference": {
+        "filename": "Neutral/Neutral_FW.bvh",
+        "start": 679,
+        "length": 150
+      }
+    },
+    {
+      "id": 9,
+      "group": "memorized",
+      "style": "Zombie",
+      "filename": "Zombie/Zombie_FW.bvh",
+      "start": 1221,
+      "reference": {
+        "filename": "Zombie/Zombie_FW.bvh",
+        "start": 931,
+        "length": 150
+      },
+      "wrong_reference": {
+        "filename": "Neutral/Neutral_FW.bvh",
+        "start": 679,
+        "length": 150
+      }
+    },
+    {
+      "id": 10,
+      "group": "memorized",
+      "style": "Zombie",
+      "filename": "Zombie/Zombie_FW.bvh",
+      "start": 1361,
+      "reference": {
+        "filename": "Zombie/Zombie_FW.bvh",
+        "start": 931,
+        "length": 150
+      },
+      "wrong_reference": {
+        "filename": "Neutral/Neutral_FW.bvh",
+        "start": 679,
+        "length": 150
+      }
+    },
+    {
+      "id": 11,
+      "group": "new_same_clip",
+      "style": "Zombie",
+      "filename": "Zombie/Zombie_FW.bvh",
+      "start": 0,
+      "reference": {
+        "filename": "Zombie/Zombie_FW.bvh",
+        "start": 931,
+        "length": 150
+      },
+      "wrong_reference": {
+        "filename": "Neutral/Neutral_FW.bvh",
+        "start": 679,
+        "length": 150
+      }
+    },
+    {
+      "id": 12,
+      "group": "new_same_clip",
+      "style": "Zombie",
+      "filename": "Zombie/Zombie_FW.bvh",
+      "start": 1500,
+      "reference": {
+        "filename": "Zombie/Zombie_FW.bvh",
+        "start": 931,
+        "length": 150
+      },
+      "wrong_reference": {
+        "filename": "Neutral/Neutral_FW.bvh",
+        "start": 679,
+        "length": 150
+      }
+    },
+    {
+      "id": 13,
+      "group": "new_same_clip",
+      "style": "Zombie",
+      "filename": "Zombie/Zombie_FW.bvh",
+      "start": 2500,
+      "reference": {
+        "filename": "Zombie/Zombie_FW.bvh",
+        "start": 931,
+        "length": 150
+      },
+      "wrong_reference": {
+        "filename": "Neutral/Neutral_FW.bvh",
+        "start": 679,
+        "length": 150
+      }
+    },
+    {
+      "id": 14,
+      "group": "new_action",
+      "style": "Zombie",
+      "filename": "Zombie/Zombie_BW.bvh",
+      "start": 500,
+      "reference": {
+        "filename": "Zombie/Zombie_FW.bvh",
+        "start": 931,
+        "length": 150
+      },
+      "wrong_reference": {
+        "filename": "Neutral/Neutral_FW.bvh",
+        "start": 679,
+        "length": 150
+      }
+    },
+    {
+      "id": 15,
+      "group": "new_action",
+      "style": "Zombie",
+      "filename": "Zombie/Zombie_BW.bvh",
+      "start": 1000,
+      "reference": {
+        "filename": "Zombie/Zombie_FW.bvh",
+        "start": 931,
+        "length": 150
+      },
+      "wrong_reference": {
+        "filename": "Neutral/Neutral_FW.bvh",
+        "start": 679,
+        "length": 150
+      }
+    }
+  ],
+  "video_case_ids": [
+    0,
+    8,
+    3,
+    11,
+    6,
+    14
+  ]
+}

@@ -1,0 +1,56 @@
+# Bounded allocation runtime core
+
+**Current authorization (2026-10-26 17:38:37 UTC):** the user waived dedicated quota, bounded backing and formal confinement requirements for this evaluation. Ordinary directory writes with the existing 100 GiB software checks are authorized. Historical hard-enforcement blockers below are superseded by the [software-only authorization and remaining prelaunch checklist](FULL_EVALUATION_DECISION_V1.md#software-only-storage-authorization--2026-10-26-utc). The admission ledger remains standalone; no hard-cap guarantee is claimed.
+
+2026-10-26 UTC. [Runtime](../../scripts/slurm/reproduction_runtime.py) and [tests](../../tests/test_reproduction_runtime.py) connect the fixed [serial allocation definitions](SERIAL_ORCHESTRATION_V1.md) to generation commands and the bounded scoring wrapper. No jobs were submitted; this is a library with trusted hooks, not a live launcher.
+
+The runtime checks the actual running job identity, one node/task, four CPUs, 32 GiB, exact twelve/eight-hour limit and one V100/no GPU respectively. It uses the scheduler end time with a sixty-second shutdown reserve and one shared monotonic deadline. Each attempt directory is exclusive and retained after failure; completed child commands alone cannot mark an allocation complete. Signals and child timeouts retain failure evidence and kill the active child process group through the existing pilot subprocess helper. Environment and signal handlers are restored on exit.
+
+Each generation allocation uses its fixed ten-single/4,950-transition partition and its own new output directory. Semantic verification precedes generation; the exact-coverage audit must return complete counts and a matching durable inventory digest. CPU scoring requires ten distinct output roots and inventory paths and passes only the remaining budget to the existing scoring wrapper, which performs full pre/post coverage checks. Any hook, child, audit or scoring failure stops this attempt without retry.
+
+## Remaining launch prerequisites
+
+The core exposes trusted verification, audit and storage hook contracts. The verification/audit implementation described below now checks input semantics and shard payloads; the site integration must still verify the pinned concrete plan/runtime/source/input hashes, checkpoint and schedule semantics, CUDA identity, stopped predecessor writers and exact shard payloads. Hooks receive the shared deadline and must themselves use bounded processes. The pilot preflight contains Aeroplane/Akimbo assertions and cannot be reused unchanged for full shards. The audit must independently establish the fixed selected case identities, not just their counts.
+
+Storage checks now run periodically across stages as described below. Hard-cap protection, concrete plan/bundle pinning, Slurm entry point and fresh queue/accounting/receipt/resource/storage reconciliation remain prerequisites; the new adapters must be wired into that pinned entry point. There is intentionally no command-line launch entry point yet. Tests cannot certify real Slurm field formatting, site partition behavior or filesystem quotas.
+
+Validation: 166 tests passed across runtime, serial, pilot, scoring and scoring guard modules. After adding a real subprocess timeout regression, all 45 runtime tests passed. Coverage includes all eleven resource/deadline configurations, all ten exact command partitions, resource violations, expired deadlines, exclusive attempts, durable failures, environment restoration, scoring handoff and child timeout cleanup. No scientific source, existing experiment receipt or controller file was changed.
+
+## Bounded verification and audit adapters
+
+[Adapters](../../scripts/slurm/reproduction_adapters.py) now provide `Adapters(records).verify` and `.audit` for the runtime hooks. Instantiate once with a new records directory inside the runtime attempt, and pass those bound methods to `execute`. Each stage uses an exclusive directory, a fresh process, the shared allocation deadline and retained stdout/stderr/timing records. A failed stage cannot be retried using that directory. Thread/import environment settings are restored afterward; CPU verification hides CUDA.
+
+The plan retains the runtime's `snapshot`, `generation` and `scoring` sections. The scoring inputs must additionally contain checksummed `checkpoint` and `data_manifest` entries. All six generation input paths must be absolute and resolve to the corresponding scoring inputs. The scoring source manifest, inputs and provenance remain trusted pins supplied by the eventual approved bundle; these adapters do not approve a plan or establish bundle integrity themselves.
+
+Semantic verification checks source/input hashes before scientific imports or pickle/checkpoint loading, loads the model and accepted classifier on CPU, verifies final epoch99/937,700 updates/non-diagnostic status, applies the frozen data manifest, regenerates the schedule, derives the skeleton from the checkpoint and common-history motion, and rechecks input/source hashes afterward. Generation also requires one visible V100 and a successful CUDA tensor operation. Case selection comes from the exact fixed allocation ranges without the pilot's Aeroplane/Akimbo restrictions. CPU verification does not require future output inventories; the scoring wrapper validates all ten inventories separately.
+
+The shard audit rejects missing, extra and symlinked outputs, writes an exclusive initial inventory, and checks each selected case against the unchanged full schedule, frozen provenance and the existing payload guard. It rehashes payloads after validation to detect changes during inspection. Only all ten singles and 4,950 transitions from the selected allocation can pass. This is initial generation inventory creation, not permission to rebuild previously recorded scoring inventories. A failed audit retains its inventory without a completion record.
+
+Remaining gates: hard-cap storage protection and root pinning, pinned concrete plan/runtime bundle, exclusive filesystem ownership and stopped predecessor writers, the Slurm entry point, and fresh scheduler/accounting/receipt/resource/storage reconciliation. These adapters do not establish filesystem locks or protect against concurrent writers; the site integration must establish ownership. No live Slurm or CUDA execution occurred in this checkpoint. Semantic unit tests mock model loading; they test rejection/control flow, not actual frozen-checkpoint loading or hardware availability. Payload tests use synthetic arrays, and subprocess tests exercise actual deadline cleanup and pre-import rejection.
+
+Validation for the adapter checkpoint: **197 tests passed** across adapters, runtime, serial, pilot, scoring and scoring-guard modules (19.38s). All 95 frozen scientific snapshot hashes still match.
+
+
+## In-flight aggregate storage watchdog
+
+[Storage adapter](../../scripts/slurm/reproduction_storage.py) provides `StorageBudget(root)` for the runtime's storage hook. The existing canonical root must contain **all** additional evaluation outputs: ten generation attempts, verification/audit records, scoring attempt/views, logs and partial files. Immutable inputs and snapshot live outside it; the concrete site plan must pin this root and route every writer, including scheduler logs and temporary/cache outputs, into it. No baseline bytes are subtracted. Accounting sums the larger of logical size and allocated blocks for each entry, includes directory metadata, and conservatively counts hard links per name. Internal regular-file scoring symlinks count their own bytes without duplicating their targets. External/dangling/directory links, special files, nested filesystems, replaced roots and filesystem errors fail closed. Exclusive ownership remains necessary; this is not protection against hostile concurrent path replacement.
+
+The runtime checks before verification, between stages, before completion, and through a reserved main-thread Linux `SIGALRM` timer at most five seconds after each completed scan. Scans share the allocation deadline and do not recurse. A nonzero existing timer is rejected; handlers/timers are restored. A breach interrupts the current Python stage and unwinds existing generation/adapter/scoring child-process-group cleanup. Failures latch even if a nested wrapper catches the exception. The attempt retains failure/timing evidence and the last accounting sample when using `StorageBudget`; there is no retry. Following the authorized storage-budget amendment, the default abort threshold is 100 GiB and the filesystem available-space reserve is 1 GiB; both can be made more conservative without increasing approval.
+
+**This is periodic breach detection, not a hard filesystem quota.** Writes can exceed the threshold during a scan or between scans; final failure evidence also needs headroom. Filesystem availability is not the user's quota. Before launch, site integration must establish a hard output quota or a justified conservative stop threshold covering maximum write growth, scan/termination delay and final records. No such site guarantee has been established here. This remains an explicit prelaunch blocker alongside root/bundle pinning and fresh reconciliation; no evaluation has launched.
+
+Validation: 210 targeted tests across storage, runtime, adapters, serial, pilot, scoring and coverage guards. New tests cover aggregate prior/partial/log/scoring accounting, sparse files, unsafe links/entries, free-space/deadline/root failures, timer ownership/restoration, interruption in each runtime stage, and actual generation/scoring subprocess cleanup with a caught-but-latched storage failure. No live filesystem quota, cluster or CUDA test was performed.
+
+
+## Live Slurm allocation entry point
+
+[Entry point](../../scripts/slurm/reproduction_entrypoint.py) and [runner script](../../scripts/slurm/reproduction_runner.sh) provide the executable interface for serial full-evaluation Slurm jobs on cluster.
+
+- Sanitizes ambient `SBATCH_*` environment overrides to prevent child process contamination.
+- Accepts the allocation key (`generation_00` .. `generation_09`, `scoring`), canonical evaluation root, pinned execution plan path, and optional attempt directory, job ID, and raw allocation string/file overrides for offline validation.
+- In live Slurm execution, queries `scontrol show job -o $SLURM_JOB_ID` with a 15-second timeout and validates running allocation resources against approved limits.
+- Automatically creates exclusive per-attempt directories under `<root>/attempts/<key>_<job_id>`.
+- Wires `StorageBudget(root, limit=100 GiB, reserve=1 GiB)` and bounded `Adapters(attempt/'records')` (`.verify` and `.audit`) directly into `reproduction_runtime.execute`.
+- Returns exit code 0 on verified completion and exit code 1 on failure.
+
+Validation: **11 targeted entrypoint tests passed** (`tests/test_reproduction_entrypoint.py`), covering environment sanitization, raw allocation queries and overrides, input validation, attempt exclusivity, and execution wiring with `StorageBudget` and `Adapters`. **164 targeted tests passed in 3.06s** across all reproduction modules; **353 repository tests passed** (0 failures). No jobs were submitted.

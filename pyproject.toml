@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "walk-like-that"
+version = "0.1.0"
+description = "Example-driven diffusion locomotion in PyTorch"
+requires-python = ">=3.10"
+
+[project.scripts]
+walk-like-that = "walk_like_that.main:main"
+
+[tool.setuptools.packages.find]
+include = ["walk_like_that*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

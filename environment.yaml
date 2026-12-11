@@ -1,0 +1,18 @@
+name: walk-like-that
+channels:
+  - conda-forge
+dependencies:
+  - python=3.10
+  - pip
+  - numpy<2
+  - scipy
+  - pyyaml
+  - tqdm
+  - matplotlib
+  - pytest
+  - pip:
+      - torch==2.5.1
+      - tensorboard
+      - wandb>=0.19,<1
+      - mujoco==3.2.7
+      - -e .

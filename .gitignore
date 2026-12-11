@@ -1,0 +1,38 @@
+# Operating System Files
+.DS_Store
+Thumbs.db
+
+# Logs and databases
+*.log
+*.sqlite
+
+# Environment variables
+.env
+.env.local
+
+# Node / Dependencies (if applicable)
+node_modules/
+dist/
+build/
+
+# Python (if applicable)
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.mamba/
+.envs/
+/data/
+/runs/
+/checkpoints/
+*.egg-info/
+.pytest_cache/
+wandb/
+/Walk_Like_This_Corl.pdf
+
+# Personal reference videos stay local.
+/experiments/*.mp4
+/SMPL_python*
+
+# Licensed source body-model downloads (canonical copies live in ignored data/).
+/SMPL*.npz

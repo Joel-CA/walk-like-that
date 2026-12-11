@@ -1,0 +1,55 @@
+{
+  "version": 1,
+  "status": "frozen_with_limitations",
+  "review_date": "2026-10-23",
+  "checkpoint_sha256": "3b115bce6309c2a992df64876c6ca57273c634db6614601cf53015d8d84f8b66",
+  "classifier_manifest_sha256": "cfcfbccd318b59a89f02edae006de19fd3297f34c0fe1d337200fd8cecdfaeee",
+  "selected_epoch": 16,
+  "validation_macro_accuracy": 0.9124706983566284,
+  "test_macro_accuracy": 0.8962590098381042,
+  "dataset_identity": {
+    "content_sha256": "304dbc22700e1af8c97fa3eb4a11238a7ef49b99dde7e68590baea78701a0c93",
+    "skeleton_sha256": "94c122af605e5e958dce3709136c13d8b100aa30e50db6fc9b7c3348f4505559"
+  },
+  "dataset_sha256_allowlist": [
+    "62f9d5562a76fa716d38f8f5591969d5bd6fab664f85b3b3b45435c13aa62e84",
+    "80112a723e5eb764bdee160032c916693e3c347006c8cb457dc5d263381d3878"
+  ],
+  "dataset_alias_verification": "Both full numerical/preprocessing content and skeleton hashes recomputed locally and on cluster, 2026-10-23",
+  "test_styles_below_50_percent": [
+    "Crouched",
+    "Kick",
+    "Rushed",
+    "SpinAntiClock",
+    "StartStop",
+    "TwoFootJump",
+    "WiggleHips"
+  ],
+  "test_styles_below_80_percent": [
+    "Crouched",
+    "CrowdAvoidance",
+    "FairySteps",
+    "Followed",
+    "Kick",
+    "LimpLeft",
+    "LimpRight",
+    "OnPhoneLeft",
+    "Proud",
+    "Rushed",
+    "SpinAntiClock",
+    "StartStop",
+    "TogetherStep",
+    "TwoFootJump",
+    "WiggleHips",
+    "WildLegs"
+  ],
+  "use": "fixed comparative metric; report all styles and real-data classifier accuracy; no test-driven retraining or style exclusions",
+  "limitations": [
+    "one held-out clip per style; movement-type imbalance",
+    "short-window classifier misses several styles",
+    "FID and transition success inherit classifier limitations",
+    "no claim of paper-score equivalence"
+  ],
+  "report_sha256": "5173bdce91a0c402c60e64362765fadafe363e9e26c7095fa0ef51c945eee36e",
+  "wandb_url": "https://wandb.ai/<wandb-entity>/walk-like-that/runs/5vr9pd9t"
+}

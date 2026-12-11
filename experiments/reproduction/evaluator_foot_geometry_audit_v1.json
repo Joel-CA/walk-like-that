@@ -1,0 +1,212 @@
+{
+  "audit_name": "evaluator_foot_geometry_audit_v1",
+  "date": "2026-10-29",
+  "paper_protocol": {
+    "reference": "Walk Like This (CoRL 2024), Appendix A.3",
+    "quote": "We compute foot sliding by measuring foot movement under estimated contact where a foot is classified as in contact if its heel height is less than 1 cm.",
+    "table_2_reported_ft_sliding_cm_per_frame": {
+      "CAMDM": 0.71,
+      "Ours": 0.66,
+      "CAMDM_Bias": 0.9,
+      "Ours_CFG": 0.98,
+      "Ours_Bias": 0.93
+    }
+  },
+  "dataset_skeleton_facts": {
+    "dataset": "data/100style.pkl",
+    "total_joints": 23,
+    "lower_extremity_joints": [
+      "RightHip",
+      "RightKnee",
+      "RightAnkle",
+      "RightToe",
+      "LeftHip",
+      "LeftKnee",
+      "LeftAnkle",
+      "LeftToe"
+    ],
+    "heel_joint_present": false,
+    "ankle_to_toe_offset_meters": [
+      0.19151588,
+      0.0,
+      -0.0969983
+    ],
+    "evaluator_selected_feet_indices": [
+      17,
+      21
+    ],
+    "evaluator_selected_feet_names": [
+      "RightAnkle",
+      "LeftAnkle"
+    ],
+    "evaluator_threshold_meters": 0.01
+  },
+  "real_motion_height_stats": {
+    "clips_audited": 51,
+    "total_joint_frames": 216642,
+    "ankle_z_meters": {
+      "min": 0.0994,
+      "p01": 0.1134,
+      "p05": 0.1159,
+      "p10": 0.1171,
+      "p25": 0.1214,
+      "p50": 0.1413,
+      "mean": 0.1585
+    },
+    "toe_z_meters": {
+      "min": -0.0234,
+      "p01": 0.0062,
+      "p05": 0.0147,
+      "p10": 0.0172,
+      "p25": 0.0196,
+      "p50": 0.0229,
+      "mean": 0.0414
+    },
+    "threshold_sweep": {
+      "0.01": {
+        "ankle_contact_pct": 0.0,
+        "ankle_v_cm_f": null,
+        "toe_contact_pct": 2.04,
+        "toe_v_cm_f": 1.46
+      },
+      "0.02": {
+        "ankle_contact_pct": 0.0,
+        "ankle_v_cm_f": null,
+        "toe_contact_pct": 30.27,
+        "toe_v_cm_f": 0.57
+      },
+      "0.025": {
+        "ankle_contact_pct": 0.0,
+        "ankle_v_cm_f": null,
+        "toe_contact_pct": 56.49,
+        "toe_v_cm_f": 0.55
+      },
+      "0.03": {
+        "ankle_contact_pct": 0.0,
+        "ankle_v_cm_f": null,
+        "toe_contact_pct": 63.13,
+        "toe_v_cm_f": 0.76
+      },
+      "0.04": {
+        "ankle_contact_pct": 0.0,
+        "ankle_v_cm_f": null,
+        "toe_contact_pct": 71.9,
+        "toe_v_cm_f": 1.25
+      },
+      "0.05": {
+        "ankle_contact_pct": 0.0,
+        "ankle_v_cm_f": null,
+        "toe_contact_pct": 79.37,
+        "toe_v_cm_f": 1.68
+      },
+      "0.10": {
+        "ankle_contact_pct": 0.0,
+        "ankle_v_cm_f": 3.92,
+        "toe_contact_pct": 94.12,
+        "toe_v_cm_f": 2.41
+      },
+      "0.12": {
+        "ankle_contact_pct": 20.27,
+        "ankle_v_cm_f": 0.15,
+        "toe_contact_pct": 95.65,
+        "toe_v_cm_f": 2.47
+      },
+      "0.13": {
+        "ankle_contact_pct": 39.68,
+        "ankle_v_cm_f": 0.25,
+        "toe_contact_pct": 96.22,
+        "toe_v_cm_f": 2.49
+      },
+      "0.14": {
+        "ankle_contact_pct": 48.8,
+        "ankle_v_cm_f": 0.46,
+        "toe_contact_pct": 96.7,
+        "toe_v_cm_f": 2.51
+      }
+    }
+  },
+  "generated_rollout_height_stats": {
+    "artifact": "runs/carc/reproduction_budget_pilot_v1/payload_validation/outputs/single/single_000.npz",
+    "total_joint_frames": 71998,
+    "ankle_z_meters": {
+      "min": 0.1059,
+      "p01": 0.11,
+      "p05": 0.1112,
+      "p10": 0.1125,
+      "p25": 0.1155,
+      "p50": 0.1204,
+      "mean": 0.1283
+    },
+    "toe_z_meters": {
+      "min": -0.0015,
+      "p01": 0.0034,
+      "p05": 0.0082,
+      "p10": 0.0113,
+      "p25": 0.0159,
+      "p50": 0.019,
+      "mean": 0.0193
+    },
+    "threshold_sweep": {
+      "0.01": {
+        "ankle_contact_pct": 0.0,
+        "ankle_v_cm_f": null,
+        "toe_contact_pct": 7.54,
+        "toe_v_cm_f": 2.25
+      },
+      "0.02": {
+        "ankle_contact_pct": 0.0,
+        "ankle_v_cm_f": null,
+        "toe_contact_pct": 61.13,
+        "toe_v_cm_f": 1.98
+      },
+      "0.025": {
+        "ankle_contact_pct": 0.0,
+        "ankle_v_cm_f": null,
+        "toe_contact_pct": 88.07,
+        "toe_v_cm_f": 1.96
+      },
+      "0.03": {
+        "ankle_contact_pct": 0.0,
+        "ankle_v_cm_f": null,
+        "toe_contact_pct": 94.0,
+        "toe_v_cm_f": 2.05
+      },
+      "0.04": {
+        "ankle_contact_pct": 0.0,
+        "ankle_v_cm_f": null,
+        "toe_contact_pct": 97.87,
+        "toe_v_cm_f": 2.15
+      },
+      "0.05": {
+        "ankle_contact_pct": 0.0,
+        "ankle_v_cm_f": null,
+        "toe_contact_pct": 99.38,
+        "toe_v_cm_f": 2.2
+      },
+      "0.10": {
+        "ankle_contact_pct": 0.0,
+        "ankle_v_cm_f": null,
+        "toe_contact_pct": 100.0,
+        "toe_v_cm_f": 2.22
+      },
+      "0.12": {
+        "ankle_contact_pct": 48.28,
+        "ankle_v_cm_f": 1.22,
+        "toe_contact_pct": 100.0,
+        "toe_v_cm_f": 2.22
+      },
+      "0.13": {
+        "ankle_contact_pct": 73.5,
+        "ankle_v_cm_f": 1.53,
+        "toe_contact_pct": 100.0,
+        "toe_v_cm_f": 2.22
+      },
+      "0.14": {
+        "ankle_contact_pct": 82.39,
+        "ankle_v_cm_f": 1.69,
+        "toe_contact_pct": 100.0,
+        "toe_v_cm_f": 2.22
+      }
+    }
+  }
+}

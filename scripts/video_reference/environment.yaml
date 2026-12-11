@@ -1,0 +1,19 @@
+# Run conda env create -f scripts/video_reference/environment.yaml from repo root.
+# Isolated from locomotion's torch 2.5 environment. Mirrors pinned GVHMR requirements.
+name: walk-like-that-gvhmr
+channels:
+  - conda-forge
+  - nodefaults
+dependencies:
+  - python=3.10
+  - pip
+  - setuptools=69.5.1
+  - wheel
+  - cython<3
+  - ffmpeg
+  - numpy=1.23.5
+  - scipy=1.10
+  - pip:
+      - -c constraints.txt
+      - -r ../../external/GVHMR/requirements.txt
+      - -e ../../external/GVHMR

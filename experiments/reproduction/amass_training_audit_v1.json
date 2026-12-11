@@ -1,0 +1,248 @@
+{
+  "date": "2026-10-31",
+  "job": 13606695,
+  "wandb_run": "<wandb-entity>/walk-like-that/v0j4ub7z",
+  "status": "cancelled_with_user_approval",
+  "preserved_checkpoint_sha256": "e33fe3a764675fc65ea8de57d996a74a861ce04e088e7a131503a6909986e46a",
+  "checkpoint": {
+    "completed_epochs": 25,
+    "step": 614000,
+    "keys": [
+      "model",
+      "optimizer",
+      "config",
+      "objective",
+      "dataset_sha256",
+      "data_protocol_sha256",
+      "diagnostic_only",
+      "parents",
+      "joint_names",
+      "offsets",
+      "styles",
+      "holdout_styles",
+      "epoch",
+      "step",
+      "fork_seed",
+      "wandb",
+      "torch_rng",
+      "numpy_rng",
+      "python_rng",
+      "cuda_rng"
+    ],
+    "holdouts": [
+      "Aeroplane",
+      "Dinosaur"
+    ],
+    "protocol": null
+  },
+  "duplicates": {
+    "matching_paths": 110,
+    "identical_motion_payloads": 110
+  },
+  "pickle": {
+    "fps": 30,
+    "holdout_styles": [
+      "Aeroplane",
+      "Dinosaur"
+    ],
+    "training_clips": 794,
+    "training_styles": 98,
+    "all_clips": 810
+  },
+  "coverage": {
+    "style_windows": 392947,
+    "amass_windows": 346393,
+    "used_amass_windows": 346393,
+    "trials": 11610,
+    "total_by_subset": {
+      "BioMotionLab_NTroje": 86683,
+      "BMLmovi": 26134,
+      "CMU": 94274,
+      "KIT": 108907,
+      "MPI_HDM05": 25497,
+      "Transitions": 2449,
+      "Transitions_mocap": 2449
+    },
+    "used_by_subset": {
+      "BioMotionLab_NTroje": 86683,
+      "BMLmovi": 26134,
+      "CMU": 94274,
+      "KIT": 108907,
+      "MPI_HDM05": 25497,
+      "Transitions": 2449,
+      "Transitions_mocap": 2449
+    },
+    "trials_by_subset": {
+      "BioMotionLab_NTroje": 3061,
+      "BMLmovi": 1801,
+      "CMU": 2082,
+      "KIT": 4231,
+      "MPI_HDM05": 215,
+      "Transitions": 110,
+      "Transitions_mocap": 110
+    },
+    "used_trials_by_subset": {
+      "BioMotionLab_NTroje": 3042,
+      "BMLmovi": 1801,
+      "CMU": 2066,
+      "KIT": 4217,
+      "MPI_HDM05": 214,
+      "Transitions": 110,
+      "Transitions_mocap": 110
+    },
+    "repeated_prefix_windows_per_epoch": 46554,
+    "actual_biomotion_samples_per_epoch": 133237
+  },
+  "axis_probes": [
+    {
+      "file": "data/amass/extracted/HumanEva/S1/Walking_3_poses.npz",
+      "gender": "female",
+      "beta_count": 16,
+      "translation_range_xyz_m": [
+        2.103209746579306,
+        1.8924361786347512,
+        0.06111897536555577
+      ],
+      "current": {
+        "pelvis_height_range_m": [
+          0.22589479386806488,
+          2.05423903465271
+        ],
+        "median_head_above_pelvis_m": -0.0038553476333618164
+      },
+      "axis_only": {
+        "pelvis_height_range_m": [
+          0.9604190587997437,
+          1.0192573070526123
+        ],
+        "median_head_above_pelvis_m": 0.6332334280014038
+      }
+    },
+    {
+      "file": "data/amass/extracted/HumanEva/S2/Walking_1_poses.npz",
+      "gender": "male",
+      "beta_count": 16,
+      "translation_range_xyz_m": [
+        1.6024367718156753,
+        1.3868841747415965,
+        0.03276062375348854
+      ],
+      "current": {
+        "pelvis_height_range_m": [
+          0.18881851434707642,
+          1.5287437438964844
+        ],
+        "median_head_above_pelvis_m": -0.008764147758483887
+      },
+      "axis_only": {
+        "pelvis_height_range_m": [
+          0.952472448348999,
+          0.983763575553894
+        ],
+        "median_head_above_pelvis_m": 0.6346020698547363
+      }
+    },
+    {
+      "file": "data/amass/extracted/HumanEva/S2/Walking_3_poses.npz",
+      "gender": "male",
+      "beta_count": 16,
+      "translation_range_xyz_m": [
+        1.542907570900099,
+        1.4078090138836257,
+        0.03572310275007706
+      ],
+      "current": {
+        "pelvis_height_range_m": [
+          0.18498870730400085,
+          1.5446598529815674
+        ],
+        "median_head_above_pelvis_m": 0.0008264780044555664
+      },
+      "axis_only": {
+        "pelvis_height_range_m": [
+          0.9522616267204285,
+          0.9866673350334167
+        ],
+        "median_head_above_pelvis_m": 0.6347478032112122
+      }
+    }
+  ],
+  "loader_probes": {
+    "balanced": {
+      "style": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "amass": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ]
+    },
+    "ratio": {
+      "style": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ],
+      "amass": [
+        0,
+        2,
+        4,
+        6,
+        8,
+        10,
+        12,
+        14,
+        16,
+        18
+      ]
+    },
+    "wrong_fps_accepted": true
+  },
+  "wandb": {
+    "training_windows": 785894,
+    "training_clips": 794,
+    "amass_windows": 346393,
+    "holdout_styles": [
+      "Aeroplane",
+      "Dinosaur"
+    ],
+    "data_protocol_sha256": null,
+    "dataset_sampling_mode": "balanced",
+    "amass_ratio": 0.5,
+    "amass_data_path": "$CLUSTER_SCRATCH/amass/canonical_j23",
+    "epochs": 100,
+    "fps": 30
+  },
+  "actual_cache_probe": {
+    "file": "BioMotionLab_NTroje/rub001/0000_treadmill_norm_poses.npz",
+    "frames": 437,
+    "pelvis_height_min_m": 0.10973406,
+    "pelvis_height_max_m": 0.14907181,
+    "median_head_above_pelvis_m": -0.0040272623
+  },
+  "sources": {
+    "walk_like_that/data/preprocess_amass.py": "d0139df36f9f84575a03244fdf24f0db77169f508df7f80bf5ff3abcdf3febe8",
+    "walk_like_that/data/dataset.py": "730578ab7147e373c06b472cc2de16af73abc9101674b629971c474658c7a306",
+    "walk_like_that/train_diffusion.py": "d1c34d6fa5ce5076edbfc7feb45ad4f5f52b9190fd4fae5560074827aa414f50"
+  },
+  "existing_tests": "12 passed (tests/test_amass_preprocessing.py tests/test_cross_dataset.py); these do not detect the demonstrated correctness failures"
+}

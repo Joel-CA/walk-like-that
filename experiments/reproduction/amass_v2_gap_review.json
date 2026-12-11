@@ -1,0 +1,323 @@
+{
+  "manifest_sha256": "714deeaf8d96c47108aeab13063eef36fe1baa9ace43a448c78f3d459d3c7ae3",
+  "status": "complete",
+  "entries": 11500,
+  "origins": 11500,
+  "unique_by_subset": {
+    "BMLmovi": 1801,
+    "BioMotionLab_NTroje": 3061,
+    "CMU": 2082,
+    "KIT": 4231,
+    "MPI_HDM05": 215,
+    "Transitions_mocap": 110
+  },
+  "origins_by_subset": {
+    "BMLmovi": 1801,
+    "BioMotionLab_NTroje": 3061,
+    "CMU": 2082,
+    "KIT": 4231,
+    "MPI_HDM05": 215,
+    "Transitions_mocap": 110
+  },
+  "windows_by_subset": {
+    "BMLmovi": 26134,
+    "BioMotionLab_NTroje": 86683,
+    "CMU": 94274,
+    "KIT": 108907,
+    "MPI_HDM05": 25497,
+    "Transitions_mocap": 2449
+  },
+  "genders": {
+    "male": 6813,
+    "female": 4687
+  },
+  "body_models": {
+    "be42bff1ff0589cf0467893bcfbbeb3f9b533ba151031c8cdfb64ca1dcb34947": 6813,
+    "fc10da26f7fc1d5a913c1fba57ed67a84ab9c55e5391c653c983d57acf1a39d2": 4687
+  },
+  "errors": [
+    {
+      "path": "KIT/9/WalkingStraightBackwards08_poses.npz",
+      "error": "Invalid AMASS translation/length",
+      "sha256": "bd011ff106991abce4db951ba747ff061438539bddfd099ff37c24105480df70",
+      "poses": {
+        "shape": [
+          1,
+          156
+        ],
+        "dtype": "float64",
+        "finite": true,
+        "nonfinite": 0
+      },
+      "trans": {
+        "shape": [
+          1,
+          3
+        ],
+        "dtype": "float64",
+        "finite": true,
+        "nonfinite": 0
+      },
+      "betas": {
+        "shape": [
+          16
+        ],
+        "dtype": "float64",
+        "finite": true,
+        "nonfinite": 0
+      },
+      "mocap_framerate": {
+        "shape": [],
+        "dtype": "float64",
+        "finite": true,
+        "nonfinite": 0,
+        "value": 100.0
+      },
+      "gender": {
+        "shape": [],
+        "dtype": "<U4",
+        "value": "male"
+      }
+    }
+  ],
+  "duplicate_aliases": 0,
+  "geometry_checks": [
+    {
+      "source": "BMLmovi/Subject_39_F_MoSh/Subject_39_F_2_poses.npz",
+      "frames": 225,
+      "max_cache_quaternion_difference": 0.0,
+      "max_cache_root_difference_m": 0.0,
+      "max_vertical_displacement_error_m": 1.0796267524426639e-07,
+      "median_head_above_pelvis_m": 0.5534229278564453,
+      "pelvis_height_range_m": [
+        0.9544254541397095,
+        1.0055581331253052
+      ],
+      "minimum_toe_height_m": -5.960464477539063e-08
+    },
+    {
+      "source": "BMLmovi/Subject_69_F_MoSh/Subject_69_F_3_poses.npz",
+      "frames": 97,
+      "max_cache_quaternion_difference": 0.0,
+      "max_cache_root_difference_m": 0.0,
+      "max_vertical_displacement_error_m": 4.7732277019818525e-08,
+      "median_head_above_pelvis_m": 0.5873816609382629,
+      "pelvis_height_range_m": [
+        0.9345698356628418,
+        0.9377828240394592
+      ],
+      "minimum_toe_height_m": -5.21540641784668e-08
+    },
+    {
+      "source": "BioMotionLab_NTroje/rub067/0007_normal_walk3_poses.npz",
+      "frames": 118,
+      "max_cache_quaternion_difference": 0.0,
+      "max_cache_root_difference_m": 0.0,
+      "max_vertical_displacement_error_m": 1.3389495234772397e-07,
+      "median_head_above_pelvis_m": 0.5762131214141846,
+      "pelvis_height_range_m": [
+        0.8762950897216797,
+        0.969923734664917
+      ],
+      "minimum_toe_height_m": 5.960464477539063e-08
+    },
+    {
+      "source": "BioMotionLab_NTroje/rub038/0007_normal_walk3_poses.npz",
+      "frames": 120,
+      "max_cache_quaternion_difference": 0.0,
+      "max_cache_root_difference_m": 0.0,
+      "max_vertical_displacement_error_m": 8.533646678188234e-08,
+      "median_head_above_pelvis_m": 0.5707035064697266,
+      "pelvis_height_range_m": [
+        0.8811233043670654,
+        1.0001296997070312
+      ],
+      "minimum_toe_height_m": -8.940696716308594e-08
+    },
+    {
+      "source": "CMU/83/83_31_poses.npz",
+      "frames": 234,
+      "max_cache_quaternion_difference": 0.0,
+      "max_cache_root_difference_m": 0.0,
+      "max_vertical_displacement_error_m": 1.2195174781126639e-07,
+      "median_head_above_pelvis_m": 0.5855076909065247,
+      "pelvis_height_range_m": [
+        0.9067028760910034,
+        1.5295528173446655
+      ],
+      "minimum_toe_height_m": 1.4901161193847656e-08
+    },
+    {
+      "source": "CMU/102/102_17_poses.npz",
+      "frames": 44,
+      "max_cache_quaternion_difference": 0.0,
+      "max_cache_root_difference_m": 0.0,
+      "max_vertical_displacement_error_m": 9.336117501312913e-08,
+      "median_head_above_pelvis_m": 0.4600866436958313,
+      "pelvis_height_range_m": [
+        0.737267017364502,
+        1.0017259120941162
+      ],
+      "minimum_toe_height_m": 1.4901161193847656e-08
+    },
+    {
+      "source": "KIT/8/WalkInClockwiseCircle09_poses.npz",
+      "frames": 248,
+      "max_cache_quaternion_difference": 0.0,
+      "max_cache_root_difference_m": 0.0,
+      "max_vertical_displacement_error_m": 9.66575164351724e-08,
+      "median_head_above_pelvis_m": 0.5967600345611572,
+      "pelvis_height_range_m": [
+        0.8901591897010803,
+        0.9549780488014221
+      ],
+      "minimum_toe_height_m": 3.725290298461914e-08
+    },
+    {
+      "source": "KIT/317/walking_fast09_poses.npz",
+      "frames": 151,
+      "max_cache_quaternion_difference": 0.0,
+      "max_cache_root_difference_m": 0.0,
+      "max_vertical_displacement_error_m": 7.49233290964213e-08,
+      "median_head_above_pelvis_m": 0.6101299524307251,
+      "pelvis_height_range_m": [
+        0.8633248805999756,
+        0.9498592615127563
+      ],
+      "minimum_toe_height_m": -8.940696716308594e-08
+    },
+    {
+      "source": "MPI_HDM05/tr/HDM_tr_05-02_01_120_poses.npz",
+      "frames": 423,
+      "max_cache_quaternion_difference": 0.0,
+      "max_cache_root_difference_m": 0.0,
+      "max_vertical_displacement_error_m": 8.955903629814799e-08,
+      "median_head_above_pelvis_m": 0.5997458696365356,
+      "pelvis_height_range_m": [
+        0.361111044883728,
+        0.956822395324707
+      ],
+      "minimum_toe_height_m": 0.0
+    },
+    {
+      "source": "MPI_HDM05/bk/HDM_bk_03-05_02_120_poses.npz",
+      "frames": 1160,
+      "max_cache_quaternion_difference": 0.0,
+      "max_cache_root_difference_m": 0.0,
+      "max_vertical_displacement_error_m": 8.012739161067373e-08,
+      "median_head_above_pelvis_m": 0.5706720948219299,
+      "pelvis_height_range_m": [
+        0.403404176235199,
+        1.1850309371948242
+      ],
+      "minimum_toe_height_m": 0.0
+    },
+    {
+      "source": "Transitions_mocap/mazen_c3d/jumpinplace_walkbackwards_poses.npz",
+      "frames": 298,
+      "max_cache_quaternion_difference": 5.551115123125783e-17,
+      "max_cache_root_difference_m": 0.0,
+      "max_vertical_displacement_error_m": 9.195526806671239e-08,
+      "median_head_above_pelvis_m": 0.5928227305412292,
+      "pelvis_height_range_m": [
+        0.6441217660903931,
+        1.362220287322998
+      ],
+      "minimum_toe_height_m": 0.0
+    },
+    {
+      "source": "Transitions_mocap/mazen_c3d/kick_walk_poses.npz",
+      "frames": 291,
+      "max_cache_quaternion_difference": 5.398812974381294e-17,
+      "max_cache_root_difference_m": 0.0,
+      "max_vertical_displacement_error_m": 9.482785889858292e-08,
+      "median_head_above_pelvis_m": 0.5910785794258118,
+      "pelvis_height_range_m": [
+        0.8550487160682678,
+        0.9959754347801208
+      ],
+      "minimum_toe_height_m": 2.9802322387695312e-08
+    }
+  ],
+  "development_proposal": {
+    "status": "PROPOSAL_NOT_APPLIED",
+    "source_manifest_sha256": "714deeaf8d96c47108aeab13063eef36fe1baa9ace43a448c78f3d459d3c7ae3",
+    "rule": "Hash-rank source folders; reserve ceil(5%) with minimum one when multiple folders exist. Single-folder Transitions remains training-only. Folder identities require validation as subject groups before claiming subject independence.",
+    "subsets": [
+      {
+        "subset": "BMLmovi",
+        "total_groups": 86,
+        "development_groups": [
+          "Subject_56_F_MoSh",
+          "Subject_53_F_MoSh",
+          "Subject_75_F_MoSh",
+          "Subject_72_F_MoSh",
+          "Subject_9_F_MoSh"
+        ],
+        "development_clips": 105,
+        "train_clips": 1696,
+        "development_windows": 1646
+      },
+      {
+        "subset": "BioMotionLab_NTroje",
+        "total_groups": 111,
+        "development_groups": [
+          "rub069",
+          "rub009",
+          "rub044",
+          "rub034",
+          "rub007",
+          "rub098"
+        ],
+        "development_clips": 171,
+        "train_clips": 2890,
+        "development_windows": 4521
+      },
+      {
+        "subset": "CMU",
+        "total_groups": 102,
+        "development_groups": [
+          "27",
+          "87",
+          "09",
+          "89",
+          "43",
+          "122"
+        ],
+        "development_clips": 97,
+        "train_clips": 1985,
+        "development_windows": 2199
+      },
+      {
+        "subset": "KIT",
+        "total_groups": 55,
+        "development_groups": [
+          "9",
+          "551",
+          "675"
+        ],
+        "development_clips": 391,
+        "train_clips": 3840,
+        "development_windows": 12840
+      },
+      {
+        "subset": "MPI_HDM05",
+        "total_groups": 4,
+        "development_groups": [
+          "tr"
+        ],
+        "development_clips": 54,
+        "train_clips": 161,
+        "development_windows": 6650
+      },
+      {
+        "subset": "Transitions_mocap",
+        "total_groups": 1,
+        "development_groups": [],
+        "development_clips": 0,
+        "train_clips": 110,
+        "development_windows": 0
+      }
+    ]
+  }
+}

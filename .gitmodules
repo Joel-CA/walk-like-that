@@ -1,0 +1,6 @@
+[submodule "external/CAMDM"]
+	path = external/CAMDM
+	url = https://github.com/AIGAnimation/CAMDM.git
+[submodule "external/GVHMR"]
+	path = external/GVHMR
+	url = https://github.com/zju3dv/GVHMR.git

@@ -1,0 +1,825 @@
+{
+  "val_test": {
+    "mean": 1286.911202297511,
+    "median": 885.5061313272727,
+    "std": 1338.3130745876267,
+    "min": 225.1047985675567,
+    "max": 8118.855520108497
+  },
+  "train_test": {
+    "mean": 891.9475143847969,
+    "median": 563.8041464243195,
+    "std": 911.1894781020992,
+    "min": 81.15338820818249,
+    "max": 5939.902527818842
+  },
+  "train_val": {
+    "mean": 880.2699106781355,
+    "median": 617.2189578600263,
+    "std": 873.4907741001886,
+    "min": 109.0487501934897,
+    "max": 4895.854431720029
+  },
+  "styles": {
+    "Aeroplane": {
+      "val_test_fid": 268.64024868593754,
+      "train_test_fid": 307.862062839081,
+      "train_val_fid": 359.73261020942573,
+      "val_windows": 549,
+      "test_windows": 441,
+      "train_windows": 1495
+    },
+    "Akimbo": {
+      "val_test_fid": 250.03581711118642,
+      "train_test_fid": 409.3416652515797,
+      "train_val_fid": 574.7476249599083,
+      "val_windows": 274,
+      "test_windows": 285,
+      "train_windows": 1682
+    },
+    "Angry": {
+      "val_test_fid": 594.9486109234944,
+      "train_test_fid": 689.7046377825532,
+      "train_val_fid": 633.0047696379343,
+      "val_windows": 111,
+      "test_windows": 217,
+      "train_windows": 1283
+    },
+    "ArmsAboveHead": {
+      "val_test_fid": 1204.7566836015587,
+      "train_test_fid": 548.5812645938757,
+      "train_val_fid": 417.18532483579867,
+      "val_windows": 201,
+      "test_windows": 64,
+      "train_windows": 1778
+    },
+    "ArmsBehindBack": {
+      "val_test_fid": 1104.3648959593497,
+      "train_test_fid": 676.3305182348311,
+      "train_val_fid": 1147.1272760710485,
+      "val_windows": 252,
+      "test_windows": 435,
+      "train_windows": 1470
+    },
+    "ArmsBySide": {
+      "val_test_fid": 1389.6785314332662,
+      "train_test_fid": 1192.6878482225136,
+      "train_val_fid": 172.24092569688798,
+      "val_windows": 371,
+      "test_windows": 47,
+      "train_windows": 1742
+    },
+    "ArmsFolded": {
+      "val_test_fid": 956.0827221516089,
+      "train_test_fid": 1100.0174374217513,
+      "train_val_fid": 312.74119821148656,
+      "val_windows": 430,
+      "test_windows": 64,
+      "train_windows": 1719
+    },
+    "Balance": {
+      "val_test_fid": 303.9783896588235,
+      "train_test_fid": 184.1678527973762,
+      "train_val_fid": 463.7211236203192,
+      "val_windows": 377,
+      "test_windows": 531,
+      "train_windows": 2226
+    },
+    "BeatChest": {
+      "val_test_fid": 358.0296166549644,
+      "train_test_fid": 536.7196410227906,
+      "train_val_fid": 296.9879345883859,
+      "val_windows": 328,
+      "test_windows": 56,
+      "train_windows": 1849
+    },
+    "BentForward": {
+      "val_test_fid": 1795.7674154719382,
+      "train_test_fid": 1420.6119547268718,
+      "train_val_fid": 615.2848230712902,
+      "val_windows": 235,
+      "test_windows": 46,
+      "train_windows": 1896
+    },
+    "BentKnees": {
+      "val_test_fid": 1053.3793369781506,
+      "train_test_fid": 613.8450995939339,
+      "train_val_fid": 639.1736789220013,
+      "val_windows": 448,
+      "test_windows": 132,
+      "train_windows": 1857
+    },
+    "BigSteps": {
+      "val_test_fid": 775.7425695808022,
+      "train_test_fid": 705.0388302042913,
+      "train_val_fid": 705.4367203104866,
+      "val_windows": 126,
+      "test_windows": 294,
+      "train_windows": 1587
+    },
+    "BouncyLeft": {
+      "val_test_fid": 1046.7681359386384,
+      "train_test_fid": 225.73651905907036,
+      "train_val_fid": 1185.894479057398,
+      "val_windows": 43,
+      "test_windows": 180,
+      "train_windows": 1984
+    },
+    "BouncyRight": {
+      "val_test_fid": 384.1056297907521,
+      "train_test_fid": 243.92545183425932,
+      "train_val_fid": 255.68372170763166,
+      "val_windows": 356,
+      "test_windows": 180,
+      "train_windows": 1696
+    },
+    "Cat": {
+      "val_test_fid": 1835.7129457128196,
+      "train_test_fid": 1902.3087072508283,
+      "train_val_fid": 957.8453679872653,
+      "val_windows": 427,
+      "test_windows": 67,
+      "train_windows": 2357
+    },
+    "Chicken": {
+      "val_test_fid": 2355.6279965873937,
+      "train_test_fid": 359.9272011053622,
+      "train_val_fid": 2298.0327344862153,
+      "val_windows": 288,
+      "test_windows": 386,
+      "train_windows": 1646
+    },
+    "CrossOver": {
+      "val_test_fid": 896.6858744169945,
+      "train_test_fid": 1397.099927338317,
+      "train_val_fid": 419.64583740547346,
+      "val_windows": 585,
+      "test_windows": 49,
+      "train_windows": 2454
+    },
+    "Crouched": {
+      "val_test_fid": 625.5395822616348,
+      "train_test_fid": 1561.343851357282,
+      "train_val_fid": 744.4583401556785,
+      "val_windows": 418,
+      "test_windows": 129,
+      "train_windows": 1696
+    },
+    "CrowdAvoidance": {
+      "val_test_fid": 2514.3781994545434,
+      "train_test_fid": 1510.8279934129364,
+      "train_val_fid": 1099.0517963197042,
+      "val_windows": 581,
+      "test_windows": 328,
+      "train_windows": 1934
+    },
+    "Depressed": {
+      "val_test_fid": 478.6181997676873,
+      "train_test_fid": 216.59623850167736,
+      "train_val_fid": 533.7097378990829,
+      "val_windows": 297,
+      "test_windows": 552,
+      "train_windows": 2027
+    },
+    "Dinosaur": {
+      "val_test_fid": 1549.9527054606365,
+      "train_test_fid": 1628.0617846557373,
+      "train_val_fid": 243.62517472967068,
+      "val_windows": 398,
+      "test_windows": 48,
+      "train_windows": 2310
+    },
+    "DragLeftLeg": {
+      "val_test_fid": 1138.3544147696562,
+      "train_test_fid": 562.692257258771,
+      "train_val_fid": 674.6864188190796,
+      "val_windows": 341,
+      "test_windows": 330,
+      "train_windows": 2270
+    },
+    "DragRightLeg": {
+      "val_test_fid": 416.9207264068742,
+      "train_test_fid": 182.31763663511606,
+      "train_val_fid": 467.68594678667705,
+      "val_windows": 166,
+      "test_windows": 549,
+      "train_windows": 2225
+    },
+    "Drunk": {
+      "val_test_fid": 786.2212004295948,
+      "train_test_fid": 437.52083026935543,
+      "train_val_fid": 476.6014604795082,
+      "val_windows": 751,
+      "test_windows": 275,
+      "train_windows": 1522
+    },
+    "DuckFoot": {
+      "val_test_fid": 628.9133490404611,
+      "train_test_fid": 511.6185973753443,
+      "train_val_fid": 532.756469039567,
+      "val_windows": 393,
+      "test_windows": 427,
+      "train_windows": 2530
+    },
+    "Elated": {
+      "val_test_fid": 1971.339354741504,
+      "train_test_fid": 272.53146826205943,
+      "train_val_fid": 1952.8071421280074,
+      "val_windows": 29,
+      "test_windows": 541,
+      "train_windows": 1314
+    },
+    "FairySteps": {
+      "val_test_fid": 765.0905648301258,
+      "train_test_fid": 834.3141421081668,
+      "train_val_fid": 893.8753236910836,
+      "val_windows": 607,
+      "test_windows": 405,
+      "train_windows": 2803
+    },
+    "Flapping": {
+      "val_test_fid": 249.2546537190069,
+      "train_test_fid": 334.34322442860775,
+      "train_val_fid": 233.19574736407822,
+      "val_windows": 372,
+      "test_windows": 217,
+      "train_windows": 1280
+    },
+    "FlickLegs": {
+      "val_test_fid": 1451.7521693200624,
+      "train_test_fid": 460.09672586167744,
+      "train_val_fid": 683.5006046491487,
+      "val_windows": 763,
+      "test_windows": 299,
+      "train_windows": 2359
+    },
+    "Followed": {
+      "val_test_fid": 4268.218257787968,
+      "train_test_fid": 5939.902527818842,
+      "train_val_fid": 512.0640555233258,
+      "val_windows": 549,
+      "test_windows": 211,
+      "train_windows": 1308
+    },
+    "GracefulArms": {
+      "val_test_fid": 364.22545960341745,
+      "train_test_fid": 467.3991931640221,
+      "train_val_fid": 619.1530926487624,
+      "val_windows": 218,
+      "test_windows": 367,
+      "train_windows": 1634
+    },
+    "HandsBetweenLegs": {
+      "val_test_fid": 277.06407111849376,
+      "train_test_fid": 710.5518318460031,
+      "train_val_fid": 505.9242878425414,
+      "val_windows": 408,
+      "test_windows": 306,
+      "train_windows": 1410
+    },
+    "HandsInPockets": {
+      "val_test_fid": 1764.5254779283946,
+      "train_test_fid": 1284.8974931086166,
+      "train_val_fid": 380.5083185512333,
+      "val_windows": 155,
+      "test_windows": 71,
+      "train_windows": 1980
+    },
+    "Heavyset": {
+      "val_test_fid": 1027.898072901181,
+      "train_test_fid": 747.0885237122839,
+      "train_val_fid": 928.6548691257572,
+      "val_windows": 61,
+      "test_windows": 111,
+      "train_windows": 2113
+    },
+    "HighKnees": {
+      "val_test_fid": 507.86980515881896,
+      "train_test_fid": 262.61073933171156,
+      "train_val_fid": 584.2491300711278,
+      "val_windows": 285,
+      "test_windows": 433,
+      "train_windows": 2263
+    },
+    "InTheDark": {
+      "val_test_fid": 8118.855520108497,
+      "train_test_fid": 3313.889328421972,
+      "train_val_fid": 3245.902047435707,
+      "val_windows": 734,
+      "test_windows": 640,
+      "train_windows": 1820
+    },
+    "KarateChop": {
+      "val_test_fid": 559.2765808292347,
+      "train_test_fid": 531.8365340243402,
+      "train_val_fid": 109.0487501934897,
+      "val_windows": 777,
+      "test_windows": 512,
+      "train_windows": 1498
+    },
+    "Kick": {
+      "val_test_fid": 2420.229637023632,
+      "train_test_fid": 2593.050556244874,
+      "train_val_fid": 253.99553329176342,
+      "val_windows": 602,
+      "test_windows": 60,
+      "train_windows": 2430
+    },
+    "LawnMower": {
+      "val_test_fid": 514.363960971936,
+      "train_test_fid": 274.0975981810009,
+      "train_val_fid": 183.6076650279324,
+      "val_windows": 368,
+      "test_windows": 241,
+      "train_windows": 1876
+    },
+    "LeanBack": {
+      "val_test_fid": 1130.8985671842715,
+      "train_test_fid": 1094.7919009394275,
+      "train_val_fid": 475.3403583440304,
+      "val_windows": 489,
+      "test_windows": 305,
+      "train_windows": 1596
+    },
+    "LeanLeft": {
+      "val_test_fid": 625.123619852243,
+      "train_test_fid": 1697.229802456182,
+      "train_val_fid": 1904.7772113119443,
+      "val_windows": 183,
+      "test_windows": 456,
+      "train_windows": 2011
+    },
+    "LeanRight": {
+      "val_test_fid": 902.2975840764701,
+      "train_test_fid": 735.7588832937213,
+      "train_val_fid": 977.2873661195565,
+      "val_windows": 187,
+      "test_windows": 334,
+      "train_windows": 2243
+    },
+    "LeftHop": {
+      "val_test_fid": 1326.806516665947,
+      "train_test_fid": 982.8742454400096,
+      "train_val_fid": 1043.6229238707197,
+      "val_windows": 184,
+      "test_windows": 269,
+      "train_windows": 792
+    },
+    "LegsApart": {
+      "val_test_fid": 1197.8263634370664,
+      "train_test_fid": 524.581189267752,
+      "train_val_fid": 1003.7963212356628,
+      "val_windows": 272,
+      "test_windows": 542,
+      "train_windows": 1895
+    },
+    "LimpLeft": {
+      "val_test_fid": 925.3096768391861,
+      "train_test_fid": 637.1685949352235,
+      "train_val_fid": 632.619992270246,
+      "val_windows": 368,
+      "test_windows": 531,
+      "train_windows": 2166
+    },
+    "LimpRight": {
+      "val_test_fid": 331.74112145033104,
+      "train_test_fid": 428.56411837678843,
+      "train_val_fid": 362.924896998913,
+      "val_windows": 285,
+      "test_windows": 341,
+      "train_windows": 2088
+    },
+    "LookUp": {
+      "val_test_fid": 6031.745306433508,
+      "train_test_fid": 4809.447779657605,
+      "train_val_fid": 1325.0907520568917,
+      "val_windows": 149,
+      "test_windows": 236,
+      "train_windows": 2220
+    },
+    "Lunge": {
+      "val_test_fid": 2992.653543265539,
+      "train_test_fid": 536.4214220100735,
+      "train_val_fid": 2429.436027236515,
+      "val_windows": 35,
+      "test_windows": 240,
+      "train_windows": 2269
+    },
+    "March": {
+      "val_test_fid": 729.5780852614307,
+      "train_test_fid": 950.4158811502384,
+      "train_val_fid": 520.4710206970929,
+      "val_windows": 230,
+      "test_windows": 139,
+      "train_windows": 1938
+    },
+    "Monk": {
+      "val_test_fid": 840.6616853635561,
+      "train_test_fid": 250.5938176372989,
+      "train_val_fid": 572.1249983826398,
+      "val_windows": 56,
+      "test_windows": 296,
+      "train_windows": 2363
+    },
+    "Morris": {
+      "val_test_fid": 389.51261069973725,
+      "train_test_fid": 121.69299609643531,
+      "train_val_fid": 310.85390717483006,
+      "val_windows": 292,
+      "test_windows": 627,
+      "train_windows": 1277
+    },
+    "Neutral": {
+      "val_test_fid": 1889.8767669646386,
+      "train_test_fid": 277.6775653612135,
+      "train_val_fid": 2135.114151070765,
+      "val_windows": 170,
+      "test_windows": 404,
+      "train_windows": 1889
+    },
+    "Old": {
+      "val_test_fid": 788.305438593433,
+      "train_test_fid": 318.7862920385172,
+      "train_val_fid": 620.9550001536043,
+      "val_windows": 90,
+      "test_windows": 837,
+      "train_windows": 3356
+    },
+    "OnHeels": {
+      "val_test_fid": 2087.926326117253,
+      "train_test_fid": 1217.7131299997245,
+      "train_val_fid": 4745.83629749664,
+      "val_windows": 268,
+      "test_windows": 304,
+      "train_windows": 1669
+    },
+    "OnPhoneLeft": {
+      "val_test_fid": 2062.676191680596,
+      "train_test_fid": 2434.5063940985838,
+      "train_val_fid": 208.6248689737182,
+      "val_windows": 348,
+      "test_windows": 211,
+      "train_windows": 1620
+    },
+    "OnPhoneRight": {
+      "val_test_fid": 3739.416390186994,
+      "train_test_fid": 2071.54371217119,
+      "train_val_fid": 684.6588067365645,
+      "val_windows": 443,
+      "test_windows": 222,
+      "train_windows": 1695
+    },
+    "OnToesBentForward": {
+      "val_test_fid": 3616.6134076925,
+      "train_test_fid": 2290.261877549753,
+      "train_val_fid": 897.4839066020771,
+      "val_windows": 137,
+      "test_windows": 246,
+      "train_windows": 1823
+    },
+    "OnToesCrouched": {
+      "val_test_fid": 564.3564662916922,
+      "train_test_fid": 1237.1528832503254,
+      "train_val_fid": 1308.5397623798324,
+      "val_windows": 253,
+      "test_windows": 458,
+      "train_windows": 1699
+    },
+    "PendulumHands": {
+      "val_test_fid": 296.4764934367645,
+      "train_test_fid": 403.83227434944274,
+      "train_val_fid": 243.13134744802414,
+      "val_windows": 255,
+      "test_windows": 120,
+      "train_windows": 1979
+    },
+    "Penguin": {
+      "val_test_fid": 432.9518729926876,
+      "train_test_fid": 474.1669815435738,
+      "train_val_fid": 432.28791839190103,
+      "val_windows": 509,
+      "test_windows": 321,
+      "train_windows": 3414
+    },
+    "PigeonToed": {
+      "val_test_fid": 1648.787258148224,
+      "train_test_fid": 1789.7082937910905,
+      "train_val_fid": 3689.8683274391474,
+      "val_windows": 366,
+      "test_windows": 334,
+      "train_windows": 2830
+    },
+    "Proud": {
+      "val_test_fid": 551.8353506939628,
+      "train_test_fid": 468.2302094031096,
+      "train_val_fid": 228.07423822145552,
+      "val_windows": 461,
+      "test_windows": 406,
+      "train_windows": 1303
+    },
+    "Punch": {
+      "val_test_fid": 3799.4201146375112,
+      "train_test_fid": 2388.6728889488413,
+      "train_val_fid": 703.923575828579,
+      "val_windows": 202,
+      "test_windows": 47,
+      "train_windows": 1957
+    },
+    "Quail": {
+      "val_test_fid": 294.29140587937104,
+      "train_test_fid": 115.13529839406232,
+      "train_val_fid": 222.95165058900767,
+      "val_windows": 183,
+      "test_windows": 306,
+      "train_windows": 2240
+    },
+    "RaisedLeftArm": {
+      "val_test_fid": 874.326388237551,
+      "train_test_fid": 233.09615256460893,
+      "train_val_fid": 1093.9484226453778,
+      "val_windows": 59,
+      "test_windows": 377,
+      "train_windows": 1469
+    },
+    "RaisedRightArm": {
+      "val_test_fid": 736.9979795087605,
+      "train_test_fid": 330.3899396029948,
+      "train_val_fid": 419.74532464336914,
+      "val_windows": 209,
+      "test_windows": 278,
+      "train_windows": 1566
+    },
+    "RightHop": {
+      "val_test_fid": 1110.2414709177356,
+      "train_test_fid": 1293.51068022242,
+      "train_val_fid": 1182.1146311236678,
+      "val_windows": 134,
+      "test_windows": 158,
+      "train_windows": 949
+    },
+    "Roadrunner": {
+      "val_test_fid": 322.6558231681734,
+      "train_test_fid": 233.0421359318343,
+      "train_val_fid": 224.94974936703932,
+      "val_windows": 203,
+      "test_windows": 292,
+      "train_windows": 1316
+    },
+    "Robot": {
+      "val_test_fid": 1605.8169503569918,
+      "train_test_fid": 564.916035589868,
+      "train_val_fid": 1324.5669751803416,
+      "val_windows": 54,
+      "test_windows": 287,
+      "train_windows": 2989
+    },
+    "Rocket": {
+      "val_test_fid": 2449.436048245807,
+      "train_test_fid": 467.1039861127101,
+      "train_val_fid": 2707.840883240228,
+      "val_windows": 44,
+      "test_windows": 158,
+      "train_windows": 1937
+    },
+    "Rushed": {
+      "val_test_fid": 440.3738828029444,
+      "train_test_fid": 1895.8427440917867,
+      "train_val_fid": 1702.726993454112,
+      "val_windows": 84,
+      "test_windows": 132,
+      "train_windows": 1110
+    },
+    "ShieldedLeft": {
+      "val_test_fid": 1430.3632072826495,
+      "train_test_fid": 313.3599891874261,
+      "train_val_fid": 1696.522925947987,
+      "val_windows": 37,
+      "test_windows": 393,
+      "train_windows": 1587
+    },
+    "ShieldedRight": {
+      "val_test_fid": 1216.1524377632281,
+      "train_test_fid": 699.7422408750226,
+      "train_val_fid": 741.2939639635657,
+      "val_windows": 377,
+      "test_windows": 250,
+      "train_windows": 1433
+    },
+    "Skip": {
+      "val_test_fid": 806.9407351289813,
+      "train_test_fid": 467.56133404864704,
+      "train_val_fid": 255.9418352179216,
+      "val_windows": 253,
+      "test_windows": 261,
+      "train_windows": 1490
+    },
+    "SlideFeet": {
+      "val_test_fid": 1213.2981460189249,
+      "train_test_fid": 148.7025596638847,
+      "train_val_fid": 895.4579251056916,
+      "val_windows": 53,
+      "test_windows": 429,
+      "train_windows": 2279
+    },
+    "SpinAntiClock": {
+      "val_test_fid": 1056.1206952979285,
+      "train_test_fid": 1682.7790859527595,
+      "train_val_fid": 676.625902207818,
+      "val_windows": 221,
+      "test_windows": 332,
+      "train_windows": 1404
+    },
+    "SpinClock": {
+      "val_test_fid": 1066.7024724152461,
+      "train_test_fid": 1046.977543005291,
+      "train_val_fid": 773.4555598539911,
+      "val_windows": 164,
+      "test_windows": 333,
+      "train_windows": 1427
+    },
+    "Star": {
+      "val_test_fid": 359.4985432108746,
+      "train_test_fid": 81.15338820818249,
+      "train_val_fid": 314.3370882724115,
+      "val_windows": 134,
+      "test_windows": 493,
+      "train_windows": 1753
+    },
+    "StartStop": {
+      "val_test_fid": 955.3159508881066,
+      "train_test_fid": 776.1498628966888,
+      "train_val_fid": 229.39581834356215,
+      "val_windows": 898,
+      "test_windows": 499,
+      "train_windows": 3685
+    },
+    "Stiff": {
+      "val_test_fid": 1620.420367040985,
+      "train_test_fid": 631.7312935509221,
+      "train_val_fid": 1325.2168121867785,
+      "val_windows": 62,
+      "test_windows": 632,
+      "train_windows": 2215
+    },
+    "Strutting": {
+      "val_test_fid": 626.9518636955013,
+      "train_test_fid": 366.7251976242301,
+      "train_val_fid": 289.5639923626492,
+      "val_windows": 468,
+      "test_windows": 292,
+      "train_windows": 1984
+    },
+    "Superman": {
+      "val_test_fid": 497.07700077203805,
+      "train_test_fid": 503.567305149581,
+      "train_val_fid": 813.5500931766918,
+      "val_windows": 200,
+      "test_windows": 394,
+      "train_windows": 1431
+    },
+    "Swat": {
+      "val_test_fid": 1456.9514523872258,
+      "train_test_fid": 94.88718550674014,
+      "train_val_fid": 1565.144355881034,
+      "val_windows": 47,
+      "test_windows": 388,
+      "train_windows": 1403
+    },
+    "Sweep": {
+      "val_test_fid": 225.1047985675567,
+      "train_test_fid": 317.5589043296543,
+      "train_val_fid": 521.6130951972559,
+      "val_windows": 300,
+      "test_windows": 555,
+      "train_windows": 1887
+    },
+    "Swimming": {
+      "val_test_fid": 259.5178673413193,
+      "train_test_fid": 248.87091441101984,
+      "train_val_fid": 299.245854440378,
+      "val_windows": 426,
+      "test_windows": 331,
+      "train_windows": 1402
+    },
+    "SwingArmsRound": {
+      "val_test_fid": 443.39953929051217,
+      "train_test_fid": 197.14335587401592,
+      "train_val_fid": 341.3872792587608,
+      "val_windows": 306,
+      "test_windows": 443,
+      "train_windows": 2083
+    },
+    "SwingShoulders": {
+      "val_test_fid": 441.0535944768968,
+      "train_test_fid": 575.31799261952,
+      "train_val_fid": 556.875636180662,
+      "val_windows": 557,
+      "test_windows": 237,
+      "train_windows": 2066
+    },
+    "Teapot": {
+      "val_test_fid": 578.4610667506231,
+      "train_test_fid": 527.3659876085774,
+      "train_val_fid": 155.7313587409642,
+      "val_windows": 446,
+      "test_windows": 358,
+      "train_windows": 1189
+    },
+    "Tiptoe": {
+      "val_test_fid": 7003.398699893572,
+      "train_test_fid": 2116.211705426201,
+      "train_val_fid": 4895.854431720029,
+      "val_windows": 257,
+      "test_windows": 410,
+      "train_windows": 1582
+    },
+    "TogetherStep": {
+      "val_test_fid": 603.90222521688,
+      "train_test_fid": 812.2619939137167,
+      "train_val_fid": 1003.0568277358766,
+      "val_windows": 785,
+      "test_windows": 701,
+      "train_windows": 2482
+    },
+    "TwoFootJump": {
+      "val_test_fid": 3604.5015329595003,
+      "train_test_fid": 879.2315390342512,
+      "train_val_fid": 2453.437113642851,
+      "val_windows": 391,
+      "test_windows": 345,
+      "train_windows": 1040
+    },
+    "WalkingStickLeft": {
+      "val_test_fid": 856.6207106624852,
+      "train_test_fid": 466.4793982199951,
+      "train_val_fid": 865.9278306186852,
+      "val_windows": 262,
+      "test_windows": 154,
+      "train_windows": 2308
+    },
+    "WalkingStickRight": {
+      "val_test_fid": 432.7925939556385,
+      "train_test_fid": 489.15706334560514,
+      "train_val_fid": 492.165070268147,
+      "val_windows": 144,
+      "test_windows": 406,
+      "train_windows": 2204
+    },
+    "Waving": {
+      "val_test_fid": 465.08336289116073,
+      "train_test_fid": 1057.991117907871,
+      "train_val_fid": 861.68609049222,
+      "val_windows": 150,
+      "test_windows": 450,
+      "train_windows": 1880
+    },
+    "WhirlArms": {
+      "val_test_fid": 898.9307587788517,
+      "train_test_fid": 880.8969143711442,
+      "train_val_fid": 385.4669508178599,
+      "val_windows": 221,
+      "test_windows": 337,
+      "train_windows": 1884
+    },
+    "WideLegs": {
+      "val_test_fid": 660.2339720483943,
+      "train_test_fid": 631.3117945086019,
+      "train_val_fid": 632.897071438339,
+      "val_windows": 522,
+      "test_windows": 265,
+      "train_windows": 1910
+    },
+    "WiggleHips": {
+      "val_test_fid": 2144.049271764105,
+      "train_test_fid": 1526.8752752468781,
+      "train_val_fid": 279.4662328936314,
+      "val_windows": 749,
+      "test_windows": 722,
+      "train_windows": 2476
+    },
+    "WildArms": {
+      "val_test_fid": 506.23383293873985,
+      "train_test_fid": 136.18670808652723,
+      "train_val_fid": 365.6483266666619,
+      "val_windows": 432,
+      "test_windows": 441,
+      "train_windows": 1525
+    },
+    "WildLegs": {
+      "val_test_fid": 999.3477586787568,
+      "train_test_fid": 800.0275591907722,
+      "train_val_fid": 387.83141300575824,
+      "val_windows": 584,
+      "test_windows": 315,
+      "train_windows": 2329
+    },
+    "Zombie": {
+      "val_test_fid": 552.5916802605085,
+      "train_test_fid": 292.2004271798727,
+      "train_val_fid": 302.95754293899995,
+      "val_windows": 352,
+      "test_windows": 266,
+      "train_windows": 1998
+    }
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "version": 1,
+  "checkpoint_sha256": "4608516ddf9b69cf1b683e6006936b11a26415cfc1d5e04f8337359c32004f34",
+  "checkpoint_epoch": 26,
+  "checkpoint_step": 319280,
+  "remote_data_sha256": "80112a723e5eb764bdee160032c916693e3c347006c8cb457dc5d263381d3878",
+  "fps": 30,
+  "past_frames": 10,
+  "future_frames": 20,
+  "diffusion_steps": 8,
+  "horizon": 300,
+  "window_stride": 10,
+  "segments": [
+    {
+      "style": "Neutral",
+      "filename": "Neutral/Neutral_FW.bvh",
+      "start": 829,
+      "reference_start": 679,
+      "reference_length": 150
+    },
+    {
+      "style": "Zombie",
+      "filename": "Zombie/Zombie_FW.bvh",
+      "start": 1081,
+      "reference_start": 931,
+      "reference_length": 150
+    }
+  ],
+  "updates": 2000,
+  "checkpoints": [
+    0,
+    500,
+    1000,
+    2000
+  ],
+  "batch_size": 32,
+  "learning_rate": 0.0001,
+  "optimizer": "fresh_adam",
+  "dropout": 0.0,
+  "past_mask_prob": 0.0,
+  "seed": 20291021,
+  "train_noise_seeds": [
+    11,
+    22
+  ],
+  "eval_noise_seeds": [
+    101,
+    202,
+    303
+  ],
+  "guidance": [
+    [
+      0.0,
+      0.0
+    ],
+    [
+      2.0,
+      -1.0
+    ]
+  ],
+  "rollout_correction": [
+    false,
+    true
+  ],
+  "allowed_data_sha256": [
+    "62f9d5562a76fa716d38f8f5591969d5bd6fab664f85b3b3b45435c13aa62e84",
+    "80112a723e5eb764bdee160032c916693e3c347006c8cb457dc5d263381d3878"
+  ],
+  "selected_data_sha256": "3620c8c8ff1c16c2e8ec89d1528ed0042a848bd4c2641df1cf100d64213fbf37",
+  "gates": {
+    "source_position_max_m": 1e-05,
+    "source_rotation_max_abs": 1e-05,
+    "native_trajectory_max_abs": 1e-05,
+    "mse_ratio_max": 0.2,
+    "joint_error_max_m": 0.02
+  }
+}

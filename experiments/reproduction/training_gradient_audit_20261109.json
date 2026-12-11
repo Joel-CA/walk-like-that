@@ -1,0 +1,1813 @@
+{
+  "manifest": {
+    "status": "complete",
+    "checkpoint_sha256": "3aac342b6b27639a908da579bae40049e0c36d7f096a52297727c1e48d35ab47",
+    "source_sha256": "b5ed99e3db5e0184e8ffdc75161bb283c436ac9137de2ad7667928ca1b626a9f",
+    "input_hashes": {
+      "experiments/reproduction/diffusion_all100_local.json": "af33c3788dc1c8044d7b14dba6f9a0b09c12cbfc22babe29ec7e899bfa8615c1",
+      "experiments/reproduction/diffusion_all100_carc.json": "e2515385836b04d05871c693502208abc205d200abae034dadc82a5dae1f2be7",
+      "runs/style_only_vs_joint_20261103/amass_protocol.json": "4bcacfd905183c93acb26f6c3aee82c865fcbdf8a0d5dc0275a77179394fb247",
+      "runs/style_only_vs_joint_20261103/cache/manifest.json": "714deeaf8d96c47108aeab13063eef36fe1baa9ace43a448c78f3d459d3c7ae3",
+      "runs/training_gradient_audit_20261109_inputs/selected.json": "a01b1cb8faf1a441be84cdef9b93471a31c13fe18b3a5214e2f6a6d8d1980283"
+    },
+    "config": {
+      "fps": 30,
+      "past_frames": 10,
+      "future_frames": 20,
+      "overlap": 3,
+      "style_min": 30,
+      "style_max": 150,
+      "latent_dim": 256,
+      "ff_size": 1024,
+      "num_heads": 4,
+      "num_layers": 4,
+      "dropout": 0.2,
+      "diffusion_steps": 8,
+      "past_mask_prob": 0.15,
+      "learning_rate": 0.0001,
+      "epochs": 100,
+      "batch_size": 32,
+      "seed": 42,
+      "velocity_weight": 1.0,
+      "consistency_weight": 1.0,
+      "foot_weight": 1.0,
+      "foot_contact_mode": "velocity",
+      "loss_version": "camdm_adapted_v1",
+      "geometry_weight": 1.0,
+      "foot_joint_names": [
+        "RightAnkle",
+        "LeftAnkle"
+      ]
+    },
+    "memberships": [
+      {
+        "source": "100style",
+        "name": "Aeroplane/Aeroplane_SR.bvh",
+        "partition": "train"
+      },
+      {
+        "source": "100style",
+        "name": "Dinosaur/Dinosaur_SR.bvh",
+        "partition": "train"
+      },
+      {
+        "source": "100style",
+        "name": "Neutral/Neutral_BR.bvh",
+        "partition": "train"
+      },
+      {
+        "source": "100style",
+        "name": "Zombie/Zombie_SR.bvh",
+        "partition": "train"
+      },
+      {
+        "source": "100style",
+        "name": "Proud/Proud_FR.bvh",
+        "partition": "train"
+      },
+      {
+        "source": "100style",
+        "name": "LimpLeft/LimpLeft_FR.bvh",
+        "partition": "train"
+      },
+      {
+        "source": "100style",
+        "name": "Swat/Swat_SW.bvh",
+        "partition": "train"
+      },
+      {
+        "source": "100style",
+        "name": "BouncyRight/BouncyRight_TR2.bvh",
+        "partition": "train"
+      },
+      {
+        "source": "100style",
+        "name": "Sweep/Sweep_TR1.bvh",
+        "partition": "train"
+      },
+      {
+        "source": "100style",
+        "name": "HandsInPockets/HandsInPockets_FW.bvh",
+        "partition": "train"
+      },
+      {
+        "source": "100style",
+        "name": "Punch/Punch_BW.bvh",
+        "partition": "train"
+      },
+      {
+        "source": "100style",
+        "name": "Flapping/Flapping_BW.bvh",
+        "partition": "train"
+      },
+      {
+        "source": "amass",
+        "name": "0cf6180ade1d584bbb4841ee80d763f9dca3f34fb08c014203a8682ee78afffa.npz",
+        "partition": "train",
+        "sha256": "bfd9fdce9ec751ea8283bf6028c917acec96231455d36d040a57414f5c8aed76",
+        "aliases": [
+          {
+            "path": "BMLmovi/Subject_68_F_MoSh/Subject_68_F_16_poses.npz",
+            "sha256": "45a531584caa244cf1db68c363edcc9972fa82c8a7b19f84d5f17a64d58c6332"
+          }
+        ]
+      },
+      {
+        "source": "amass",
+        "name": "34be1e3589b66db387dc2122293bd4b7a1fb44cfca7dff8808d1ea69c1d192e5.npz",
+        "partition": "train",
+        "sha256": "e9ce445c4a62a874182a163e46123230d53cdb3a88de628b109794b40031d75b",
+        "aliases": [
+          {
+            "path": "BMLmovi/Subject_74_F_MoSh/Subject_74_F_13_poses.npz",
+            "sha256": "6f0ebd40cc02335fcf40c627482ca555eb4c12114ab42a674601be32a7884288"
+          }
+        ]
+      },
+      {
+        "source": "amass",
+        "name": "0dcb79cfdb910b90f5b895a1cf5fc5f1318fa0b7a44f53e86dcc00085698df21.npz",
+        "partition": "train",
+        "sha256": "fd31cf5063e40aff6ca064a44c3285c40fcd9fdd6ee065a87f7ab96462ce5b67",
+        "aliases": [
+          {
+            "path": "BioMotionLab_NTroje/rub029/0018_lifting_light2_poses.npz",
+            "sha256": "3c41df58197c068bb46de9be9028784e218737ccf1214753cf1cba88dde3ec67"
+          }
+        ]
+      },
+      {
+        "source": "amass",
+        "name": "2b88123b04d6f3b2f85982cb9307be9313e8cf3d218bf5ebdb5d43fa6283b750.npz",
+        "partition": "train",
+        "sha256": "8d9987ed513fbd41ead94e2f8ae725a7cae1176634adef6d568b585d34f7703a",
+        "aliases": [
+          {
+            "path": "BioMotionLab_NTroje/rub027/0002_treadmill_slow_poses.npz",
+            "sha256": "1605ff2514f67640613e98a3b2b113fa7a9f83b61563dc770614a4cf3f31d49a"
+          }
+        ]
+      },
+      {
+        "source": "amass",
+        "name": "b5e2ef067c283efefcc467f65a676302e6df526055d4b893fd845e3a52268812.npz",
+        "partition": "train",
+        "sha256": "8c98692f8624dd29e10cffac0a8fd303d7e78da7f713c6a95695a2781608f158",
+        "aliases": [
+          {
+            "path": "CMU/136/136_08_poses.npz",
+            "sha256": "94f3e45cac72c22f91c40bc1df833f0914ed635176ef4279a0ec10c07d07b249"
+          }
+        ]
+      },
+      {
+        "source": "amass",
+        "name": "68e406ed1b54ebe060478ef3d3e25bb0b26c03f26aa25a549cbc20c1b5e267e6.npz",
+        "partition": "train",
+        "sha256": "302bcf2147889b38e17c2b0ac2e53ae9c9e1a98986803fb84ec9d2a70c368275",
+        "aliases": [
+          {
+            "path": "CMU/49/49_17_poses.npz",
+            "sha256": "978432ba957ed39dceed0d199b604698a09a3dcffb24bea1f3a9f6d50ade30aa"
+          }
+        ]
+      },
+      {
+        "source": "amass",
+        "name": "bf426741066e313872dbd2274e86316f867b41488b381e88acf95468bc016927.npz",
+        "partition": "train",
+        "sha256": "b55005f82c687d4cdfe19c7731306db7756a422438a01a4308aa45eee5c8d8ae",
+        "aliases": [
+          {
+            "path": "KIT/291/push_recovery_left07_poses.npz",
+            "sha256": "d71ad0feda9b9182ebc4e49ad7d9775cc42dc791f24e2404d634daee52df50c8"
+          }
+        ]
+      },
+      {
+        "source": "amass",
+        "name": "1eb3076ec3dc751c2d9af542eeda4e9231fc1645829c6be84b6f5fcc4480da50.npz",
+        "partition": "train",
+        "sha256": "9715b4d4e5f19d1c7206d8b4fcbfc84c1ecd6714ff5e043097cf54a65471d042",
+        "aliases": [
+          {
+            "path": "KIT/348/turn_left01_poses.npz",
+            "sha256": "7e757c36213817906d987abc0000193a047353b579f5b1a84f38d32dc99f76c3"
+          }
+        ]
+      },
+      {
+        "source": "amass",
+        "name": "1c65dc8a72866717bfcc393dd72b386d87f8e84e0430d25be7fbe2a0665755a2.npz",
+        "partition": "train",
+        "sha256": "7eec9f1db728c12225d1ceba844246fd21eb7a4d5cb34bb6c6bc23646c741064",
+        "aliases": [
+          {
+            "path": "MPI_HDM05/dg/HDM_dg_03-09_02_120_poses.npz",
+            "sha256": "bcd28227a1467053a65646dc8c68e6f1179cf54948a648e2a10254c9d32af2da"
+          }
+        ]
+      },
+      {
+        "source": "amass",
+        "name": "01c8a3134d4755f7f93f6dfdaeb4ae8b2cd6bdcf30345a82431ee98f9ee4d86b.npz",
+        "partition": "train",
+        "sha256": "7527dca3054017338b04c44e8b4ba0e84aea775a2c924519ac7124f8954890e1",
+        "aliases": [
+          {
+            "path": "MPI_HDM05/bk/HDM_bk_03-05_02_120_poses.npz",
+            "sha256": "cb129dea53bea5d420eb411b4b6367804e0da7719e5ca71e05db19dd80fca705"
+          }
+        ]
+      },
+      {
+        "source": "amass",
+        "name": "99bca8dc8f701d1c32db7faa5335da3e465b935558ad9285bc2f849203c2448a.npz",
+        "partition": "train",
+        "sha256": "3066f10c18ff0f392e6962a993c64ade211a152232855d0f8c41aff016702ffb",
+        "aliases": [
+          {
+            "path": "Transitions_mocap/mazen_c3d/jumpingjacks_walk_poses.npz",
+            "sha256": "6b260859cfb135330537727ab2068624ec2c4a64e19341139cb8e4d251cb2acd"
+          }
+        ]
+      },
+      {
+        "source": "amass",
+        "name": "fcdc9961668f6c18f14c1d9e18e1855b3f359fd056f07282e8a6e761e0926616.npz",
+        "partition": "train",
+        "sha256": "00d668b56ee29bf7a57e3381afa109769395844522825de9bdc732b2c429c816",
+        "aliases": [
+          {
+            "path": "Transitions_mocap/mazen_c3d/dance_kick_poses.npz",
+            "sha256": "15efe3308adab1fef7f248a9226ff6ab186a00b8efecc99a6cf5cf58167db34f"
+          }
+        ]
+      },
+      {
+        "source": "amass",
+        "name": "008a8a909e9b95a1f24ed429fcd909e2dfd41446639fe0e5f01e7400060be525.npz",
+        "partition": "development_outlier",
+        "sha256": "7e6a1b016ad179a5f970726361955266e490aac68844334043b68be5ebd537f4",
+        "aliases": [
+          {
+            "path": "CMU/43/43_03_poses.npz",
+            "sha256": "f185325162989d801446d5b354d3308d3a08fc8a90f88298a5d0819b399060b4"
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "source": "amass",
+        "name": "008a8a909e9b95a1f24ed429fcd909e2dfd41446639fe0e5f01e7400060be525.npz",
+        "group": "CMU",
+        "reference_start": 0,
+        "reference_length": 150,
+        "content_start": 150,
+        "partition": "development_outlier"
+      },
+      {
+        "source": "100style",
+        "name": "Aeroplane/Aeroplane_SR.bvh",
+        "group": "Aeroplane",
+        "reference_start": 0,
+        "reference_length": 150,
+        "content_start": 150,
+        "partition": "train"
+      },
+      {
+        "source": "100style",
+        "name": "Dinosaur/Dinosaur_SR.bvh",
+        "group": "Dinosaur",
+        "reference_start": 0,
+        "reference_length": 150,
+        "content_start": 150,
+        "partition": "train"
+      },
+      {
+        "source": "100style",
+        "name": "Neutral/Neutral_BR.bvh",
+        "group": "Neutral",
+        "reference_start": 0,
+        "reference_length": 150,
+        "content_start": 150,
+        "partition": "train"
+      },
+      {
+        "source": "100style",
+        "name": "Zombie/Zombie_SR.bvh",
+        "group": "Zombie",
+        "reference_start": 0,
+        "reference_length": 150,
+        "content_start": 150,
+        "partition": "train"
+      },
+      {
+        "source": "100style",
+        "name": "Proud/Proud_FR.bvh",
+        "group": "Proud",
+        "reference_start": 0,
+        "reference_length": 150,
+        "content_start": 150,
+        "partition": "train"
+      },
+      {
+        "source": "100style",
+        "name": "LimpLeft/LimpLeft_FR.bvh",
+        "group": "LimpLeft",
+        "reference_start": 0,
+        "reference_length": 150,
+        "content_start": 150,
+        "partition": "train"
+      },
+      {
+        "source": "100style",
+        "name": "Swat/Swat_SW.bvh",
+        "group": "Swat",
+        "reference_start": 0,
+        "reference_length": 150,
+        "content_start": 150,
+        "partition": "train"
+      },
+      {
+        "source": "100style",
+        "name": "BouncyRight/BouncyRight_TR2.bvh",
+        "group": "BouncyRight",
+        "reference_start": 0,
+        "reference_length": 150,
+        "content_start": 150,
+        "partition": "train"
+      },
+      {
+        "source": "100style",
+        "name": "Sweep/Sweep_TR1.bvh",
+        "group": "Sweep",
+        "reference_start": 0,
+        "reference_length": 150,
+        "content_start": 150,
+        "partition": "train"
+      },
+      {
+        "source": "100style",
+        "name": "HandsInPockets/HandsInPockets_FW.bvh",
+        "group": "HandsInPockets",
+        "reference_start": 0,
+        "reference_length": 150,
+        "content_start": 150,
+        "partition": "train"
+      },
+      {
+        "source": "100style",
+        "name": "Punch/Punch_BW.bvh",
+        "group": "Punch",
+        "reference_start": 0,
+        "reference_length": 150,
+        "content_start": 150,
+        "partition": "train"
+      },
+      {
+        "source": "100style",
+        "name": "Flapping/Flapping_BW.bvh",
+        "group": "Flapping",
+        "reference_start": 0,
+        "reference_length": 150,
+        "content_start": 150,
+        "partition": "train"
+      },
+      {
+        "source": "amass",
+        "name": "0cf6180ade1d584bbb4841ee80d763f9dca3f34fb08c014203a8682ee78afffa.npz",
+        "group": "BMLmovi",
+        "reference_start": 0,
+        "reference_length": 150,
+        "content_start": 150,
+        "partition": "train"
+      },
+      {
+        "source": "amass",
+        "name": "34be1e3589b66db387dc2122293bd4b7a1fb44cfca7dff8808d1ea69c1d192e5.npz",
+        "group": "BMLmovi",
+        "reference_start": 0,
+        "reference_length": 150,
+        "content_start": 150,
+        "partition": "train"
+      },
+      {
+        "source": "amass",
+        "name": "0dcb79cfdb910b90f5b895a1cf5fc5f1318fa0b7a44f53e86dcc00085698df21.npz",
+        "group": "BioMotionLab_NTroje",
+        "reference_start": 0,
+        "reference_length": 150,
+        "content_start": 150,
+        "partition": "train"
+      },
+      {
+        "source": "amass",
+        "name": "2b88123b04d6f3b2f85982cb9307be9313e8cf3d218bf5ebdb5d43fa6283b750.npz",
+        "group": "BioMotionLab_NTroje",
+        "reference_start": 0,
+        "reference_length": 150,
+        "content_start": 150,
+        "partition": "train"
+      },
+      {
+        "source": "amass",
+        "name": "b5e2ef067c283efefcc467f65a676302e6df526055d4b893fd845e3a52268812.npz",
+        "group": "CMU",
+        "reference_start": 0,
+        "reference_length": 150,
+        "content_start": 150,
+        "partition": "train"
+      },
+      {
+        "source": "amass",
+        "name": "68e406ed1b54ebe060478ef3d3e25bb0b26c03f26aa25a549cbc20c1b5e267e6.npz",
+        "group": "CMU",
+        "reference_start": 0,
+        "reference_length": 150,
+        "content_start": 150,
+        "partition": "train"
+      },
+      {
+        "source": "amass",
+        "name": "bf426741066e313872dbd2274e86316f867b41488b381e88acf95468bc016927.npz",
+        "group": "KIT",
+        "reference_start": 0,
+        "reference_length": 150,
+        "content_start": 150,
+        "partition": "train"
+      },
+      {
+        "source": "amass",
+        "name": "1eb3076ec3dc751c2d9af542eeda4e9231fc1645829c6be84b6f5fcc4480da50.npz",
+        "group": "KIT",
+        "reference_start": 0,
+        "reference_length": 150,
+        "content_start": 150,
+        "partition": "train"
+      },
+      {
+        "source": "amass",
+        "name": "1c65dc8a72866717bfcc393dd72b386d87f8e84e0430d25be7fbe2a0665755a2.npz",
+        "group": "MPI_HDM05",
+        "reference_start": 0,
+        "reference_length": 150,
+        "content_start": 150,
+        "partition": "train"
+      },
+      {
+        "source": "amass",
+        "name": "01c8a3134d4755f7f93f6dfdaeb4ae8b2cd6bdcf30345a82431ee98f9ee4d86b.npz",
+        "group": "MPI_HDM05",
+        "reference_start": 0,
+        "reference_length": 150,
+        "content_start": 150,
+        "partition": "train"
+      },
+      {
+        "source": "amass",
+        "name": "99bca8dc8f701d1c32db7faa5335da3e465b935558ad9285bc2f849203c2448a.npz",
+        "group": "Transitions_mocap",
+        "reference_start": 0,
+        "reference_length": 150,
+        "content_start": 150,
+        "partition": "train"
+      },
+      {
+        "source": "amass",
+        "name": "fcdc9961668f6c18f14c1d9e18e1855b3f359fd056f07282e8a6e761e0926616.npz",
+        "group": "Transitions_mocap",
+        "reference_start": 0,
+        "reference_length": 150,
+        "content_start": 150,
+        "partition": "train"
+      }
+    ],
+    "eval_noise_seeds": [
+      101
+    ],
+    "train_noise_seeds": [
+      101,
+      202
+    ],
+    "dropout_seeds": [
+      701,
+      702,
+      703
+    ],
+    "timesteps": [
+      0,
+      7
+    ],
+    "caveat": "Single-example checkpoint gradients, no optimizer updates. Training mode includes dropout but is not the original minibatch gradient or Adam step. Masks forced to compare branches; original 15% configuration restored. Development outlier kept separate from training-only summaries.",
+    "probes": 700,
+    "gradient_rows": 4200,
+    "paired_rng_checks": 300,
+    "prior_controls": [
+      {
+        "name": "008a8a909e9b95a1f24ed429fcd909e2dfd41446639fe0e5f01e7400060be525.npz",
+        "terms": 6,
+        "matches_prior": true
+      }
+    ],
+    "model_state_unchanged": true,
+    "parameter_gradients_unmodified": true
+  },
+  "analysis": {
+    "training": {
+      "100style_eval_present_t0": {
+        "loss": {
+          "mean": 0.0028345949055316546,
+          "median_clip_mean": 0.0026486513670533895,
+          "minimum": 0.001124757807701826,
+          "maximum": 0.004505455959588289,
+          "clips": 12,
+          "observations": 12
+        },
+        "reconstruction": {
+          "mean": 0.0019795697395845004,
+          "median_clip_mean": 0.0018850816413760185,
+          "minimum": 0.0008589262142777443,
+          "maximum": 0.003262641839683056,
+          "clips": 12,
+          "observations": 12
+        },
+        "geometry": {
+          "mean": 0.0002877324435151725,
+          "median_clip_mean": 0.00028021520120091736,
+          "minimum": 9.344922000309452e-05,
+          "maximum": 0.0006563958013430238,
+          "clips": 12,
+          "observations": 12
+        },
+        "style_gradient_norm": {
+          "mean": 0.0008538538265080812,
+          "median_clip_mean": 0.0006865336326882243,
+          "minimum": 0.000433228473411873,
+          "maximum": 0.002168006030842662,
+          "clips": 12,
+          "observations": 12
+        },
+        "total_gradient_norm": {
+          "mean": 0.06920242278526227,
+          "median_clip_mean": 0.06677616387605667,
+          "minimum": 0.03742373734712601,
+          "maximum": 0.121318019926548,
+          "clips": 12,
+          "observations": 12
+        },
+        "rotation_first_norm_min": {
+          "mean": 0.9318620363871256,
+          "median_clip_mean": 0.9439529180526733,
+          "minimum": 0.8471028208732605,
+          "maximum": 0.968815803527832,
+          "clips": 12,
+          "observations": 12
+        },
+        "rotation_perpendicular_norm_min": {
+          "mean": 0.9298307150602341,
+          "median_clip_mean": 0.9414868652820587,
+          "minimum": 0.8464912176132202,
+          "maximum": 0.9708877801895142,
+          "clips": 12,
+          "observations": 12
+        }
+      },
+      "100style_eval_present_t7": {
+        "loss": {
+          "mean": 0.0046749415147739155,
+          "median_clip_mean": 0.0046799033880233765,
+          "minimum": 0.0015262304805219173,
+          "maximum": 0.00717521458864212,
+          "clips": 12,
+          "observations": 12
+        },
+        "reconstruction": {
+          "mean": 0.003389752237126231,
+          "median_clip_mean": 0.0033141167368739843,
+          "minimum": 0.001231408677995205,
+          "maximum": 0.005263648461550474,
+          "clips": 12,
+          "observations": 12
+        },
+        "geometry": {
+          "mean": 0.0005840594797822026,
+          "median_clip_mean": 0.000647892476990819,
+          "minimum": 0.0001068231649696827,
+          "maximum": 0.0010549859143793583,
+          "clips": 12,
+          "observations": 12
+        },
+        "style_gradient_norm": {
+          "mean": 0.0064467922105298685,
+          "median_clip_mean": 0.004184441058896482,
+          "minimum": 0.0012979067396372557,
+          "maximum": 0.02534082904458046,
+          "clips": 12,
+          "observations": 12
+        },
+        "total_gradient_norm": {
+          "mean": 0.10808386032780011,
+          "median_clip_mean": 0.11560946702957153,
+          "minimum": 0.04510486125946045,
+          "maximum": 0.16053909063339233,
+          "clips": 12,
+          "observations": 12
+        },
+        "rotation_first_norm_min": {
+          "mean": 0.9283662935098013,
+          "median_clip_mean": 0.9479576647281647,
+          "minimum": 0.8021219968795776,
+          "maximum": 0.9639437198638916,
+          "clips": 12,
+          "observations": 12
+        },
+        "rotation_perpendicular_norm_min": {
+          "mean": 0.9232654223839442,
+          "median_clip_mean": 0.9387450516223907,
+          "minimum": 0.812462568283081,
+          "maximum": 0.9744229316711426,
+          "clips": 12,
+          "observations": 12
+        }
+      },
+      "100style_eval_masked_t0": {
+        "loss": {
+          "mean": 0.00321960937192974,
+          "median_clip_mean": 0.0030653654830530286,
+          "minimum": 0.0014438460348173976,
+          "maximum": 0.005133507307618856,
+          "clips": 12,
+          "observations": 12
+        },
+        "reconstruction": {
+          "mean": 0.0022780668126263968,
+          "median_clip_mean": 0.00214160094037652,
+          "minimum": 0.0011237241560593247,
+          "maximum": 0.003755885176360607,
+          "clips": 12,
+          "observations": 12
+        },
+        "geometry": {
+          "mean": 0.0003703393776959274,
+          "median_clip_mean": 0.00032174687657970935,
+          "minimum": 0.00014083365385886282,
+          "maximum": 0.0008274043793790042,
+          "clips": 12,
+          "observations": 12
+        },
+        "style_gradient_norm": {
+          "mean": 0.001280236741877161,
+          "median_clip_mean": 0.001089532976038754,
+          "minimum": 0.000635218748357147,
+          "maximum": 0.002802278846502304,
+          "clips": 12,
+          "observations": 12
+        },
+        "total_gradient_norm": {
+          "mean": 0.07484045003851254,
+          "median_clip_mean": 0.07455902546644211,
+          "minimum": 0.043292682617902756,
+          "maximum": 0.11623097211122513,
+          "clips": 12,
+          "observations": 12
+        },
+        "rotation_first_norm_min": {
+          "mean": 0.9326749394337336,
+          "median_clip_mean": 0.942773312330246,
+          "minimum": 0.8436806201934814,
+          "maximum": 0.969546377658844,
+          "clips": 12,
+          "observations": 12
+        },
+        "rotation_perpendicular_norm_min": {
+          "mean": 0.9327788899342219,
+          "median_clip_mean": 0.9400973320007324,
+          "minimum": 0.8412710428237915,
+          "maximum": 0.9701170921325684,
+          "clips": 12,
+          "observations": 12
+        }
+      },
+      "100style_eval_masked_t7": {
+        "loss": {
+          "mean": 0.013250975520350039,
+          "median_clip_mean": 0.009225131943821907,
+          "minimum": 0.002885405905544758,
+          "maximum": 0.05562862008810043,
+          "clips": 12,
+          "observations": 12
+        },
+        "reconstruction": {
+          "mean": 0.009771678441514572,
+          "median_clip_mean": 0.006726474966853857,
+          "minimum": 0.002408662810921669,
+          "maximum": 0.03799375519156456,
+          "clips": 12,
+          "observations": 12
+        },
+        "geometry": {
+          "mean": 0.0026193328388520363,
+          "median_clip_mean": 0.001560460776090622,
+          "minimum": 0.00023508905724156648,
+          "maximum": 0.01640731655061245,
+          "clips": 12,
+          "observations": 12
+        },
+        "style_gradient_norm": {
+          "mean": 0.025146254144298535,
+          "median_clip_mean": 0.012838267721235752,
+          "minimum": 0.006067691836506128,
+          "maximum": 0.10893238335847855,
+          "clips": 12,
+          "observations": 12
+        },
+        "total_gradient_norm": {
+          "mean": 0.22475553614397845,
+          "median_clip_mean": 0.175390787422657,
+          "minimum": 0.06931500136852264,
+          "maximum": 0.741078794002533,
+          "clips": 12,
+          "observations": 12
+        },
+        "rotation_first_norm_min": {
+          "mean": 0.9181262602408727,
+          "median_clip_mean": 0.9418525397777557,
+          "minimum": 0.7877292633056641,
+          "maximum": 0.9636512994766235,
+          "clips": 12,
+          "observations": 12
+        },
+        "rotation_perpendicular_norm_min": {
+          "mean": 0.9224316527446111,
+          "median_clip_mean": 0.9458652436733246,
+          "minimum": 0.7573428750038147,
+          "maximum": 0.980919361114502,
+          "clips": 12,
+          "observations": 12
+        }
+      },
+      "100style_train_present_t0": {
+        "loss": {
+          "mean": 0.0046148780125400265,
+          "median_clip_mean": 0.004544830842254063,
+          "minimum": 0.002008764771744609,
+          "maximum": 0.00779391173273325,
+          "clips": 12,
+          "observations": 72
+        },
+        "reconstruction": {
+          "mean": 0.002546806729191707,
+          "median_clip_mean": 0.002487729866212855,
+          "minimum": 0.0011387723498046398,
+          "maximum": 0.0043379091657698154,
+          "clips": 12,
+          "observations": 72
+        },
+        "geometry": {
+          "mean": 0.00045544276771478407,
+          "median_clip_mean": 0.00045640090199109784,
+          "minimum": 0.00015315227210521698,
+          "maximum": 0.0010582255199551582,
+          "clips": 12,
+          "observations": 72
+        },
+        "style_gradient_norm": {
+          "mean": 0.0008334160439618346,
+          "median_clip_mean": 0.0007842288517470781,
+          "minimum": 0.0003234579344280064,
+          "maximum": 0.0020943796262145042,
+          "clips": 12,
+          "observations": 72
+        },
+        "total_gradient_norm": {
+          "mean": 0.07784069091495541,
+          "median_clip_mean": 0.07685033604502678,
+          "minimum": 0.036255206912755966,
+          "maximum": 0.13019035756587982,
+          "clips": 12,
+          "observations": 72
+        },
+        "rotation_first_norm_min": {
+          "mean": 0.9071205498443708,
+          "median_clip_mean": 0.9139950275421143,
+          "minimum": 0.8202507495880127,
+          "maximum": 0.962769091129303,
+          "clips": 12,
+          "observations": 72
+        },
+        "rotation_perpendicular_norm_min": {
+          "mean": 0.9065521789921652,
+          "median_clip_mean": 0.9116226732730865,
+          "minimum": 0.8266951441764832,
+          "maximum": 0.9689508080482483,
+          "clips": 12,
+          "observations": 72
+        }
+      },
+      "100style_train_present_t7": {
+        "loss": {
+          "mean": 0.007019627160237481,
+          "median_clip_mean": 0.007149109772096077,
+          "minimum": 0.002555805491283536,
+          "maximum": 0.012217830866575241,
+          "clips": 12,
+          "observations": 72
+        },
+        "reconstruction": {
+          "mean": 0.004278719090507366,
+          "median_clip_mean": 0.00410304096294567,
+          "minimum": 0.0016152211464941502,
+          "maximum": 0.007408232428133488,
+          "clips": 12,
+          "observations": 72
+        },
+        "geometry": {
+          "mean": 0.0008338546912354004,
+          "median_clip_mean": 0.0008818265244675179,
+          "minimum": 0.00018991132674273103,
+          "maximum": 0.0015142075717449188,
+          "clips": 12,
+          "observations": 72
+        },
+        "style_gradient_norm": {
+          "mean": 0.00711433035677247,
+          "median_clip_mean": 0.005684361676685512,
+          "minimum": 0.0016146724810823798,
+          "maximum": 0.02287350967526436,
+          "clips": 12,
+          "observations": 72
+        },
+        "total_gradient_norm": {
+          "mean": 0.1190613543925186,
+          "median_clip_mean": 0.1202109269797802,
+          "minimum": 0.05120982602238655,
+          "maximum": 0.17289228737354279,
+          "clips": 12,
+          "observations": 72
+        },
+        "rotation_first_norm_min": {
+          "mean": 0.9004562091496257,
+          "median_clip_mean": 0.914322704076767,
+          "minimum": 0.7620744705200195,
+          "maximum": 0.9624232053756714,
+          "clips": 12,
+          "observations": 72
+        },
+        "rotation_perpendicular_norm_min": {
+          "mean": 0.8979441465602981,
+          "median_clip_mean": 0.9076961576938629,
+          "minimum": 0.7579150795936584,
+          "maximum": 0.9717998504638672,
+          "clips": 12,
+          "observations": 72
+        }
+      },
+      "100style_train_masked_t0": {
+        "loss": {
+          "mean": 0.004982314680496023,
+          "median_clip_mean": 0.004944215140615901,
+          "minimum": 0.0021929617505520582,
+          "maximum": 0.00840561930090189,
+          "clips": 12,
+          "observations": 72
+        },
+        "reconstruction": {
+          "mean": 0.0028187396706521716,
+          "median_clip_mean": 0.0027393944328650832,
+          "minimum": 0.001296082278713584,
+          "maximum": 0.0049018715508282185,
+          "clips": 12,
+          "observations": 72
+        },
+        "geometry": {
+          "mean": 0.000543150970164182,
+          "median_clip_mean": 0.0004563171896734275,
+          "minimum": 0.00019641846301965415,
+          "maximum": 0.0013217073865234852,
+          "clips": 12,
+          "observations": 72
+        },
+        "style_gradient_norm": {
+          "mean": 0.00117779872541885,
+          "median_clip_mean": 0.001010258580208756,
+          "minimum": 0.0006095712305977941,
+          "maximum": 0.0035221560392528772,
+          "clips": 12,
+          "observations": 72
+        },
+        "total_gradient_norm": {
+          "mean": 0.08271350251096818,
+          "median_clip_mean": 0.08046830507616201,
+          "minimum": 0.04341966286301613,
+          "maximum": 0.140461727976799,
+          "clips": 12,
+          "observations": 72
+        },
+        "rotation_first_norm_min": {
+          "mean": 0.9057691337333785,
+          "median_clip_mean": 0.9114229430754979,
+          "minimum": 0.8216464519500732,
+          "maximum": 0.9648370742797852,
+          "clips": 12,
+          "observations": 72
+        },
+        "rotation_perpendicular_norm_min": {
+          "mean": 0.9072553051842585,
+          "median_clip_mean": 0.9074404587348303,
+          "minimum": 0.8338377475738525,
+          "maximum": 0.9668490886688232,
+          "clips": 12,
+          "observations": 72
+        }
+      },
+      "100style_train_masked_t7": {
+        "loss": {
+          "mean": 0.016513263515662402,
+          "median_clip_mean": 0.0122734271765997,
+          "minimum": 0.004364544525742531,
+          "maximum": 0.07099100202322006,
+          "clips": 12,
+          "observations": 72
+        },
+        "reconstruction": {
+          "mean": 0.011341094747573758,
+          "median_clip_mean": 0.008156599670959015,
+          "minimum": 0.002995871240273118,
+          "maximum": 0.04778971150517464,
+          "clips": 12,
+          "observations": 72
+        },
+        "geometry": {
+          "mean": 0.0031851854797019363,
+          "median_clip_mean": 0.0019056356492607542,
+          "minimum": 0.00036918785190209746,
+          "maximum": 0.021012475714087486,
+          "clips": 12,
+          "observations": 72
+        },
+        "style_gradient_norm": {
+          "mean": 0.029585622697292518,
+          "median_clip_mean": 0.018814179697073996,
+          "minimum": 0.0064728460274636745,
+          "maximum": 0.11690431088209152,
+          "clips": 12,
+          "observations": 72
+        },
+        "total_gradient_norm": {
+          "mean": 0.23648543883528972,
+          "median_clip_mean": 0.2093711718916893,
+          "minimum": 0.07668330520391464,
+          "maximum": 0.7402034997940063,
+          "clips": 12,
+          "observations": 72
+        },
+        "rotation_first_norm_min": {
+          "mean": 0.8831889124380218,
+          "median_clip_mean": 0.897649735212326,
+          "minimum": 0.7370371222496033,
+          "maximum": 0.9560114741325378,
+          "clips": 12,
+          "observations": 72
+        },
+        "rotation_perpendicular_norm_min": {
+          "mean": 0.8888568373190034,
+          "median_clip_mean": 0.905260811249415,
+          "minimum": 0.7459200620651245,
+          "maximum": 0.9703577756881714,
+          "clips": 12,
+          "observations": 72
+        }
+      },
+      "amass_eval_present_t0": {
+        "loss": {
+          "mean": 0.004210280516417697,
+          "median_clip_mean": 0.002254243823699653,
+          "minimum": 0.0004573045880533755,
+          "maximum": 0.022565685212612152,
+          "clips": 12,
+          "observations": 12
+        },
+        "reconstruction": {
+          "mean": 0.003021296319881609,
+          "median_clip_mean": 0.0017601283616386354,
+          "minimum": 0.0003927137586288154,
+          "maximum": 0.015746666118502617,
+          "clips": 12,
+          "observations": 12
+        },
+        "geometry": {
+          "mean": 0.00045856969791202573,
+          "median_clip_mean": 0.0002078118923236616,
+          "minimum": 3.6667337553808466e-05,
+          "maximum": 0.002171090105548501,
+          "clips": 12,
+          "observations": 12
+        },
+        "style_gradient_norm": {
+          "mean": 0.0007428095947640637,
+          "median_clip_mean": 0.0005848999426234514,
+          "minimum": 0.0002999052230734378,
+          "maximum": 0.0016366017516702414,
+          "clips": 12,
+          "observations": 12
+        },
+        "total_gradient_norm": {
+          "mean": 0.1039025083494683,
+          "median_clip_mean": 0.05855053849518299,
+          "minimum": 0.030370498076081276,
+          "maximum": 0.44726303219795227,
+          "clips": 12,
+          "observations": 12
+        },
+        "rotation_first_norm_min": {
+          "mean": 0.921249176065127,
+          "median_clip_mean": 0.9360362887382507,
+          "minimum": 0.7603433728218079,
+          "maximum": 0.9880225658416748,
+          "clips": 12,
+          "observations": 12
+        },
+        "rotation_perpendicular_norm_min": {
+          "mean": 0.9511318206787109,
+          "median_clip_mean": 0.9564945697784424,
+          "minimum": 0.8863636255264282,
+          "maximum": 0.988134503364563,
+          "clips": 12,
+          "observations": 12
+        }
+      },
+      "amass_eval_present_t7": {
+        "loss": {
+          "mean": 0.007080998703410539,
+          "median_clip_mean": 0.004023086978122592,
+          "minimum": 0.000687452673446387,
+          "maximum": 0.035778287798166275,
+          "clips": 12,
+          "observations": 12
+        },
+        "reconstruction": {
+          "mean": 0.005241212643644151,
+          "median_clip_mean": 0.003251741756685078,
+          "minimum": 0.0006270216545090079,
+          "maximum": 0.024353036656975746,
+          "clips": 12,
+          "observations": 12
+        },
+        "geometry": {
+          "mean": 0.0007997169138131236,
+          "median_clip_mean": 0.0003261912352172658,
+          "minimum": 2.8460828616516665e-05,
+          "maximum": 0.0033571613021194935,
+          "clips": 12,
+          "observations": 12
+        },
+        "style_gradient_norm": {
+          "mean": 0.0051643285939159496,
+          "median_clip_mean": 0.004894762998446822,
+          "minimum": 0.0016899562906473875,
+          "maximum": 0.009472601115703583,
+          "clips": 12,
+          "observations": 12
+        },
+        "total_gradient_norm": {
+          "mean": 0.14646486720691124,
+          "median_clip_mean": 0.08368828892707825,
+          "minimum": 0.038037318736314774,
+          "maximum": 0.6500996351242065,
+          "clips": 12,
+          "observations": 12
+        },
+        "rotation_first_norm_min": {
+          "mean": 0.9187972297271093,
+          "median_clip_mean": 0.9368889331817627,
+          "minimum": 0.7557705640792847,
+          "maximum": 0.9871076941490173,
+          "clips": 12,
+          "observations": 12
+        },
+        "rotation_perpendicular_norm_min": {
+          "mean": 0.9481972952683767,
+          "median_clip_mean": 0.9538858532905579,
+          "minimum": 0.8386881947517395,
+          "maximum": 0.9875370264053345,
+          "clips": 12,
+          "observations": 12
+        }
+      },
+      "amass_eval_masked_t0": {
+        "loss": {
+          "mean": 0.004554355439419548,
+          "median_clip_mean": 0.002363764215260744,
+          "minimum": 0.0008062131819315255,
+          "maximum": 0.023747963830828667,
+          "clips": 12,
+          "observations": 12
+        },
+        "reconstruction": {
+          "mean": 0.0033645757891160124,
+          "median_clip_mean": 0.0018099580775015056,
+          "minimum": 0.000594551966059953,
+          "maximum": 0.01750236190855503,
+          "clips": 12,
+          "observations": 12
+        },
+        "geometry": {
+          "mean": 0.0005738488343922654,
+          "median_clip_mean": 0.0003079888701904565,
+          "minimum": 0.00011802593508036807,
+          "maximum": 0.0027134462725371122,
+          "clips": 12,
+          "observations": 12
+        },
+        "style_gradient_norm": {
+          "mean": 0.0015240672655636445,
+          "median_clip_mean": 0.001411428558640182,
+          "minimum": 0.0006621751235798001,
+          "maximum": 0.003058557165786624,
+          "clips": 12,
+          "observations": 12
+        },
+        "total_gradient_norm": {
+          "mean": 0.10954184364527464,
+          "median_clip_mean": 0.06461415439844131,
+          "minimum": 0.042435094714164734,
+          "maximum": 0.43360498547554016,
+          "clips": 12,
+          "observations": 12
+        },
+        "rotation_first_norm_min": {
+          "mean": 0.9205096612373987,
+          "median_clip_mean": 0.9368168413639069,
+          "minimum": 0.7669365406036377,
+          "maximum": 0.9864055514335632,
+          "clips": 12,
+          "observations": 12
+        },
+        "rotation_perpendicular_norm_min": {
+          "mean": 0.9506439665953318,
+          "median_clip_mean": 0.9621725380420685,
+          "minimum": 0.8750084638595581,
+          "maximum": 0.9818624258041382,
+          "clips": 12,
+          "observations": 12
+        }
+      },
+      "amass_eval_masked_t7": {
+        "loss": {
+          "mean": 0.05431729399909576,
+          "median_clip_mean": 0.010641013737767935,
+          "minimum": 0.0024674199521541595,
+          "maximum": 0.45393526554107666,
+          "clips": 12,
+          "observations": 12
+        },
+        "reconstruction": {
+          "mean": 0.037723555617655315,
+          "median_clip_mean": 0.009475498460233212,
+          "minimum": 0.0019648747984319925,
+          "maximum": 0.3041587471961975,
+          "clips": 12,
+          "observations": 12
+        },
+        "geometry": {
+          "mean": 0.015902352872217307,
+          "median_clip_mean": 0.0012080097803846002,
+          "minimum": 0.00017447453865315765,
+          "maximum": 0.14603422582149506,
+          "clips": 12,
+          "observations": 12
+        },
+        "style_gradient_norm": {
+          "mean": 0.11176697102685769,
+          "median_clip_mean": 0.0398342814296484,
+          "minimum": 0.00950748659670353,
+          "maximum": 0.7354585528373718,
+          "clips": 12,
+          "observations": 12
+        },
+        "total_gradient_norm": {
+          "mean": 0.5033549008270105,
+          "median_clip_mean": 0.1957644373178482,
+          "minimum": 0.07505671679973602,
+          "maximum": 2.814316749572754,
+          "clips": 12,
+          "observations": 12
+        },
+        "rotation_first_norm_min": {
+          "mean": 0.8913077066342036,
+          "median_clip_mean": 0.9120506048202515,
+          "minimum": 0.7710191607475281,
+          "maximum": 0.9800186157226562,
+          "clips": 12,
+          "observations": 12
+        },
+        "rotation_perpendicular_norm_min": {
+          "mean": 0.929024413228035,
+          "median_clip_mean": 0.9455907940864563,
+          "minimum": 0.7891523838043213,
+          "maximum": 0.9856377840042114,
+          "clips": 12,
+          "observations": 12
+        }
+      },
+      "amass_train_present_t0": {
+        "loss": {
+          "mean": 0.006449527870346274,
+          "median_clip_mean": 0.0034846881753765047,
+          "minimum": 0.0007411040714941919,
+          "maximum": 0.033934179693460464,
+          "clips": 12,
+          "observations": 72
+        },
+        "reconstruction": {
+          "mean": 0.0036483660409834962,
+          "median_clip_mean": 0.0021499275656727455,
+          "minimum": 0.000460433482658118,
+          "maximum": 0.018170328810811043,
+          "clips": 12,
+          "observations": 72
+        },
+        "geometry": {
+          "mean": 0.0006418174528638095,
+          "median_clip_mean": 0.000338546791075108,
+          "minimum": 4.190065010334365e-05,
+          "maximum": 0.00338927423581481,
+          "clips": 12,
+          "observations": 72
+        },
+        "style_gradient_norm": {
+          "mean": 0.0008538525228990087,
+          "median_clip_mean": 0.000637056053771327,
+          "minimum": 0.00026204288587905467,
+          "maximum": 0.003996413666754961,
+          "clips": 12,
+          "observations": 72
+        },
+        "total_gradient_norm": {
+          "mean": 0.10967844861766529,
+          "median_clip_mean": 0.07257812035580477,
+          "minimum": 0.02986094355583191,
+          "maximum": 0.5078244209289551,
+          "clips": 12,
+          "observations": 72
+        },
+        "rotation_first_norm_min": {
+          "mean": 0.900373678240511,
+          "median_clip_mean": 0.9226718693971634,
+          "minimum": 0.7037214636802673,
+          "maximum": 0.9786268472671509,
+          "clips": 12,
+          "observations": 72
+        },
+        "rotation_perpendicular_norm_min": {
+          "mean": 0.9309785308109388,
+          "median_clip_mean": 0.9448629717032114,
+          "minimum": 0.7708050012588501,
+          "maximum": 0.983757495880127,
+          "clips": 12,
+          "observations": 72
+        }
+      },
+      "amass_train_present_t7": {
+        "loss": {
+          "mean": 0.009789095577111261,
+          "median_clip_mean": 0.005355243493492404,
+          "minimum": 0.001101949135772884,
+          "maximum": 0.04675198718905449,
+          "clips": 12,
+          "observations": 72
+        },
+        "reconstruction": {
+          "mean": 0.0062566530104959375,
+          "median_clip_mean": 0.00380632506373028,
+          "minimum": 0.0008082242566160858,
+          "maximum": 0.027564572170376778,
+          "clips": 12,
+          "observations": 72
+        },
+        "geometry": {
+          "mean": 0.001084251646969076,
+          "median_clip_mean": 0.0005000671420323972,
+          "minimum": 4.1166753362631425e-05,
+          "maximum": 0.004674644209444523,
+          "clips": 12,
+          "observations": 72
+        },
+        "style_gradient_norm": {
+          "mean": 0.006763231694801814,
+          "median_clip_mean": 0.006802603253163397,
+          "minimum": 0.002338776597753167,
+          "maximum": 0.019157588481903076,
+          "clips": 12,
+          "observations": 72
+        },
+        "total_gradient_norm": {
+          "mean": 0.15566979100306827,
+          "median_clip_mean": 0.10741170433660349,
+          "minimum": 0.03896785527467728,
+          "maximum": 0.619179368019104,
+          "clips": 12,
+          "observations": 72
+        },
+        "rotation_first_norm_min": {
+          "mean": 0.8962053424782223,
+          "median_clip_mean": 0.9155316452185313,
+          "minimum": 0.7062526941299438,
+          "maximum": 0.9778929948806763,
+          "clips": 12,
+          "observations": 72
+        },
+        "rotation_perpendicular_norm_min": {
+          "mean": 0.9265646843446627,
+          "median_clip_mean": 0.9392417222261429,
+          "minimum": 0.7621115446090698,
+          "maximum": 0.9789288640022278,
+          "clips": 12,
+          "observations": 72
+        }
+      },
+      "amass_train_masked_t0": {
+        "loss": {
+          "mean": 0.006859728914504457,
+          "median_clip_mean": 0.003589784784708172,
+          "minimum": 0.0009837482357397676,
+          "maximum": 0.037324633449316025,
+          "clips": 12,
+          "observations": 72
+        },
+        "reconstruction": {
+          "mean": 0.004021034931712267,
+          "median_clip_mean": 0.0022144811615968747,
+          "minimum": 0.0006479427684098482,
+          "maximum": 0.020838145166635513,
+          "clips": 12,
+          "observations": 72
+        },
+        "geometry": {
+          "mean": 0.0007543948679287699,
+          "median_clip_mean": 0.0004489948308522192,
+          "minimum": 9.310518362326548e-05,
+          "maximum": 0.004378588870167732,
+          "clips": 12,
+          "observations": 72
+        },
+        "style_gradient_norm": {
+          "mean": 0.00172505477288117,
+          "median_clip_mean": 0.001186655261941875,
+          "minimum": 0.0005041849217377603,
+          "maximum": 0.009343693032860756,
+          "clips": 12,
+          "observations": 72
+        },
+        "total_gradient_norm": {
+          "mean": 0.11471712982489002,
+          "median_clip_mean": 0.07365580803404251,
+          "minimum": 0.037516649812459946,
+          "maximum": 0.5405805110931396,
+          "clips": 12,
+          "observations": 72
+        },
+        "rotation_first_norm_min": {
+          "mean": 0.900744616985321,
+          "median_clip_mean": 0.9215070654948552,
+          "minimum": 0.7119488716125488,
+          "maximum": 0.9774770140647888,
+          "clips": 12,
+          "observations": 72
+        },
+        "rotation_perpendicular_norm_min": {
+          "mean": 0.9303663621346158,
+          "median_clip_mean": 0.9465860724449158,
+          "minimum": 0.7598187923431396,
+          "maximum": 0.9805431365966797,
+          "clips": 12,
+          "observations": 72
+        }
+      },
+      "amass_train_masked_t7": {
+        "loss": {
+          "mean": 0.05778886895859614,
+          "median_clip_mean": 0.013784140658875307,
+          "minimum": 0.0032820627093315125,
+          "maximum": 0.46630337834358215,
+          "clips": 12,
+          "observations": 72
+        },
+        "reconstruction": {
+          "mean": 0.03936085979350739,
+          "median_clip_mean": 0.011295288025091093,
+          "minimum": 0.002690925495699048,
+          "maximum": 0.3149194121360779,
+          "clips": 12,
+          "observations": 72
+        },
+        "geometry": {
+          "mean": 0.016718281434805252,
+          "median_clip_mean": 0.001707429881207645,
+          "minimum": 0.0001570037566125393,
+          "maximum": 0.14911241829395294,
+          "clips": 12,
+          "observations": 72
+        },
+        "style_gradient_norm": {
+          "mean": 0.11560525560182416,
+          "median_clip_mean": 0.0477939232562979,
+          "minimum": 0.011772393248975277,
+          "maximum": 0.7906690835952759,
+          "clips": 12,
+          "observations": 72
+        },
+        "total_gradient_norm": {
+          "mean": 0.5373475675781568,
+          "median_clip_mean": 0.22900074968735376,
+          "minimum": 0.07911784201860428,
+          "maximum": 2.7764203548431396,
+          "clips": 12,
+          "observations": 72
+        },
+        "rotation_first_norm_min": {
+          "mean": 0.8635052343209586,
+          "median_clip_mean": 0.8802294482787449,
+          "minimum": 0.6993480324745178,
+          "maximum": 0.9658317565917969,
+          "clips": 12,
+          "observations": 72
+        },
+        "rotation_perpendicular_norm_min": {
+          "mean": 0.9016544272502262,
+          "median_clip_mean": 0.9209242910146713,
+          "minimum": 0.6409381628036499,
+          "maximum": 0.9693760275840759,
+          "clips": 12,
+          "observations": 72
+        }
+      }
+    },
+    "development_outlier": {
+      "eval_present": {
+        "loss": {
+          "mean": 0.07203339785337448,
+          "median_clip_mean": 0.07203339785337448,
+          "minimum": 0.07203339785337448,
+          "maximum": 0.07203339785337448,
+          "clips": 1,
+          "observations": 1
+        },
+        "style_gradient_norm": {
+          "mean": 0.533426821231842,
+          "median_clip_mean": 0.533426821231842,
+          "minimum": 0.533426821231842,
+          "maximum": 0.533426821231842,
+          "clips": 1,
+          "observations": 1
+        },
+        "total_gradient_norm": {
+          "mean": 1.6826344728469849,
+          "median_clip_mean": 1.6826344728469849,
+          "minimum": 1.6826344728469849,
+          "maximum": 1.6826344728469849,
+          "clips": 1,
+          "observations": 1
+        },
+        "rotation_first_norm_min": {
+          "mean": 0.7806265354156494,
+          "median_clip_mean": 0.7806265354156494,
+          "minimum": 0.7806265354156494,
+          "maximum": 0.7806265354156494,
+          "clips": 1,
+          "observations": 1
+        },
+        "rotation_perpendicular_norm_min": {
+          "mean": 0.8585890531539917,
+          "median_clip_mean": 0.8585890531539917,
+          "minimum": 0.8585890531539917,
+          "maximum": 0.8585890531539917,
+          "clips": 1,
+          "observations": 1
+        }
+      },
+      "eval_masked": {
+        "loss": {
+          "mean": 0.4287585914134979,
+          "median_clip_mean": 0.4287585914134979,
+          "minimum": 0.4287585914134979,
+          "maximum": 0.4287585914134979,
+          "clips": 1,
+          "observations": 1
+        },
+        "style_gradient_norm": {
+          "mean": 15.64057731628418,
+          "median_clip_mean": 15.64057731628418,
+          "minimum": 15.64057731628418,
+          "maximum": 15.64057731628418,
+          "clips": 1,
+          "observations": 1
+        },
+        "total_gradient_norm": {
+          "mean": 16.571468353271484,
+          "median_clip_mean": 16.571468353271484,
+          "minimum": 16.571468353271484,
+          "maximum": 16.571468353271484,
+          "clips": 1,
+          "observations": 1
+        },
+        "rotation_first_norm_min": {
+          "mean": 0.6746833324432373,
+          "median_clip_mean": 0.6746833324432373,
+          "minimum": 0.6746833324432373,
+          "maximum": 0.6746833324432373,
+          "clips": 1,
+          "observations": 1
+        },
+        "rotation_perpendicular_norm_min": {
+          "mean": 0.8016194701194763,
+          "median_clip_mean": 0.8016194701194763,
+          "minimum": 0.8016194701194763,
+          "maximum": 0.8016194701194763,
+          "clips": 1,
+          "observations": 1
+        }
+      },
+      "train_present": {
+        "loss": {
+          "mean": 0.0933218648036321,
+          "median_clip_mean": 0.0933218648036321,
+          "minimum": 0.08145655691623688,
+          "maximum": 0.10366211831569672,
+          "clips": 1,
+          "observations": 6
+        },
+        "style_gradient_norm": {
+          "mean": 0.1278212529917558,
+          "median_clip_mean": 0.1278212529917558,
+          "minimum": 0.0788889080286026,
+          "maximum": 0.18849976360797882,
+          "clips": 1,
+          "observations": 6
+        },
+        "total_gradient_norm": {
+          "mean": 1.49068021774292,
+          "median_clip_mean": 1.49068021774292,
+          "minimum": 1.3616915941238403,
+          "maximum": 1.7098344564437866,
+          "clips": 1,
+          "observations": 6
+        },
+        "rotation_first_norm_min": {
+          "mean": 0.7256131668885549,
+          "median_clip_mean": 0.7256131668885549,
+          "minimum": 0.7067196369171143,
+          "maximum": 0.7520290613174438,
+          "clips": 1,
+          "observations": 6
+        },
+        "rotation_perpendicular_norm_min": {
+          "mean": 0.7802931269009908,
+          "median_clip_mean": 0.7802931269009908,
+          "minimum": 0.7520443797111511,
+          "maximum": 0.7898810505867004,
+          "clips": 1,
+          "observations": 6
+        }
+      },
+      "train_masked": {
+        "loss": {
+          "mean": 0.32989439368247986,
+          "median_clip_mean": 0.32989439368247986,
+          "minimum": 0.2967590093612671,
+          "maximum": 0.3559890389442444,
+          "clips": 1,
+          "observations": 6
+        },
+        "style_gradient_norm": {
+          "mean": 0.9008604635794958,
+          "median_clip_mean": 0.9008604635794958,
+          "minimum": 0.48930278420448303,
+          "maximum": 1.4448225498199463,
+          "clips": 1,
+          "observations": 6
+        },
+        "total_gradient_norm": {
+          "mean": 2.371660312016805,
+          "median_clip_mean": 2.371660312016805,
+          "minimum": 2.1477651596069336,
+          "maximum": 2.7447633743286133,
+          "clips": 1,
+          "observations": 6
+        },
+        "rotation_first_norm_min": {
+          "mean": 0.74124809106191,
+          "median_clip_mean": 0.74124809106191,
+          "minimum": 0.6954172849655151,
+          "maximum": 0.7735616564750671,
+          "clips": 1,
+          "observations": 6
+        },
+        "rotation_perpendicular_norm_min": {
+          "mean": 0.7703055342038473,
+          "median_clip_mean": 0.7703055342038473,
+          "minimum": 0.717593789100647,
+          "maximum": 0.8066196441650391,
+          "clips": 1,
+          "observations": 6
+        }
+      }
+    },
+    "mechanism": {
+      "records": [
+        {
+          "style_train": false,
+          "decoder_train": false,
+          "seed": 701,
+          "loss": 0.4287585914134979,
+          "latent_gradient_norm": 1.559013843536377,
+          "register_norm": 7.565747261047363,
+          "register_gradient_norm": 0.20159214735031128,
+          "style_parameter_gradient_norm": 15.64057731628418,
+          "decoder_parameter_gradient_norm": 5.475938320159912
+        },
+        {
+          "style_train": false,
+          "decoder_train": false,
+          "seed": 702,
+          "loss": 0.4287585914134979,
+          "latent_gradient_norm": 1.559013843536377,
+          "register_norm": 7.565747261047363,
+          "register_gradient_norm": 0.20159214735031128,
+          "style_parameter_gradient_norm": 15.64057731628418,
+          "decoder_parameter_gradient_norm": 5.475938320159912
+        },
+        {
+          "style_train": false,
+          "decoder_train": false,
+          "seed": 703,
+          "loss": 0.4287585914134979,
+          "latent_gradient_norm": 1.559013843536377,
+          "register_norm": 7.565747261047363,
+          "register_gradient_norm": 0.20159214735031128,
+          "style_parameter_gradient_norm": 15.64057731628418,
+          "decoder_parameter_gradient_norm": 5.475938320159912
+        },
+        {
+          "style_train": false,
+          "decoder_train": true,
+          "seed": 701,
+          "loss": 0.5006248950958252,
+          "latent_gradient_norm": 1.8604621887207031,
+          "register_norm": 7.565747261047363,
+          "register_gradient_norm": 0.2398144155740738,
+          "style_parameter_gradient_norm": 18.239788055419922,
+          "decoder_parameter_gradient_norm": 6.42863655090332
+        },
+        {
+          "style_train": false,
+          "decoder_train": true,
+          "seed": 702,
+          "loss": 0.45239123702049255,
+          "latent_gradient_norm": 1.5327444076538086,
+          "register_norm": 7.565747261047363,
+          "register_gradient_norm": 0.19729770720005035,
+          "style_parameter_gradient_norm": 16.614280700683594,
+          "decoder_parameter_gradient_norm": 5.642616271972656
+        },
+        {
+          "style_train": false,
+          "decoder_train": true,
+          "seed": 703,
+          "loss": 0.37643763422966003,
+          "latent_gradient_norm": 0.8210333585739136,
+          "register_norm": 7.565747261047363,
+          "register_gradient_norm": 0.10584055632352829,
+          "style_parameter_gradient_norm": 7.520059108734131,
+          "decoder_parameter_gradient_norm": 3.5450875759124756
+        },
+        {
+          "style_train": true,
+          "decoder_train": false,
+          "seed": 701,
+          "loss": 0.3105919361114502,
+          "latent_gradient_norm": 0.21075722575187683,
+          "register_norm": 7.623916149139404,
+          "register_gradient_norm": 0.02758226916193962,
+          "style_parameter_gradient_norm": 1.0956679582595825,
+          "decoder_parameter_gradient_norm": 2.124999761581421
+        },
+        {
+          "style_train": true,
+          "decoder_train": false,
+          "seed": 702,
+          "loss": 0.3233112692832947,
+          "latent_gradient_norm": 0.1880769282579422,
+          "register_norm": 7.141980171203613,
+          "register_gradient_norm": 0.02619951218366623,
+          "style_parameter_gradient_norm": 0.7380355596542358,
+          "decoder_parameter_gradient_norm": 2.0765984058380127
+        },
+        {
+          "style_train": true,
+          "decoder_train": false,
+          "seed": 703,
+          "loss": 0.33269062638282776,
+          "latent_gradient_norm": 0.16806362569332123,
+          "register_norm": 8.05774974822998,
+          "register_gradient_norm": 0.020741891115903854,
+          "style_parameter_gradient_norm": 0.4544373154640198,
+          "decoder_parameter_gradient_norm": 2.130185604095459
+        },
+        {
+          "style_train": true,
+          "decoder_train": true,
+          "seed": 701,
+          "loss": 0.3027664124965668,
+          "latent_gradient_norm": 0.17714624106884003,
+          "register_norm": 7.623916149139404,
+          "register_gradient_norm": 0.02323518693447113,
+          "style_parameter_gradient_norm": 0.8206135034561157,
+          "decoder_parameter_gradient_norm": 1.9669493436813354
+        },
+        {
+          "style_train": true,
+          "decoder_train": true,
+          "seed": 702,
+          "loss": 0.31980690360069275,
+          "latent_gradient_norm": 0.17373669147491455,
+          "register_norm": 7.141980171203613,
+          "register_gradient_norm": 0.0243260208517313,
+          "style_parameter_gradient_norm": 0.5275730490684509,
+          "decoder_parameter_gradient_norm": 1.9065595865249634
+        },
+        {
+          "style_train": true,
+          "decoder_train": true,
+          "seed": 703,
+          "loss": 0.33381205797195435,
+          "latent_gradient_norm": 0.1627306342124939,
+          "register_norm": 8.05774974822998,
+          "register_gradient_norm": 0.02013295330107212,
+          "style_parameter_gradient_norm": 0.4728820025920868,
+          "decoder_parameter_gradient_norm": 2.0787928104400635
+        }
+      ],
+      "finite_difference": [
+        {
+          "epsilon": 0.01,
+          "analytic": 1.5251952409744263,
+          "numerical": 1.5244171023368835,
+          "relative_error": 0.0005101895263229267
+        },
+        {
+          "epsilon": 0.001,
+          "analytic": 1.5251952409744263,
+          "numerical": 1.5251636505126953,
+          "relative_error": 2.071240512839151e-05
+        },
+        {
+          "epsilon": 0.0001,
+          "analytic": 1.5251952409744263,
+          "numerical": 1.5246868133544922,
+          "relative_error": 0.0003333524825380747
+        }
+      ],
+      "source_quaternion_max_norm_error": 5.960464477539063e-08,
+      "note": "Same held-out CMU window/noise, history masked, training attention biases zero. Encoder and decoder dropout seeded separately; this is not the historical stochastic update."
+    },
+    "precision": {
+      "float32": {
+        "geometry": 0.22923780977725983,
+        "geometry_output_gradient_norm": 0.09447784791112843
+      },
+      "float64": {
+        "geometry": 0.22923779875215752,
+        "geometry_output_gradient_norm": 0.09447784794398115
+      },
+      "relative_gradient_difference": 1.2908794516063465e-07
+    },
+    "target_fk_max_error": 5.960464477539062e-07,
+    "target_min_rotation_perpendicular_norm": 0.9999998211860657
+  },
+  "validation": {
+    "status": "pass",
+    "probes": 700,
+    "gradient_rows": 4200,
+    "paired_rng_checks": 300,
+    "training_clips": 24,
+    "development_outliers": 1,
+    "prior_terms_matched_with_tolerance": 6,
+    "finite": true,
+    "unique": true,
+    "gifs": {
+      "outlier_denoising.gif": 10,
+      "outlier_reference.gif": 75
+    },
+    "model_unchanged": true,
+    "focused_tests": 8,
+    "links": 8
+  },
+  "report_sources_sha256": {
+    "scripts/diagnostics/outlier_gradient_mechanism.py": "8b461d326f75f25e31450785ee4a135b44fd29d2ce8ed844dbb983f1ea24027f",
+    "scripts/diagnostics/training_gradient_report.py": "ebef75530c8ec2655e2eb099cc47f327f676a773373cfca39a971931fb0bd9cb",
+    "tests/test_training_gradient_audit.py": "6251ea8f26a6127a0f5c8e1d373702dc211a4b80e1cc41ac89f5f64bf151ecff"
+  }
+}

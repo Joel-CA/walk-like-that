@@ -1,0 +1,15 @@
+# Historical unseen-style preview — 2026-10-30
+
+The current epoch100 checkpoint has no held-out styles: it trained on all 100 style categories. Reserved clips are unseen clips of known categories, not unseen styles. The planned unseen90_10 protocol exists but no completed checkpoint for it was found in the local records.
+
+For an immediate illustration, generated a four-second comparison using the archived epoch26 checkpoint, whose saved holdout_styles are Aeroplane and Dinosaur, and the current all100 epoch100 checkpoint. Neutral is a seen control. Both use the same centered FW reference clips, Neutral initial history, seed 2026, forward command 0.8 m/s and default +2/-1 attention. No target-style history is used to initialize generation. This is kinematic generation, not a physics tracking policy.
+
+Open `runs/unseen_style_preview_20261030/comparison.gif` or its index.html gallery. Columns: Neutral, Aeroplane, Dinosaur. Rows: recorded reference, historical epoch26 generation, current epoch100 generation. All models start from Neutral; the recorded reference is not a frame-aligned reconstruction target. Camera follows the root. Reference conditioning supplies an example even for an unseen style: unseen means excluded from generator training, not absent at inference.
+
+Historical epoch26 responds to the two held-out examples: mean wrist separation in seconds 1–4 is 0.51 m for Neutral, 0.99 m for Aeroplane and 0.43 m for Dinosaur; knee flexion is 24.7°, 28.7° and 37.0°, respectively. The current model gives 0.49/1.31/0.31 m wrist separation and 21.0°/24.0°/58.5° knee flexion. These describe pose differences, not style accuracy or perceptual quality.
+
+Do not attribute differences solely to training exposure: the checkpoints have different objectives, training schedules and training durations. Aeroplane/Dinosaur were also repeatedly inspected during historical development, so they are training holdouts but not untouched final evaluation styles. One seed/reference/command and four seconds per style do not establish broad generalization. This preview cannot show how the current all100 checkpoint responds to a truly unseen category.
+
+For the current checkpoint, a genuine unseen-category demonstration needs a new external motion example with compatible skeleton/representation (retargeting may be required). For a controlled 100STYLE unseen-style benchmark, use a freshly trained model with the already specified unseen90_10 protocol, with separate compute authorization; removing styles at inference cannot undo training exposure. No new training or remote jobs were launched here, and the next decoder-feedback diagnostic remains unexecuted.
+
+Artifacts: six 120-frame finite NPZ rollouts, 60-frame decoded GIF, summary.csv, exact reference/checkpoint/config manifest, generator script and representative frame_3s.png under runs/unseen_style_preview_20261030/. Existing loader, rollout and renderer were reused without source changes. Raw artifacts remain local and ignored by Git.

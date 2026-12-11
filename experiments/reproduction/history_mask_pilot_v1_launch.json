@@ -1,0 +1,195 @@
+{
+  "status": "submitted",
+  "date": "2026-11-10",
+  "staging": {
+    "remote": "$REMOTE_REPO/runs/history_mask_pilot_v1_20261110",
+    "plan_sha256": "7d77e6276bb20d3cf259e01afb2c64925c79aa209f75f0d500f7099fae7e1f5e",
+    "source_hashes_sha256": "278a147af448450cc9d9d4c6765b8571b186f571e140d8eebaa132b5532ce586",
+    "archive_sha256": "fab294d1c5e5bf6b115fa52186632831959dbc8a9e83f84c64ee619864a21f1b",
+    "files": 78,
+    "commit": "0fc749eeaef6013036cd6bf77141b01e4b6ab7c6",
+    "tests": {
+      "passed": 483,
+      "skipped": 3
+    },
+    "date": "2026-11-10"
+  },
+  "plan": {
+    "version": "history_mask_pilot_v1",
+    "checkpoint": "$REMOTE_REPO/runs/partition_v3_resume_e11_20_20261101/train/epoch_0100.pt",
+    "parent": {
+      "sha256": "3aac342b6b27639a908da579bae40049e0c36d7f096a52297727c1e48d35ab47",
+      "epoch": 99,
+      "step": 1875400,
+      "joint_protocol": {
+        "version": "cross_v2",
+        "amass_manifest_sha256": "714deeaf8d96c47108aeab13063eef36fe1baa9ace43a448c78f3d459d3c7ae3",
+        "stride": 10,
+        "sampling_mode": "balanced",
+        "amass_ratio": 0.5,
+        "sampler": "epoch_random_cycles_v2",
+        "seed": 42,
+        "partition_sha256": "5996048c4cb735d8393279a469877f70b9381f35bf4ee08f98d68e2fbd85614b"
+      }
+    },
+    "style_data": "$REMOTE_REPO/data/100style.pkl",
+    "style_protocol": "$REMOTE_REPO/runs/history_mask_pilot_v1_20261110/source/inputs/style_protocol.json",
+    "amass_data": "$REMOTE_REPO/runs/partition_v3_resume_e11_20_20261101/inputs/amass",
+    "amass_protocol": "$REMOTE_REPO/runs/history_mask_pilot_v1_20261110/source/inputs/amass_protocol.json",
+    "output_root": "$REMOTE_REPO/runs/history_mask_pilot_v1_20261110/outputs",
+    "updates": 2000,
+    "arms": [
+      {
+        "name": "seed4021_mask015",
+        "seed": 4021,
+        "delta": {
+          "past_mask_prob": 0.15
+        },
+        "control": null
+      },
+      {
+        "name": "seed4021_mask030",
+        "seed": 4021,
+        "delta": {
+          "past_mask_prob": 0.3
+        },
+        "control": "seed4021_mask015"
+      },
+      {
+        "name": "seed4022_mask015",
+        "seed": 4022,
+        "delta": {
+          "past_mask_prob": 0.15
+        },
+        "control": null
+      },
+      {
+        "name": "seed4022_mask030",
+        "seed": 4022,
+        "delta": {
+          "past_mask_prob": 0.3
+        },
+        "control": "seed4022_mask015"
+      }
+    ],
+    "wandb": {
+      "mode": "online",
+      "project": "walk-like-that",
+      "entity": "<wandb-entity>",
+      "log_every": 100,
+      "log_checkpoints": false
+    }
+  },
+  "submission": {
+    "plan_sha256": "7d77e6276bb20d3cf259e01afb2c64925c79aa209f75f0d500f7099fae7e1f5e",
+    "jobs": [
+      {
+        "index": 0,
+        "arm": "seed4021_mask015",
+        "job_id": "13960777",
+        "dependency": null,
+        "command": [
+          "sbatch",
+          "--parsable",
+          "--job-name=wlt-m4021-15",
+          "--comment=wlt-mask-pilot-v1-7d77e6276bb2",
+          "--output=$REMOTE_REPO/runs/history_mask_pilot_v1_20261110/logs/seed4021_mask015_%j.out",
+          "scripts/slurm/history_mask_pilot.slurm",
+          "0",
+          "7d77e6276bb20d3cf259e01afb2c64925c79aa209f75f0d500f7099fae7e1f5e"
+        ],
+        "submitted_at": 1794305948.7314248
+      },
+      {
+        "index": 1,
+        "arm": "seed4021_mask030",
+        "job_id": "13960778",
+        "dependency": "13960777",
+        "command": [
+          "sbatch",
+          "--parsable",
+          "--job-name=wlt-m4021-30",
+          "--comment=wlt-mask-pilot-v1-7d77e6276bb2",
+          "--output=$REMOTE_REPO/runs/history_mask_pilot_v1_20261110/logs/seed4021_mask030_%j.out",
+          "--dependency=afterok:13960777",
+          "scripts/slurm/history_mask_pilot.slurm",
+          "1",
+          "7d77e6276bb20d3cf259e01afb2c64925c79aa209f75f0d500f7099fae7e1f5e"
+        ],
+        "submitted_at": 1794305948.7503536
+      },
+      {
+        "index": 2,
+        "arm": "seed4022_mask015",
+        "job_id": "13960779",
+        "dependency": "13960778",
+        "command": [
+          "sbatch",
+          "--parsable",
+          "--job-name=wlt-m4022-15",
+          "--comment=wlt-mask-pilot-v1-7d77e6276bb2",
+          "--output=$REMOTE_REPO/runs/history_mask_pilot_v1_20261110/logs/seed4022_mask015_%j.out",
+          "--dependency=afterok:13960778",
+          "scripts/slurm/history_mask_pilot.slurm",
+          "2",
+          "7d77e6276bb20d3cf259e01afb2c64925c79aa209f75f0d500f7099fae7e1f5e"
+        ],
+        "submitted_at": 1794305948.7658079
+      },
+      {
+        "index": 3,
+        "arm": "seed4022_mask030",
+        "job_id": "13960780",
+        "dependency": "13960779",
+        "command": [
+          "sbatch",
+          "--parsable",
+          "--job-name=wlt-m4022-30",
+          "--comment=wlt-mask-pilot-v1-7d77e6276bb2",
+          "--output=$REMOTE_REPO/runs/history_mask_pilot_v1_20261110/logs/seed4022_mask030_%j.out",
+          "--dependency=afterok:13960779",
+          "scripts/slurm/history_mask_pilot.slurm",
+          "3",
+          "7d77e6276bb20d3cf259e01afb2c64925c79aa209f75f0d500f7099fae7e1f5e"
+        ],
+        "submitted_at": 1794305950.604948
+      }
+    ],
+    "status": "submitted"
+  },
+  "initial_scheduler_observation": {
+    "observed_at_unix": 1794306038.2434802,
+    "queue": {
+      "returncode": 0,
+      "stdout": "13960780|PENDING|0:00|(Dependency)\n13960779|PENDING|0:00|(Dependency)\n13960778|PENDING|0:00|(Dependency)\n13960777|RUNNING|1:28|gpu-node\n",
+      "stderr": ""
+    },
+    "accounting": {
+      "returncode": 0,
+      "stdout": "13960777|RUNNING|0:0|00:01:28|02:00:00\n13960778|PENDING|0:0|00:00:00|02:00:00\n13960779|PENDING|0:0|00:00:00|02:00:00\n13960780|PENDING|0:0|00:00:00|02:00:00\n",
+      "stderr": ""
+    }
+  },
+  "recovery": "System python3.6 rejected subprocess text/capture_output before any scheduler call. Verified zero receipts/outputs and no matching queued job; submitted once with configured environment Python.",
+  "validation": {
+    "full_suite_passed": 483,
+    "skipped": 3,
+    "actual_parent_restore_verified": true,
+    "baseline_trainer_unchanged": true
+  },
+  "next": "Verify exact update caps and pairing receipts after completion, then evaluate frozen three-pair blend/steering protocol; no automatic extension or promotion.",
+  "latest_scheduler_observation": {
+    "observed_at_unix": 1794306244.5716977,
+    "queue": {
+      "returncode": 0,
+      "stdout": "13960780|PENDING|0:00|(Dependency)\n13960779|PENDING|0:00|(Dependency)\n13960778|PENDING|0:00|(Dependency)\n13960777|RUNNING|4:54|gpu-node\n",
+      "stderr": ""
+    },
+    "accounting": {
+      "returncode": 0,
+      "stdout": "13960777|RUNNING|0:0|00:04:54|02:00:00\n13960778|PENDING|0:0|00:00:00|02:00:00\n13960779|PENDING|0:0|00:00:00|02:00:00\n13960780|PENDING|0:0|00:00:00|02:00:00\n",
+      "stderr": ""
+    },
+    "optimizer_updates_observed": false
+  }
+}

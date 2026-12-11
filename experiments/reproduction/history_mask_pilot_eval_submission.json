@@ -1,0 +1,8 @@
+{
+  "job_id": "13962846",
+  "previous_job_id": "13962744",
+  "submitted_at_utc": "2026-11-10T12:54:01.325358+00:00",
+  "script": "scripts/slurm/evaluate_history_mask_pilot.slurm",
+  "array": "0-4%2",
+  "status": "SUBMITTED"
+}

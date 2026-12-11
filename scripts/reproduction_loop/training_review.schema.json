@@ -1,0 +1,44 @@
+{
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "decision",
+    "reviewed_job",
+    "epoch",
+    "checkpoint_sha256",
+    "allow_max_walltime",
+    "reasoning",
+    "concerns"
+  ],
+  "properties": {
+    "decision": {
+      "type": "string",
+      "enum": [
+        "continue",
+        "hold",
+        "complete"
+      ]
+    },
+    "reviewed_job": {
+      "type": "string"
+    },
+    "epoch": {
+      "type": "integer"
+    },
+    "checkpoint_sha256": {
+      "type": "string"
+    },
+    "allow_max_walltime": {
+      "type": "boolean"
+    },
+    "reasoning": {
+      "type": "string"
+    },
+    "concerns": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  }
+}

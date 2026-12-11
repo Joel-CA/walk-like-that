@@ -1,0 +1,2672 @@
+{
+  "version": 1,
+  "data_sha256": "80112a723e5eb764bdee160032c916693e3c347006c8cb457dc5d263381d3878",
+  "fps": 30,
+  "past_frames": 10,
+  "future_frames": 20,
+  "diffusion_steps": 8,
+  "seeds": [
+    101,
+    202,
+    303
+  ],
+  "seconds": 10.0,
+  "holdout_styles": [
+    "Aeroplane",
+    "Dinosaur"
+  ],
+  "seen_styles": [
+    "Neutral",
+    "Zombie",
+    "Chicken",
+    "Old"
+  ],
+  "windows": [
+    {
+      "id": 0,
+      "filename": "Aeroplane/Aeroplane_BR.bvh",
+      "style": "Aeroplane",
+      "split": "heldout",
+      "start": 0,
+      "reference_start": 1866,
+      "reference_length": 30,
+      "swapped_id": 96
+    },
+    {
+      "id": 1,
+      "filename": "Aeroplane/Aeroplane_BR.bvh",
+      "style": "Aeroplane",
+      "split": "heldout",
+      "start": 372,
+      "reference_start": 863,
+      "reference_length": 90,
+      "swapped_id": 97
+    },
+    {
+      "id": 2,
+      "filename": "Aeroplane/Aeroplane_BR.bvh",
+      "style": "Aeroplane",
+      "split": "heldout",
+      "start": 745,
+      "reference_start": 198,
+      "reference_length": 150,
+      "swapped_id": 98
+    },
+    {
+      "id": 3,
+      "filename": "Aeroplane/Aeroplane_BR.bvh",
+      "style": "Aeroplane",
+      "split": "heldout",
+      "start": 1117,
+      "reference_start": 1341,
+      "reference_length": 30,
+      "swapped_id": 99
+    },
+    {
+      "id": 4,
+      "filename": "Aeroplane/Aeroplane_BR.bvh",
+      "style": "Aeroplane",
+      "split": "heldout",
+      "start": 1490,
+      "reference_start": 1364,
+      "reference_length": 90,
+      "swapped_id": 100
+    },
+    {
+      "id": 5,
+      "filename": "Aeroplane/Aeroplane_BR.bvh",
+      "style": "Aeroplane",
+      "split": "heldout",
+      "start": 1862,
+      "reference_start": 534,
+      "reference_length": 150,
+      "swapped_id": 101
+    },
+    {
+      "id": 6,
+      "filename": "Aeroplane/Aeroplane_BR.bvh",
+      "style": "Aeroplane",
+      "split": "heldout",
+      "start": 2235,
+      "reference_start": 1080,
+      "reference_length": 30,
+      "swapped_id": 102
+    },
+    {
+      "id": 7,
+      "filename": "Aeroplane/Aeroplane_BR.bvh",
+      "style": "Aeroplane",
+      "split": "heldout",
+      "start": 2608,
+      "reference_start": 2349,
+      "reference_length": 90,
+      "swapped_id": 103
+    },
+    {
+      "id": 8,
+      "filename": "Aeroplane/Aeroplane_BW.bvh",
+      "style": "Aeroplane",
+      "split": "heldout",
+      "start": 0,
+      "reference_start": 2243,
+      "reference_length": 30,
+      "swapped_id": 104
+    },
+    {
+      "id": 9,
+      "filename": "Aeroplane/Aeroplane_BW.bvh",
+      "style": "Aeroplane",
+      "split": "heldout",
+      "start": 624,
+      "reference_start": 1067,
+      "reference_length": 90,
+      "swapped_id": 105
+    },
+    {
+      "id": 10,
+      "filename": "Aeroplane/Aeroplane_BW.bvh",
+      "style": "Aeroplane",
+      "split": "heldout",
+      "start": 1248,
+      "reference_start": 850,
+      "reference_length": 150,
+      "swapped_id": 106
+    },
+    {
+      "id": 11,
+      "filename": "Aeroplane/Aeroplane_BW.bvh",
+      "style": "Aeroplane",
+      "split": "heldout",
+      "start": 1872,
+      "reference_start": 3744,
+      "reference_length": 30,
+      "swapped_id": 107
+    },
+    {
+      "id": 12,
+      "filename": "Aeroplane/Aeroplane_BW.bvh",
+      "style": "Aeroplane",
+      "split": "heldout",
+      "start": 2496,
+      "reference_start": 886,
+      "reference_length": 90,
+      "swapped_id": 108
+    },
+    {
+      "id": 13,
+      "filename": "Aeroplane/Aeroplane_BW.bvh",
+      "style": "Aeroplane",
+      "split": "heldout",
+      "start": 3120,
+      "reference_start": 1966,
+      "reference_length": 150,
+      "swapped_id": 109
+    },
+    {
+      "id": 14,
+      "filename": "Aeroplane/Aeroplane_BW.bvh",
+      "style": "Aeroplane",
+      "split": "heldout",
+      "start": 3744,
+      "reference_start": 594,
+      "reference_length": 30,
+      "swapped_id": 110
+    },
+    {
+      "id": 15,
+      "filename": "Aeroplane/Aeroplane_BW.bvh",
+      "style": "Aeroplane",
+      "split": "heldout",
+      "start": 4369,
+      "reference_start": 664,
+      "reference_length": 90,
+      "swapped_id": 111
+    },
+    {
+      "id": 16,
+      "filename": "Aeroplane/Aeroplane_FR.bvh",
+      "style": "Aeroplane",
+      "split": "heldout",
+      "start": 0,
+      "reference_start": 1041,
+      "reference_length": 30,
+      "swapped_id": 112
+    },
+    {
+      "id": 17,
+      "filename": "Aeroplane/Aeroplane_FR.bvh",
+      "style": "Aeroplane",
+      "split": "heldout",
+      "start": 290,
+      "reference_start": 932,
+      "reference_length": 90,
+      "swapped_id": 113
+    },
+    {
+      "id": 18,
+      "filename": "Aeroplane/Aeroplane_FR.bvh",
+      "style": "Aeroplane",
+      "split": "heldout",
+      "start": 581,
+      "reference_start": 1013,
+      "reference_length": 150,
+      "swapped_id": 114
+    },
+    {
+      "id": 19,
+      "filename": "Aeroplane/Aeroplane_FR.bvh",
+      "style": "Aeroplane",
+      "split": "heldout",
+      "start": 872,
+      "reference_start": 715,
+      "reference_length": 30,
+      "swapped_id": 115
+    },
+    {
+      "id": 20,
+      "filename": "Aeroplane/Aeroplane_FR.bvh",
+      "style": "Aeroplane",
+      "split": "heldout",
+      "start": 1162,
+      "reference_start": 1811,
+      "reference_length": 90,
+      "swapped_id": 116
+    },
+    {
+      "id": 21,
+      "filename": "Aeroplane/Aeroplane_FR.bvh",
+      "style": "Aeroplane",
+      "split": "heldout",
+      "start": 1453,
+      "reference_start": 1802,
+      "reference_length": 150,
+      "swapped_id": 117
+    },
+    {
+      "id": 22,
+      "filename": "Aeroplane/Aeroplane_FR.bvh",
+      "style": "Aeroplane",
+      "split": "heldout",
+      "start": 1744,
+      "reference_start": 584,
+      "reference_length": 30,
+      "swapped_id": 118
+    },
+    {
+      "id": 23,
+      "filename": "Aeroplane/Aeroplane_FR.bvh",
+      "style": "Aeroplane",
+      "split": "heldout",
+      "start": 2035,
+      "reference_start": 1154,
+      "reference_length": 90,
+      "swapped_id": 119
+    },
+    {
+      "id": 24,
+      "filename": "Aeroplane/Aeroplane_FW.bvh",
+      "style": "Aeroplane",
+      "split": "heldout",
+      "start": 0,
+      "reference_start": 2461,
+      "reference_length": 30,
+      "swapped_id": 120
+    },
+    {
+      "id": 25,
+      "filename": "Aeroplane/Aeroplane_FW.bvh",
+      "style": "Aeroplane",
+      "split": "heldout",
+      "start": 500,
+      "reference_start": 3396,
+      "reference_length": 90,
+      "swapped_id": 121
+    },
+    {
+      "id": 26,
+      "filename": "Aeroplane/Aeroplane_FW.bvh",
+      "style": "Aeroplane",
+      "split": "heldout",
+      "start": 1000,
+      "reference_start": 234,
+      "reference_length": 150,
+      "swapped_id": 122
+    },
+    {
+      "id": 27,
+      "filename": "Aeroplane/Aeroplane_FW.bvh",
+      "style": "Aeroplane",
+      "split": "heldout",
+      "start": 1500,
+      "reference_start": 2958,
+      "reference_length": 30,
+      "swapped_id": 123
+    },
+    {
+      "id": 28,
+      "filename": "Aeroplane/Aeroplane_FW.bvh",
+      "style": "Aeroplane",
+      "split": "heldout",
+      "start": 2000,
+      "reference_start": 168,
+      "reference_length": 90,
+      "swapped_id": 124
+    },
+    {
+      "id": 29,
+      "filename": "Aeroplane/Aeroplane_FW.bvh",
+      "style": "Aeroplane",
+      "split": "heldout",
+      "start": 2500,
+      "reference_start": 991,
+      "reference_length": 150,
+      "swapped_id": 125
+    },
+    {
+      "id": 30,
+      "filename": "Aeroplane/Aeroplane_FW.bvh",
+      "style": "Aeroplane",
+      "split": "heldout",
+      "start": 3000,
+      "reference_start": 3175,
+      "reference_length": 30,
+      "swapped_id": 126
+    },
+    {
+      "id": 31,
+      "filename": "Aeroplane/Aeroplane_FW.bvh",
+      "style": "Aeroplane",
+      "split": "heldout",
+      "start": 3500,
+      "reference_start": 3376,
+      "reference_length": 90,
+      "swapped_id": 127
+    },
+    {
+      "id": 32,
+      "filename": "Aeroplane/Aeroplane_ID.bvh",
+      "style": "Aeroplane",
+      "split": "heldout",
+      "start": 0,
+      "reference_start": 312,
+      "reference_length": 30,
+      "swapped_id": 128
+    },
+    {
+      "id": 33,
+      "filename": "Aeroplane/Aeroplane_ID.bvh",
+      "style": "Aeroplane",
+      "split": "heldout",
+      "start": 57,
+      "reference_start": 315,
+      "reference_length": 90,
+      "swapped_id": 129
+    },
+    {
+      "id": 34,
+      "filename": "Aeroplane/Aeroplane_ID.bvh",
+      "style": "Aeroplane",
+      "split": "heldout",
+      "start": 115,
+      "reference_start": 262,
+      "reference_length": 150,
+      "swapped_id": 130
+    },
+    {
+      "id": 35,
+      "filename": "Aeroplane/Aeroplane_ID.bvh",
+      "style": "Aeroplane",
+      "split": "heldout",
+      "start": 173,
+      "reference_start": 35,
+      "reference_length": 30,
+      "swapped_id": 131
+    },
+    {
+      "id": 36,
+      "filename": "Aeroplane/Aeroplane_ID.bvh",
+      "style": "Aeroplane",
+      "split": "heldout",
+      "start": 231,
+      "reference_start": 76,
+      "reference_length": 90,
+      "swapped_id": 132
+    },
+    {
+      "id": 37,
+      "filename": "Aeroplane/Aeroplane_ID.bvh",
+      "style": "Aeroplane",
+      "split": "heldout",
+      "start": 289,
+      "reference_start": 106,
+      "reference_length": 150,
+      "swapped_id": 133
+    },
+    {
+      "id": 38,
+      "filename": "Aeroplane/Aeroplane_ID.bvh",
+      "style": "Aeroplane",
+      "split": "heldout",
+      "start": 347,
+      "reference_start": 249,
+      "reference_length": 30,
+      "swapped_id": 134
+    },
+    {
+      "id": 39,
+      "filename": "Aeroplane/Aeroplane_ID.bvh",
+      "style": "Aeroplane",
+      "split": "heldout",
+      "start": 405,
+      "reference_start": 299,
+      "reference_length": 90,
+      "swapped_id": 135
+    },
+    {
+      "id": 40,
+      "filename": "Aeroplane/Aeroplane_SR.bvh",
+      "style": "Aeroplane",
+      "split": "heldout",
+      "start": 0,
+      "reference_start": 415,
+      "reference_length": 30,
+      "swapped_id": 136
+    },
+    {
+      "id": 41,
+      "filename": "Aeroplane/Aeroplane_SR.bvh",
+      "style": "Aeroplane",
+      "split": "heldout",
+      "start": 175,
+      "reference_start": 633,
+      "reference_length": 90,
+      "swapped_id": 137
+    },
+    {
+      "id": 42,
+      "filename": "Aeroplane/Aeroplane_SR.bvh",
+      "style": "Aeroplane",
+      "split": "heldout",
+      "start": 351,
+      "reference_start": 92,
+      "reference_length": 150,
+      "swapped_id": 138
+    },
+    {
+      "id": 43,
+      "filename": "Aeroplane/Aeroplane_SR.bvh",
+      "style": "Aeroplane",
+      "split": "heldout",
+      "start": 526,
+      "reference_start": 293,
+      "reference_length": 30,
+      "swapped_id": 139
+    },
+    {
+      "id": 44,
+      "filename": "Aeroplane/Aeroplane_SR.bvh",
+      "style": "Aeroplane",
+      "split": "heldout",
+      "start": 702,
+      "reference_start": 790,
+      "reference_length": 90,
+      "swapped_id": 140
+    },
+    {
+      "id": 45,
+      "filename": "Aeroplane/Aeroplane_SR.bvh",
+      "style": "Aeroplane",
+      "split": "heldout",
+      "start": 877,
+      "reference_start": 176,
+      "reference_length": 150,
+      "swapped_id": 141
+    },
+    {
+      "id": 46,
+      "filename": "Aeroplane/Aeroplane_SR.bvh",
+      "style": "Aeroplane",
+      "split": "heldout",
+      "start": 1053,
+      "reference_start": 356,
+      "reference_length": 30,
+      "swapped_id": 142
+    },
+    {
+      "id": 47,
+      "filename": "Aeroplane/Aeroplane_SR.bvh",
+      "style": "Aeroplane",
+      "split": "heldout",
+      "start": 1229,
+      "reference_start": 812,
+      "reference_length": 90,
+      "swapped_id": 143
+    },
+    {
+      "id": 48,
+      "filename": "Aeroplane/Aeroplane_SW.bvh",
+      "style": "Aeroplane",
+      "split": "heldout",
+      "start": 0,
+      "reference_start": 1920,
+      "reference_length": 30,
+      "swapped_id": 144
+    },
+    {
+      "id": 49,
+      "filename": "Aeroplane/Aeroplane_SW.bvh",
+      "style": "Aeroplane",
+      "split": "heldout",
+      "start": 383,
+      "reference_start": 261,
+      "reference_length": 90,
+      "swapped_id": 145
+    },
+    {
+      "id": 50,
+      "filename": "Aeroplane/Aeroplane_SW.bvh",
+      "style": "Aeroplane",
+      "split": "heldout",
+      "start": 766,
+      "reference_start": 1914,
+      "reference_length": 150,
+      "swapped_id": 146
+    },
+    {
+      "id": 51,
+      "filename": "Aeroplane/Aeroplane_SW.bvh",
+      "style": "Aeroplane",
+      "split": "heldout",
+      "start": 1149,
+      "reference_start": 597,
+      "reference_length": 30,
+      "swapped_id": 147
+    },
+    {
+      "id": 52,
+      "filename": "Aeroplane/Aeroplane_SW.bvh",
+      "style": "Aeroplane",
+      "split": "heldout",
+      "start": 1532,
+      "reference_start": 2440,
+      "reference_length": 90,
+      "swapped_id": 148
+    },
+    {
+      "id": 53,
+      "filename": "Aeroplane/Aeroplane_SW.bvh",
+      "style": "Aeroplane",
+      "split": "heldout",
+      "start": 1915,
+      "reference_start": 76,
+      "reference_length": 150,
+      "swapped_id": 149
+    },
+    {
+      "id": 54,
+      "filename": "Aeroplane/Aeroplane_SW.bvh",
+      "style": "Aeroplane",
+      "split": "heldout",
+      "start": 2298,
+      "reference_start": 600,
+      "reference_length": 30,
+      "swapped_id": 150
+    },
+    {
+      "id": 55,
+      "filename": "Aeroplane/Aeroplane_SW.bvh",
+      "style": "Aeroplane",
+      "split": "heldout",
+      "start": 2682,
+      "reference_start": 2578,
+      "reference_length": 90,
+      "swapped_id": 151
+    },
+    {
+      "id": 56,
+      "filename": "Aeroplane/Aeroplane_TR1.bvh",
+      "style": "Aeroplane",
+      "split": "heldout",
+      "start": 0,
+      "reference_start": 328,
+      "reference_length": 30,
+      "swapped_id": 152
+    },
+    {
+      "id": 57,
+      "filename": "Aeroplane/Aeroplane_TR1.bvh",
+      "style": "Aeroplane",
+      "split": "heldout",
+      "start": 405,
+      "reference_start": 2059,
+      "reference_length": 90,
+      "swapped_id": 153
+    },
+    {
+      "id": 58,
+      "filename": "Aeroplane/Aeroplane_TR1.bvh",
+      "style": "Aeroplane",
+      "split": "heldout",
+      "start": 811,
+      "reference_start": 1181,
+      "reference_length": 150,
+      "swapped_id": 154
+    },
+    {
+      "id": 59,
+      "filename": "Aeroplane/Aeroplane_TR1.bvh",
+      "style": "Aeroplane",
+      "split": "heldout",
+      "start": 1217,
+      "reference_start": 2079,
+      "reference_length": 30,
+      "swapped_id": 155
+    },
+    {
+      "id": 60,
+      "filename": "Aeroplane/Aeroplane_TR1.bvh",
+      "style": "Aeroplane",
+      "split": "heldout",
+      "start": 1623,
+      "reference_start": 2158,
+      "reference_length": 90,
+      "swapped_id": 156
+    },
+    {
+      "id": 61,
+      "filename": "Aeroplane/Aeroplane_TR1.bvh",
+      "style": "Aeroplane",
+      "split": "heldout",
+      "start": 2029,
+      "reference_start": 1786,
+      "reference_length": 150,
+      "swapped_id": 157
+    },
+    {
+      "id": 62,
+      "filename": "Aeroplane/Aeroplane_TR1.bvh",
+      "style": "Aeroplane",
+      "split": "heldout",
+      "start": 2435,
+      "reference_start": 2209,
+      "reference_length": 30,
+      "swapped_id": 158
+    },
+    {
+      "id": 63,
+      "filename": "Aeroplane/Aeroplane_TR1.bvh",
+      "style": "Aeroplane",
+      "split": "heldout",
+      "start": 2841,
+      "reference_start": 2534,
+      "reference_length": 90,
+      "swapped_id": 159
+    },
+    {
+      "id": 64,
+      "filename": "Chicken/Chicken_BR.bvh",
+      "style": "Chicken",
+      "split": "seen",
+      "start": 0,
+      "reference_start": 168,
+      "reference_length": 30,
+      "swapped_id": 224
+    },
+    {
+      "id": 65,
+      "filename": "Chicken/Chicken_BR.bvh",
+      "style": "Chicken",
+      "split": "seen",
+      "start": 596,
+      "reference_start": 1214,
+      "reference_length": 90,
+      "swapped_id": 225
+    },
+    {
+      "id": 66,
+      "filename": "Chicken/Chicken_BR.bvh",
+      "style": "Chicken",
+      "split": "seen",
+      "start": 1192,
+      "reference_start": 635,
+      "reference_length": 150,
+      "swapped_id": 226
+    },
+    {
+      "id": 67,
+      "filename": "Chicken/Chicken_BR.bvh",
+      "style": "Chicken",
+      "split": "seen",
+      "start": 1788,
+      "reference_start": 1196,
+      "reference_length": 30,
+      "swapped_id": 227
+    },
+    {
+      "id": 68,
+      "filename": "Chicken/Chicken_BW.bvh",
+      "style": "Chicken",
+      "split": "seen",
+      "start": 0,
+      "reference_start": 2945,
+      "reference_length": 30,
+      "swapped_id": 228
+    },
+    {
+      "id": 69,
+      "filename": "Chicken/Chicken_BW.bvh",
+      "style": "Chicken",
+      "split": "seen",
+      "start": 1020,
+      "reference_start": 822,
+      "reference_length": 90,
+      "swapped_id": 229
+    },
+    {
+      "id": 70,
+      "filename": "Chicken/Chicken_BW.bvh",
+      "style": "Chicken",
+      "split": "seen",
+      "start": 2040,
+      "reference_start": 1290,
+      "reference_length": 150,
+      "swapped_id": 230
+    },
+    {
+      "id": 71,
+      "filename": "Chicken/Chicken_BW.bvh",
+      "style": "Chicken",
+      "split": "seen",
+      "start": 3060,
+      "reference_start": 2380,
+      "reference_length": 30,
+      "swapped_id": 231
+    },
+    {
+      "id": 72,
+      "filename": "Chicken/Chicken_FR.bvh",
+      "style": "Chicken",
+      "split": "seen",
+      "start": 0,
+      "reference_start": 487,
+      "reference_length": 30,
+      "swapped_id": 232
+    },
+    {
+      "id": 73,
+      "filename": "Chicken/Chicken_FR.bvh",
+      "style": "Chicken",
+      "split": "seen",
+      "start": 760,
+      "reference_start": 68,
+      "reference_length": 90,
+      "swapped_id": 233
+    },
+    {
+      "id": 74,
+      "filename": "Chicken/Chicken_FR.bvh",
+      "style": "Chicken",
+      "split": "seen",
+      "start": 1520,
+      "reference_start": 507,
+      "reference_length": 150,
+      "swapped_id": 234
+    },
+    {
+      "id": 75,
+      "filename": "Chicken/Chicken_FR.bvh",
+      "style": "Chicken",
+      "split": "seen",
+      "start": 2280,
+      "reference_start": 1079,
+      "reference_length": 30,
+      "swapped_id": 235
+    },
+    {
+      "id": 76,
+      "filename": "Chicken/Chicken_FW.bvh",
+      "style": "Chicken",
+      "split": "seen",
+      "start": 0,
+      "reference_start": 2649,
+      "reference_length": 30,
+      "swapped_id": 236
+    },
+    {
+      "id": 77,
+      "filename": "Chicken/Chicken_FW.bvh",
+      "style": "Chicken",
+      "split": "seen",
+      "start": 1257,
+      "reference_start": 2147,
+      "reference_length": 90,
+      "swapped_id": 237
+    },
+    {
+      "id": 78,
+      "filename": "Chicken/Chicken_FW.bvh",
+      "style": "Chicken",
+      "split": "seen",
+      "start": 2515,
+      "reference_start": 2351,
+      "reference_length": 150,
+      "swapped_id": 238
+    },
+    {
+      "id": 79,
+      "filename": "Chicken/Chicken_FW.bvh",
+      "style": "Chicken",
+      "split": "seen",
+      "start": 3773,
+      "reference_start": 505,
+      "reference_length": 30,
+      "swapped_id": 239
+    },
+    {
+      "id": 80,
+      "filename": "Chicken/Chicken_ID.bvh",
+      "style": "Chicken",
+      "split": "seen",
+      "start": 0,
+      "reference_start": 163,
+      "reference_length": 30,
+      "swapped_id": 240
+    },
+    {
+      "id": 81,
+      "filename": "Chicken/Chicken_ID.bvh",
+      "style": "Chicken",
+      "split": "seen",
+      "start": 77,
+      "reference_start": 168,
+      "reference_length": 90,
+      "swapped_id": 241
+    },
+    {
+      "id": 82,
+      "filename": "Chicken/Chicken_ID.bvh",
+      "style": "Chicken",
+      "split": "seen",
+      "start": 155,
+      "reference_start": 0,
+      "reference_length": 150,
+      "swapped_id": 242
+    },
+    {
+      "id": 83,
+      "filename": "Chicken/Chicken_ID.bvh",
+      "style": "Chicken",
+      "split": "seen",
+      "start": 233,
+      "reference_start": 101,
+      "reference_length": 30,
+      "swapped_id": 243
+    },
+    {
+      "id": 84,
+      "filename": "Chicken/Chicken_SR.bvh",
+      "style": "Chicken",
+      "split": "seen",
+      "start": 0,
+      "reference_start": 1036,
+      "reference_length": 30,
+      "swapped_id": 244
+    },
+    {
+      "id": 85,
+      "filename": "Chicken/Chicken_SR.bvh",
+      "style": "Chicken",
+      "split": "seen",
+      "start": 379,
+      "reference_start": 559,
+      "reference_length": 90,
+      "swapped_id": 245
+    },
+    {
+      "id": 86,
+      "filename": "Chicken/Chicken_SR.bvh",
+      "style": "Chicken",
+      "split": "seen",
+      "start": 759,
+      "reference_start": 485,
+      "reference_length": 150,
+      "swapped_id": 246
+    },
+    {
+      "id": 87,
+      "filename": "Chicken/Chicken_SR.bvh",
+      "style": "Chicken",
+      "split": "seen",
+      "start": 1139,
+      "reference_start": 953,
+      "reference_length": 30,
+      "swapped_id": 247
+    },
+    {
+      "id": 88,
+      "filename": "Chicken/Chicken_SW.bvh",
+      "style": "Chicken",
+      "split": "seen",
+      "start": 0,
+      "reference_start": 803,
+      "reference_length": 30,
+      "swapped_id": 248
+    },
+    {
+      "id": 89,
+      "filename": "Chicken/Chicken_SW.bvh",
+      "style": "Chicken",
+      "split": "seen",
+      "start": 795,
+      "reference_start": 888,
+      "reference_length": 90,
+      "swapped_id": 249
+    },
+    {
+      "id": 90,
+      "filename": "Chicken/Chicken_SW.bvh",
+      "style": "Chicken",
+      "split": "seen",
+      "start": 1591,
+      "reference_start": 597,
+      "reference_length": 150,
+      "swapped_id": 250
+    },
+    {
+      "id": 91,
+      "filename": "Chicken/Chicken_SW.bvh",
+      "style": "Chicken",
+      "split": "seen",
+      "start": 2387,
+      "reference_start": 1640,
+      "reference_length": 30,
+      "swapped_id": 251
+    },
+    {
+      "id": 92,
+      "filename": "Chicken/Chicken_TR1.bvh",
+      "style": "Chicken",
+      "split": "seen",
+      "start": 0,
+      "reference_start": 651,
+      "reference_length": 30,
+      "swapped_id": 252
+    },
+    {
+      "id": 93,
+      "filename": "Chicken/Chicken_TR1.bvh",
+      "style": "Chicken",
+      "split": "seen",
+      "start": 1229,
+      "reference_start": 382,
+      "reference_length": 90,
+      "swapped_id": 253
+    },
+    {
+      "id": 94,
+      "filename": "Chicken/Chicken_TR1.bvh",
+      "style": "Chicken",
+      "split": "seen",
+      "start": 2458,
+      "reference_start": 2243,
+      "reference_length": 150,
+      "swapped_id": 254
+    },
+    {
+      "id": 95,
+      "filename": "Chicken/Chicken_TR1.bvh",
+      "style": "Chicken",
+      "split": "seen",
+      "start": 3687,
+      "reference_start": 1827,
+      "reference_length": 30,
+      "swapped_id": 255
+    },
+    {
+      "id": 96,
+      "filename": "Dinosaur/Dinosaur_BR.bvh",
+      "style": "Dinosaur",
+      "split": "heldout",
+      "start": 0,
+      "reference_start": 162,
+      "reference_length": 30,
+      "swapped_id": 32
+    },
+    {
+      "id": 97,
+      "filename": "Dinosaur/Dinosaur_BR.bvh",
+      "style": "Dinosaur",
+      "split": "heldout",
+      "start": 345,
+      "reference_start": 1509,
+      "reference_length": 90,
+      "swapped_id": 33
+    },
+    {
+      "id": 98,
+      "filename": "Dinosaur/Dinosaur_BR.bvh",
+      "style": "Dinosaur",
+      "split": "heldout",
+      "start": 690,
+      "reference_start": 212,
+      "reference_length": 150,
+      "swapped_id": 34
+    },
+    {
+      "id": 99,
+      "filename": "Dinosaur/Dinosaur_BR.bvh",
+      "style": "Dinosaur",
+      "split": "heldout",
+      "start": 1035,
+      "reference_start": 1755,
+      "reference_length": 30,
+      "swapped_id": 35
+    },
+    {
+      "id": 100,
+      "filename": "Dinosaur/Dinosaur_BR.bvh",
+      "style": "Dinosaur",
+      "split": "heldout",
+      "start": 1381,
+      "reference_start": 1470,
+      "reference_length": 90,
+      "swapped_id": 36
+    },
+    {
+      "id": 101,
+      "filename": "Dinosaur/Dinosaur_BR.bvh",
+      "style": "Dinosaur",
+      "split": "heldout",
+      "start": 1726,
+      "reference_start": 329,
+      "reference_length": 150,
+      "swapped_id": 37
+    },
+    {
+      "id": 102,
+      "filename": "Dinosaur/Dinosaur_BR.bvh",
+      "style": "Dinosaur",
+      "split": "heldout",
+      "start": 2071,
+      "reference_start": 1698,
+      "reference_length": 30,
+      "swapped_id": 38
+    },
+    {
+      "id": 103,
+      "filename": "Dinosaur/Dinosaur_BR.bvh",
+      "style": "Dinosaur",
+      "split": "heldout",
+      "start": 2417,
+      "reference_start": 1533,
+      "reference_length": 90,
+      "swapped_id": 39
+    },
+    {
+      "id": 104,
+      "filename": "Dinosaur/Dinosaur_BW.bvh",
+      "style": "Dinosaur",
+      "split": "heldout",
+      "start": 0,
+      "reference_start": 2948,
+      "reference_length": 30,
+      "swapped_id": 40
+    },
+    {
+      "id": 105,
+      "filename": "Dinosaur/Dinosaur_BW.bvh",
+      "style": "Dinosaur",
+      "split": "heldout",
+      "start": 504,
+      "reference_start": 1357,
+      "reference_length": 90,
+      "swapped_id": 41
+    },
+    {
+      "id": 106,
+      "filename": "Dinosaur/Dinosaur_BW.bvh",
+      "style": "Dinosaur",
+      "split": "heldout",
+      "start": 1008,
+      "reference_start": 247,
+      "reference_length": 150,
+      "swapped_id": 42
+    },
+    {
+      "id": 107,
+      "filename": "Dinosaur/Dinosaur_BW.bvh",
+      "style": "Dinosaur",
+      "split": "heldout",
+      "start": 1512,
+      "reference_start": 665,
+      "reference_length": 30,
+      "swapped_id": 43
+    },
+    {
+      "id": 108,
+      "filename": "Dinosaur/Dinosaur_BW.bvh",
+      "style": "Dinosaur",
+      "split": "heldout",
+      "start": 2016,
+      "reference_start": 13,
+      "reference_length": 90,
+      "swapped_id": 44
+    },
+    {
+      "id": 109,
+      "filename": "Dinosaur/Dinosaur_BW.bvh",
+      "style": "Dinosaur",
+      "split": "heldout",
+      "start": 2520,
+      "reference_start": 944,
+      "reference_length": 150,
+      "swapped_id": 45
+    },
+    {
+      "id": 110,
+      "filename": "Dinosaur/Dinosaur_BW.bvh",
+      "style": "Dinosaur",
+      "split": "heldout",
+      "start": 3024,
+      "reference_start": 2371,
+      "reference_length": 30,
+      "swapped_id": 46
+    },
+    {
+      "id": 111,
+      "filename": "Dinosaur/Dinosaur_BW.bvh",
+      "style": "Dinosaur",
+      "split": "heldout",
+      "start": 3528,
+      "reference_start": 784,
+      "reference_length": 90,
+      "swapped_id": 47
+    },
+    {
+      "id": 112,
+      "filename": "Dinosaur/Dinosaur_FR.bvh",
+      "style": "Dinosaur",
+      "split": "heldout",
+      "start": 0,
+      "reference_start": 434,
+      "reference_length": 30,
+      "swapped_id": 48
+    },
+    {
+      "id": 113,
+      "filename": "Dinosaur/Dinosaur_FR.bvh",
+      "style": "Dinosaur",
+      "split": "heldout",
+      "start": 312,
+      "reference_start": 494,
+      "reference_length": 90,
+      "swapped_id": 49
+    },
+    {
+      "id": 114,
+      "filename": "Dinosaur/Dinosaur_FR.bvh",
+      "style": "Dinosaur",
+      "split": "heldout",
+      "start": 625,
+      "reference_start": 986,
+      "reference_length": 150,
+      "swapped_id": 50
+    },
+    {
+      "id": 115,
+      "filename": "Dinosaur/Dinosaur_FR.bvh",
+      "style": "Dinosaur",
+      "split": "heldout",
+      "start": 937,
+      "reference_start": 1129,
+      "reference_length": 30,
+      "swapped_id": 51
+    },
+    {
+      "id": 116,
+      "filename": "Dinosaur/Dinosaur_FR.bvh",
+      "style": "Dinosaur",
+      "split": "heldout",
+      "start": 1250,
+      "reference_start": 821,
+      "reference_length": 90,
+      "swapped_id": 52
+    },
+    {
+      "id": 117,
+      "filename": "Dinosaur/Dinosaur_FR.bvh",
+      "style": "Dinosaur",
+      "split": "heldout",
+      "start": 1562,
+      "reference_start": 1020,
+      "reference_length": 150,
+      "swapped_id": 53
+    },
+    {
+      "id": 118,
+      "filename": "Dinosaur/Dinosaur_FR.bvh",
+      "style": "Dinosaur",
+      "split": "heldout",
+      "start": 1875,
+      "reference_start": 58,
+      "reference_length": 30,
+      "swapped_id": 54
+    },
+    {
+      "id": 119,
+      "filename": "Dinosaur/Dinosaur_FR.bvh",
+      "style": "Dinosaur",
+      "split": "heldout",
+      "start": 2188,
+      "reference_start": 614,
+      "reference_length": 90,
+      "swapped_id": 55
+    },
+    {
+      "id": 120,
+      "filename": "Dinosaur/Dinosaur_FW.bvh",
+      "style": "Dinosaur",
+      "split": "heldout",
+      "start": 0,
+      "reference_start": 4061,
+      "reference_length": 30,
+      "swapped_id": 56
+    },
+    {
+      "id": 121,
+      "filename": "Dinosaur/Dinosaur_FW.bvh",
+      "style": "Dinosaur",
+      "split": "heldout",
+      "start": 608,
+      "reference_start": 3670,
+      "reference_length": 90,
+      "swapped_id": 57
+    },
+    {
+      "id": 122,
+      "filename": "Dinosaur/Dinosaur_FW.bvh",
+      "style": "Dinosaur",
+      "split": "heldout",
+      "start": 1217,
+      "reference_start": 687,
+      "reference_length": 150,
+      "swapped_id": 58
+    },
+    {
+      "id": 123,
+      "filename": "Dinosaur/Dinosaur_FW.bvh",
+      "style": "Dinosaur",
+      "split": "heldout",
+      "start": 1825,
+      "reference_start": 688,
+      "reference_length": 30,
+      "swapped_id": 59
+    },
+    {
+      "id": 124,
+      "filename": "Dinosaur/Dinosaur_FW.bvh",
+      "style": "Dinosaur",
+      "split": "heldout",
+      "start": 2434,
+      "reference_start": 3483,
+      "reference_length": 90,
+      "swapped_id": 60
+    },
+    {
+      "id": 125,
+      "filename": "Dinosaur/Dinosaur_FW.bvh",
+      "style": "Dinosaur",
+      "split": "heldout",
+      "start": 3042,
+      "reference_start": 1398,
+      "reference_length": 150,
+      "swapped_id": 61
+    },
+    {
+      "id": 126,
+      "filename": "Dinosaur/Dinosaur_FW.bvh",
+      "style": "Dinosaur",
+      "split": "heldout",
+      "start": 3651,
+      "reference_start": 3268,
+      "reference_length": 30,
+      "swapped_id": 62
+    },
+    {
+      "id": 127,
+      "filename": "Dinosaur/Dinosaur_FW.bvh",
+      "style": "Dinosaur",
+      "split": "heldout",
+      "start": 4260,
+      "reference_start": 1653,
+      "reference_length": 90,
+      "swapped_id": 63
+    },
+    {
+      "id": 128,
+      "filename": "Dinosaur/Dinosaur_ID.bvh",
+      "style": "Dinosaur",
+      "split": "heldout",
+      "start": 0,
+      "reference_start": 262,
+      "reference_length": 30,
+      "swapped_id": 0
+    },
+    {
+      "id": 129,
+      "filename": "Dinosaur/Dinosaur_ID.bvh",
+      "style": "Dinosaur",
+      "split": "heldout",
+      "start": 51,
+      "reference_start": 124,
+      "reference_length": 90,
+      "swapped_id": 1
+    },
+    {
+      "id": 130,
+      "filename": "Dinosaur/Dinosaur_ID.bvh",
+      "style": "Dinosaur",
+      "split": "heldout",
+      "start": 102,
+      "reference_start": 203,
+      "reference_length": 150,
+      "swapped_id": 2
+    },
+    {
+      "id": 131,
+      "filename": "Dinosaur/Dinosaur_ID.bvh",
+      "style": "Dinosaur",
+      "split": "heldout",
+      "start": 154,
+      "reference_start": 20,
+      "reference_length": 30,
+      "swapped_id": 3
+    },
+    {
+      "id": 132,
+      "filename": "Dinosaur/Dinosaur_ID.bvh",
+      "style": "Dinosaur",
+      "split": "heldout",
+      "start": 205,
+      "reference_start": 2,
+      "reference_length": 90,
+      "swapped_id": 4
+    },
+    {
+      "id": 133,
+      "filename": "Dinosaur/Dinosaur_ID.bvh",
+      "style": "Dinosaur",
+      "split": "heldout",
+      "start": 257,
+      "reference_start": 62,
+      "reference_length": 150,
+      "swapped_id": 5
+    },
+    {
+      "id": 134,
+      "filename": "Dinosaur/Dinosaur_ID.bvh",
+      "style": "Dinosaur",
+      "split": "heldout",
+      "start": 308,
+      "reference_start": 180,
+      "reference_length": 30,
+      "swapped_id": 6
+    },
+    {
+      "id": 135,
+      "filename": "Dinosaur/Dinosaur_ID.bvh",
+      "style": "Dinosaur",
+      "split": "heldout",
+      "start": 360,
+      "reference_start": 269,
+      "reference_length": 90,
+      "swapped_id": 7
+    },
+    {
+      "id": 136,
+      "filename": "Dinosaur/Dinosaur_SR.bvh",
+      "style": "Dinosaur",
+      "split": "heldout",
+      "start": 0,
+      "reference_start": 1159,
+      "reference_length": 30,
+      "swapped_id": 8
+    },
+    {
+      "id": 137,
+      "filename": "Dinosaur/Dinosaur_SR.bvh",
+      "style": "Dinosaur",
+      "split": "heldout",
+      "start": 240,
+      "reference_start": 846,
+      "reference_length": 90,
+      "swapped_id": 9
+    },
+    {
+      "id": 138,
+      "filename": "Dinosaur/Dinosaur_SR.bvh",
+      "style": "Dinosaur",
+      "split": "heldout",
+      "start": 480,
+      "reference_start": 150,
+      "reference_length": 150,
+      "swapped_id": 10
+    },
+    {
+      "id": 139,
+      "filename": "Dinosaur/Dinosaur_SR.bvh",
+      "style": "Dinosaur",
+      "split": "heldout",
+      "start": 720,
+      "reference_start": 1503,
+      "reference_length": 30,
+      "swapped_id": 11
+    },
+    {
+      "id": 140,
+      "filename": "Dinosaur/Dinosaur_SR.bvh",
+      "style": "Dinosaur",
+      "split": "heldout",
+      "start": 960,
+      "reference_start": 649,
+      "reference_length": 90,
+      "swapped_id": 12
+    },
+    {
+      "id": 141,
+      "filename": "Dinosaur/Dinosaur_SR.bvh",
+      "style": "Dinosaur",
+      "split": "heldout",
+      "start": 1200,
+      "reference_start": 785,
+      "reference_length": 150,
+      "swapped_id": 13
+    },
+    {
+      "id": 142,
+      "filename": "Dinosaur/Dinosaur_SR.bvh",
+      "style": "Dinosaur",
+      "split": "heldout",
+      "start": 1440,
+      "reference_start": 842,
+      "reference_length": 30,
+      "swapped_id": 14
+    },
+    {
+      "id": 143,
+      "filename": "Dinosaur/Dinosaur_SR.bvh",
+      "style": "Dinosaur",
+      "split": "heldout",
+      "start": 1681,
+      "reference_start": 1495,
+      "reference_length": 90,
+      "swapped_id": 15
+    },
+    {
+      "id": 144,
+      "filename": "Dinosaur/Dinosaur_SW.bvh",
+      "style": "Dinosaur",
+      "split": "heldout",
+      "start": 0,
+      "reference_start": 2949,
+      "reference_length": 30,
+      "swapped_id": 16
+    },
+    {
+      "id": 145,
+      "filename": "Dinosaur/Dinosaur_SW.bvh",
+      "style": "Dinosaur",
+      "split": "heldout",
+      "start": 451,
+      "reference_start": 1132,
+      "reference_length": 90,
+      "swapped_id": 17
+    },
+    {
+      "id": 146,
+      "filename": "Dinosaur/Dinosaur_SW.bvh",
+      "style": "Dinosaur",
+      "split": "heldout",
+      "start": 902,
+      "reference_start": 1843,
+      "reference_length": 150,
+      "swapped_id": 18
+    },
+    {
+      "id": 147,
+      "filename": "Dinosaur/Dinosaur_SW.bvh",
+      "style": "Dinosaur",
+      "split": "heldout",
+      "start": 1353,
+      "reference_start": 48,
+      "reference_length": 30,
+      "swapped_id": 19
+    },
+    {
+      "id": 148,
+      "filename": "Dinosaur/Dinosaur_SW.bvh",
+      "style": "Dinosaur",
+      "split": "heldout",
+      "start": 1804,
+      "reference_start": 161,
+      "reference_length": 90,
+      "swapped_id": 20
+    },
+    {
+      "id": 149,
+      "filename": "Dinosaur/Dinosaur_SW.bvh",
+      "style": "Dinosaur",
+      "split": "heldout",
+      "start": 2255,
+      "reference_start": 534,
+      "reference_length": 150,
+      "swapped_id": 21
+    },
+    {
+      "id": 150,
+      "filename": "Dinosaur/Dinosaur_SW.bvh",
+      "style": "Dinosaur",
+      "split": "heldout",
+      "start": 2706,
+      "reference_start": 2364,
+      "reference_length": 30,
+      "swapped_id": 22
+    },
+    {
+      "id": 151,
+      "filename": "Dinosaur/Dinosaur_SW.bvh",
+      "style": "Dinosaur",
+      "split": "heldout",
+      "start": 3157,
+      "reference_start": 2249,
+      "reference_length": 90,
+      "swapped_id": 23
+    },
+    {
+      "id": 152,
+      "filename": "Dinosaur/Dinosaur_TR1.bvh",
+      "style": "Dinosaur",
+      "split": "heldout",
+      "start": 0,
+      "reference_start": 1981,
+      "reference_length": 30,
+      "swapped_id": 24
+    },
+    {
+      "id": 153,
+      "filename": "Dinosaur/Dinosaur_TR1.bvh",
+      "style": "Dinosaur",
+      "split": "heldout",
+      "start": 607,
+      "reference_start": 3567,
+      "reference_length": 90,
+      "swapped_id": 25
+    },
+    {
+      "id": 154,
+      "filename": "Dinosaur/Dinosaur_TR1.bvh",
+      "style": "Dinosaur",
+      "split": "heldout",
+      "start": 1214,
+      "reference_start": 2156,
+      "reference_length": 150,
+      "swapped_id": 26
+    },
+    {
+      "id": 155,
+      "filename": "Dinosaur/Dinosaur_TR1.bvh",
+      "style": "Dinosaur",
+      "split": "heldout",
+      "start": 1821,
+      "reference_start": 1920,
+      "reference_length": 30,
+      "swapped_id": 27
+    },
+    {
+      "id": 156,
+      "filename": "Dinosaur/Dinosaur_TR1.bvh",
+      "style": "Dinosaur",
+      "split": "heldout",
+      "start": 2428,
+      "reference_start": 3249,
+      "reference_length": 90,
+      "swapped_id": 28
+    },
+    {
+      "id": 157,
+      "filename": "Dinosaur/Dinosaur_TR1.bvh",
+      "style": "Dinosaur",
+      "split": "heldout",
+      "start": 3035,
+      "reference_start": 123,
+      "reference_length": 150,
+      "swapped_id": 29
+    },
+    {
+      "id": 158,
+      "filename": "Dinosaur/Dinosaur_TR1.bvh",
+      "style": "Dinosaur",
+      "split": "heldout",
+      "start": 3642,
+      "reference_start": 2513,
+      "reference_length": 30,
+      "swapped_id": 30
+    },
+    {
+      "id": 159,
+      "filename": "Dinosaur/Dinosaur_TR1.bvh",
+      "style": "Dinosaur",
+      "split": "heldout",
+      "start": 4250,
+      "reference_start": 4036,
+      "reference_length": 90,
+      "swapped_id": 31
+    },
+    {
+      "id": 160,
+      "filename": "Neutral/Neutral_BR.bvh",
+      "style": "Neutral",
+      "split": "seen",
+      "start": 0,
+      "reference_start": 1052,
+      "reference_length": 30,
+      "swapped_id": 224
+    },
+    {
+      "id": 161,
+      "filename": "Neutral/Neutral_BR.bvh",
+      "style": "Neutral",
+      "split": "seen",
+      "start": 847,
+      "reference_start": 317,
+      "reference_length": 90,
+      "swapped_id": 225
+    },
+    {
+      "id": 162,
+      "filename": "Neutral/Neutral_BR.bvh",
+      "style": "Neutral",
+      "split": "seen",
+      "start": 1694,
+      "reference_start": 2200,
+      "reference_length": 150,
+      "swapped_id": 226
+    },
+    {
+      "id": 163,
+      "filename": "Neutral/Neutral_BR.bvh",
+      "style": "Neutral",
+      "split": "seen",
+      "start": 2542,
+      "reference_start": 491,
+      "reference_length": 30,
+      "swapped_id": 227
+    },
+    {
+      "id": 164,
+      "filename": "Neutral/Neutral_BW.bvh",
+      "style": "Neutral",
+      "split": "seen",
+      "start": 0,
+      "reference_start": 3411,
+      "reference_length": 30,
+      "swapped_id": 228
+    },
+    {
+      "id": 165,
+      "filename": "Neutral/Neutral_BW.bvh",
+      "style": "Neutral",
+      "split": "seen",
+      "start": 1299,
+      "reference_start": 894,
+      "reference_length": 90,
+      "swapped_id": 229
+    },
+    {
+      "id": 166,
+      "filename": "Neutral/Neutral_BW.bvh",
+      "style": "Neutral",
+      "split": "seen",
+      "start": 2598,
+      "reference_start": 2775,
+      "reference_length": 150,
+      "swapped_id": 230
+    },
+    {
+      "id": 167,
+      "filename": "Neutral/Neutral_BW.bvh",
+      "style": "Neutral",
+      "split": "seen",
+      "start": 3898,
+      "reference_start": 2461,
+      "reference_length": 30,
+      "swapped_id": 231
+    },
+    {
+      "id": 168,
+      "filename": "Neutral/Neutral_FR.bvh",
+      "style": "Neutral",
+      "split": "seen",
+      "start": 0,
+      "reference_start": 1174,
+      "reference_length": 30,
+      "swapped_id": 232
+    },
+    {
+      "id": 169,
+      "filename": "Neutral/Neutral_FR.bvh",
+      "style": "Neutral",
+      "split": "seen",
+      "start": 635,
+      "reference_start": 1097,
+      "reference_length": 90,
+      "swapped_id": 233
+    },
+    {
+      "id": 170,
+      "filename": "Neutral/Neutral_FR.bvh",
+      "style": "Neutral",
+      "split": "seen",
+      "start": 1270,
+      "reference_start": 1307,
+      "reference_length": 150,
+      "swapped_id": 234
+    },
+    {
+      "id": 171,
+      "filename": "Neutral/Neutral_FR.bvh",
+      "style": "Neutral",
+      "split": "seen",
+      "start": 1905,
+      "reference_start": 1573,
+      "reference_length": 30,
+      "swapped_id": 235
+    },
+    {
+      "id": 172,
+      "filename": "Neutral/Neutral_FW.bvh",
+      "style": "Neutral",
+      "split": "seen",
+      "start": 0,
+      "reference_start": 1863,
+      "reference_length": 30,
+      "swapped_id": 236
+    },
+    {
+      "id": 173,
+      "filename": "Neutral/Neutral_FW.bvh",
+      "style": "Neutral",
+      "split": "seen",
+      "start": 1176,
+      "reference_start": 525,
+      "reference_length": 90,
+      "swapped_id": 237
+    },
+    {
+      "id": 174,
+      "filename": "Neutral/Neutral_FW.bvh",
+      "style": "Neutral",
+      "split": "seen",
+      "start": 2352,
+      "reference_start": 1763,
+      "reference_length": 150,
+      "swapped_id": 238
+    },
+    {
+      "id": 175,
+      "filename": "Neutral/Neutral_FW.bvh",
+      "style": "Neutral",
+      "split": "seen",
+      "start": 3529,
+      "reference_start": 2514,
+      "reference_length": 30,
+      "swapped_id": 239
+    },
+    {
+      "id": 176,
+      "filename": "Neutral/Neutral_ID.bvh",
+      "style": "Neutral",
+      "split": "seen",
+      "start": 0,
+      "reference_start": 240,
+      "reference_length": 30,
+      "swapped_id": 240
+    },
+    {
+      "id": 177,
+      "filename": "Neutral/Neutral_ID.bvh",
+      "style": "Neutral",
+      "split": "seen",
+      "start": 140,
+      "reference_start": 294,
+      "reference_length": 90,
+      "swapped_id": 241
+    },
+    {
+      "id": 178,
+      "filename": "Neutral/Neutral_ID.bvh",
+      "style": "Neutral",
+      "split": "seen",
+      "start": 280,
+      "reference_start": 67,
+      "reference_length": 150,
+      "swapped_id": 242
+    },
+    {
+      "id": 179,
+      "filename": "Neutral/Neutral_ID.bvh",
+      "style": "Neutral",
+      "split": "seen",
+      "start": 420,
+      "reference_start": 237,
+      "reference_length": 30,
+      "swapped_id": 243
+    },
+    {
+      "id": 180,
+      "filename": "Neutral/Neutral_SR.bvh",
+      "style": "Neutral",
+      "split": "seen",
+      "start": 0,
+      "reference_start": 1058,
+      "reference_length": 30,
+      "swapped_id": 244
+    },
+    {
+      "id": 181,
+      "filename": "Neutral/Neutral_SR.bvh",
+      "style": "Neutral",
+      "split": "seen",
+      "start": 444,
+      "reference_start": 980,
+      "reference_length": 90,
+      "swapped_id": 245
+    },
+    {
+      "id": 182,
+      "filename": "Neutral/Neutral_SR.bvh",
+      "style": "Neutral",
+      "split": "seen",
+      "start": 888,
+      "reference_start": 669,
+      "reference_length": 150,
+      "swapped_id": 246
+    },
+    {
+      "id": 183,
+      "filename": "Neutral/Neutral_SR.bvh",
+      "style": "Neutral",
+      "split": "seen",
+      "start": 1333,
+      "reference_start": 233,
+      "reference_length": 30,
+      "swapped_id": 247
+    },
+    {
+      "id": 184,
+      "filename": "Neutral/Neutral_SW.bvh",
+      "style": "Neutral",
+      "split": "seen",
+      "start": 0,
+      "reference_start": 1676,
+      "reference_length": 30,
+      "swapped_id": 248
+    },
+    {
+      "id": 185,
+      "filename": "Neutral/Neutral_SW.bvh",
+      "style": "Neutral",
+      "split": "seen",
+      "start": 886,
+      "reference_start": 1425,
+      "reference_length": 90,
+      "swapped_id": 249
+    },
+    {
+      "id": 186,
+      "filename": "Neutral/Neutral_SW.bvh",
+      "style": "Neutral",
+      "split": "seen",
+      "start": 1772,
+      "reference_start": 1478,
+      "reference_length": 150,
+      "swapped_id": 250
+    },
+    {
+      "id": 187,
+      "filename": "Neutral/Neutral_SW.bvh",
+      "style": "Neutral",
+      "split": "seen",
+      "start": 2658,
+      "reference_start": 2276,
+      "reference_length": 30,
+      "swapped_id": 251
+    },
+    {
+      "id": 188,
+      "filename": "Neutral/Neutral_TR1.bvh",
+      "style": "Neutral",
+      "split": "seen",
+      "start": 0,
+      "reference_start": 1898,
+      "reference_length": 30,
+      "swapped_id": 252
+    },
+    {
+      "id": 189,
+      "filename": "Neutral/Neutral_TR1.bvh",
+      "style": "Neutral",
+      "split": "seen",
+      "start": 1068,
+      "reference_start": 2072,
+      "reference_length": 90,
+      "swapped_id": 253
+    },
+    {
+      "id": 190,
+      "filename": "Neutral/Neutral_TR1.bvh",
+      "style": "Neutral",
+      "split": "seen",
+      "start": 2137,
+      "reference_start": 243,
+      "reference_length": 150,
+      "swapped_id": 254
+    },
+    {
+      "id": 191,
+      "filename": "Neutral/Neutral_TR1.bvh",
+      "style": "Neutral",
+      "split": "seen",
+      "start": 3206,
+      "reference_start": 1130,
+      "reference_length": 30,
+      "swapped_id": 255
+    },
+    {
+      "id": 192,
+      "filename": "Old/Old_BR.bvh",
+      "style": "Old",
+      "split": "seen",
+      "start": 0,
+      "reference_start": 2683,
+      "reference_length": 30,
+      "swapped_id": 64
+    },
+    {
+      "id": 193,
+      "filename": "Old/Old_BR.bvh",
+      "style": "Old",
+      "split": "seen",
+      "start": 1512,
+      "reference_start": 3167,
+      "reference_length": 90,
+      "swapped_id": 65
+    },
+    {
+      "id": 194,
+      "filename": "Old/Old_BR.bvh",
+      "style": "Old",
+      "split": "seen",
+      "start": 3024,
+      "reference_start": 1541,
+      "reference_length": 150,
+      "swapped_id": 66
+    },
+    {
+      "id": 195,
+      "filename": "Old/Old_BR.bvh",
+      "style": "Old",
+      "split": "seen",
+      "start": 4537,
+      "reference_start": 3529,
+      "reference_length": 30,
+      "swapped_id": 67
+    },
+    {
+      "id": 196,
+      "filename": "Old/Old_BW.bvh",
+      "style": "Old",
+      "split": "seen",
+      "start": 0,
+      "reference_start": 1410,
+      "reference_length": 30,
+      "swapped_id": 68
+    },
+    {
+      "id": 197,
+      "filename": "Old/Old_BW.bvh",
+      "style": "Old",
+      "split": "seen",
+      "start": 2223,
+      "reference_start": 5131,
+      "reference_length": 90,
+      "swapped_id": 69
+    },
+    {
+      "id": 198,
+      "filename": "Old/Old_BW.bvh",
+      "style": "Old",
+      "split": "seen",
+      "start": 4446,
+      "reference_start": 2525,
+      "reference_length": 150,
+      "swapped_id": 70
+    },
+    {
+      "id": 199,
+      "filename": "Old/Old_BW.bvh",
+      "style": "Old",
+      "split": "seen",
+      "start": 6670,
+      "reference_start": 2106,
+      "reference_length": 30,
+      "swapped_id": 71
+    },
+    {
+      "id": 200,
+      "filename": "Old/Old_FR.bvh",
+      "style": "Old",
+      "split": "seen",
+      "start": 0,
+      "reference_start": 2440,
+      "reference_length": 30,
+      "swapped_id": 72
+    },
+    {
+      "id": 201,
+      "filename": "Old/Old_FR.bvh",
+      "style": "Old",
+      "split": "seen",
+      "start": 1253,
+      "reference_start": 933,
+      "reference_length": 90,
+      "swapped_id": 73
+    },
+    {
+      "id": 202,
+      "filename": "Old/Old_FR.bvh",
+      "style": "Old",
+      "split": "seen",
+      "start": 2507,
+      "reference_start": 2294,
+      "reference_length": 150,
+      "swapped_id": 74
+    },
+    {
+      "id": 203,
+      "filename": "Old/Old_FR.bvh",
+      "style": "Old",
+      "split": "seen",
+      "start": 3761,
+      "reference_start": 1002,
+      "reference_length": 30,
+      "swapped_id": 75
+    },
+    {
+      "id": 204,
+      "filename": "Old/Old_FW.bvh",
+      "style": "Old",
+      "split": "seen",
+      "start": 0,
+      "reference_start": 327,
+      "reference_length": 30,
+      "swapped_id": 76
+    },
+    {
+      "id": 205,
+      "filename": "Old/Old_FW.bvh",
+      "style": "Old",
+      "split": "seen",
+      "start": 2481,
+      "reference_start": 3052,
+      "reference_length": 90,
+      "swapped_id": 77
+    },
+    {
+      "id": 206,
+      "filename": "Old/Old_FW.bvh",
+      "style": "Old",
+      "split": "seen",
+      "start": 4963,
+      "reference_start": 132,
+      "reference_length": 150,
+      "swapped_id": 78
+    },
+    {
+      "id": 207,
+      "filename": "Old/Old_FW.bvh",
+      "style": "Old",
+      "split": "seen",
+      "start": 7445,
+      "reference_start": 1698,
+      "reference_length": 30,
+      "swapped_id": 79
+    },
+    {
+      "id": 208,
+      "filename": "Old/Old_ID.bvh",
+      "style": "Old",
+      "split": "seen",
+      "start": 0,
+      "reference_start": 419,
+      "reference_length": 30,
+      "swapped_id": 80
+    },
+    {
+      "id": 209,
+      "filename": "Old/Old_ID.bvh",
+      "style": "Old",
+      "split": "seen",
+      "start": 231,
+      "reference_start": 605,
+      "reference_length": 90,
+      "swapped_id": 81
+    },
+    {
+      "id": 210,
+      "filename": "Old/Old_ID.bvh",
+      "style": "Old",
+      "split": "seen",
+      "start": 462,
+      "reference_start": 291,
+      "reference_length": 150,
+      "swapped_id": 82
+    },
+    {
+      "id": 211,
+      "filename": "Old/Old_ID.bvh",
+      "style": "Old",
+      "split": "seen",
+      "start": 694,
+      "reference_start": 177,
+      "reference_length": 30,
+      "swapped_id": 83
+    },
+    {
+      "id": 212,
+      "filename": "Old/Old_SR.bvh",
+      "style": "Old",
+      "split": "seen",
+      "start": 0,
+      "reference_start": 170,
+      "reference_length": 30,
+      "swapped_id": 84
+    },
+    {
+      "id": 213,
+      "filename": "Old/Old_SR.bvh",
+      "style": "Old",
+      "split": "seen",
+      "start": 629,
+      "reference_start": 749,
+      "reference_length": 90,
+      "swapped_id": 85
+    },
+    {
+      "id": 214,
+      "filename": "Old/Old_SR.bvh",
+      "style": "Old",
+      "split": "seen",
+      "start": 1258,
+      "reference_start": 884,
+      "reference_length": 150,
+      "swapped_id": 86
+    },
+    {
+      "id": 215,
+      "filename": "Old/Old_SR.bvh",
+      "style": "Old",
+      "split": "seen",
+      "start": 1888,
+      "reference_start": 1296,
+      "reference_length": 30,
+      "swapped_id": 87
+    },
+    {
+      "id": 216,
+      "filename": "Old/Old_SW.bvh",
+      "style": "Old",
+      "split": "seen",
+      "start": 0,
+      "reference_start": 328,
+      "reference_length": 30,
+      "swapped_id": 88
+    },
+    {
+      "id": 217,
+      "filename": "Old/Old_SW.bvh",
+      "style": "Old",
+      "split": "seen",
+      "start": 1697,
+      "reference_start": 4018,
+      "reference_length": 90,
+      "swapped_id": 89
+    },
+    {
+      "id": 218,
+      "filename": "Old/Old_SW.bvh",
+      "style": "Old",
+      "split": "seen",
+      "start": 3395,
+      "reference_start": 3069,
+      "reference_length": 150,
+      "swapped_id": 90
+    },
+    {
+      "id": 219,
+      "filename": "Old/Old_SW.bvh",
+      "style": "Old",
+      "split": "seen",
+      "start": 5093,
+      "reference_start": 46,
+      "reference_length": 30,
+      "swapped_id": 91
+    },
+    {
+      "id": 220,
+      "filename": "Old/Old_TR1.bvh",
+      "style": "Old",
+      "split": "seen",
+      "start": 0,
+      "reference_start": 3968,
+      "reference_length": 30,
+      "swapped_id": 92
+    },
+    {
+      "id": 221,
+      "filename": "Old/Old_TR1.bvh",
+      "style": "Old",
+      "split": "seen",
+      "start": 1323,
+      "reference_start": 1361,
+      "reference_length": 90,
+      "swapped_id": 93
+    },
+    {
+      "id": 222,
+      "filename": "Old/Old_TR1.bvh",
+      "style": "Old",
+      "split": "seen",
+      "start": 2647,
+      "reference_start": 2925,
+      "reference_length": 150,
+      "swapped_id": 94
+    },
+    {
+      "id": 223,
+      "filename": "Old/Old_TR1.bvh",
+      "style": "Old",
+      "split": "seen",
+      "start": 3971,
+      "reference_start": 1748,
+      "reference_length": 30,
+      "swapped_id": 95
+    },
+    {
+      "id": 224,
+      "filename": "Zombie/Zombie_BR.bvh",
+      "style": "Zombie",
+      "split": "seen",
+      "start": 0,
+      "reference_start": 192,
+      "reference_length": 30,
+      "swapped_id": 160
+    },
+    {
+      "id": 225,
+      "filename": "Zombie/Zombie_BR.bvh",
+      "style": "Zombie",
+      "split": "seen",
+      "start": 684,
+      "reference_start": 1855,
+      "reference_length": 90,
+      "swapped_id": 161
+    },
+    {
+      "id": 226,
+      "filename": "Zombie/Zombie_BR.bvh",
+      "style": "Zombie",
+      "split": "seen",
+      "start": 1368,
+      "reference_start": 1051,
+      "reference_length": 150,
+      "swapped_id": 162
+    },
+    {
+      "id": 227,
+      "filename": "Zombie/Zombie_BR.bvh",
+      "style": "Zombie",
+      "split": "seen",
+      "start": 2052,
+      "reference_start": 1141,
+      "reference_length": 30,
+      "swapped_id": 163
+    },
+    {
+      "id": 228,
+      "filename": "Zombie/Zombie_BW.bvh",
+      "style": "Zombie",
+      "split": "seen",
+      "start": 0,
+      "reference_start": 738,
+      "reference_length": 30,
+      "swapped_id": 164
+    },
+    {
+      "id": 229,
+      "filename": "Zombie/Zombie_BW.bvh",
+      "style": "Zombie",
+      "split": "seen",
+      "start": 1243,
+      "reference_start": 3207,
+      "reference_length": 90,
+      "swapped_id": 165
+    },
+    {
+      "id": 230,
+      "filename": "Zombie/Zombie_BW.bvh",
+      "style": "Zombie",
+      "split": "seen",
+      "start": 2487,
+      "reference_start": 2136,
+      "reference_length": 150,
+      "swapped_id": 166
+    },
+    {
+      "id": 231,
+      "filename": "Zombie/Zombie_BW.bvh",
+      "style": "Zombie",
+      "split": "seen",
+      "start": 3731,
+      "reference_start": 2107,
+      "reference_length": 30,
+      "swapped_id": 167
+    },
+    {
+      "id": 232,
+      "filename": "Zombie/Zombie_FR.bvh",
+      "style": "Zombie",
+      "split": "seen",
+      "start": 0,
+      "reference_start": 591,
+      "reference_length": 30,
+      "swapped_id": 168
+    },
+    {
+      "id": 233,
+      "filename": "Zombie/Zombie_FR.bvh",
+      "style": "Zombie",
+      "split": "seen",
+      "start": 700,
+      "reference_start": 1687,
+      "reference_length": 90,
+      "swapped_id": 169
+    },
+    {
+      "id": 234,
+      "filename": "Zombie/Zombie_FR.bvh",
+      "style": "Zombie",
+      "split": "seen",
+      "start": 1400,
+      "reference_start": 111,
+      "reference_length": 150,
+      "swapped_id": 170
+    },
+    {
+      "id": 235,
+      "filename": "Zombie/Zombie_FR.bvh",
+      "style": "Zombie",
+      "split": "seen",
+      "start": 2100,
+      "reference_start": 798,
+      "reference_length": 30,
+      "swapped_id": 171
+    },
+    {
+      "id": 236,
+      "filename": "Zombie/Zombie_FW.bvh",
+      "style": "Zombie",
+      "split": "seen",
+      "start": 0,
+      "reference_start": 1174,
+      "reference_length": 30,
+      "swapped_id": 172
+    },
+    {
+      "id": 237,
+      "filename": "Zombie/Zombie_FW.bvh",
+      "style": "Zombie",
+      "split": "seen",
+      "start": 1596,
+      "reference_start": 3895,
+      "reference_length": 90,
+      "swapped_id": 173
+    },
+    {
+      "id": 238,
+      "filename": "Zombie/Zombie_FW.bvh",
+      "style": "Zombie",
+      "split": "seen",
+      "start": 3192,
+      "reference_start": 579,
+      "reference_length": 150,
+      "swapped_id": 174
+    },
+    {
+      "id": 239,
+      "filename": "Zombie/Zombie_FW.bvh",
+      "style": "Zombie",
+      "split": "seen",
+      "start": 4789,
+      "reference_start": 2091,
+      "reference_length": 30,
+      "swapped_id": 175
+    },
+    {
+      "id": 240,
+      "filename": "Zombie/Zombie_ID.bvh",
+      "style": "Zombie",
+      "split": "seen",
+      "start": 0,
+      "reference_start": 438,
+      "reference_length": 30,
+      "swapped_id": 176
+    },
+    {
+      "id": 241,
+      "filename": "Zombie/Zombie_ID.bvh",
+      "style": "Zombie",
+      "split": "seen",
+      "start": 164,
+      "reference_start": 375,
+      "reference_length": 90,
+      "swapped_id": 177
+    },
+    {
+      "id": 242,
+      "filename": "Zombie/Zombie_ID.bvh",
+      "style": "Zombie",
+      "split": "seen",
+      "start": 329,
+      "reference_start": 95,
+      "reference_length": 150,
+      "swapped_id": 178
+    },
+    {
+      "id": 243,
+      "filename": "Zombie/Zombie_ID.bvh",
+      "style": "Zombie",
+      "split": "seen",
+      "start": 494,
+      "reference_start": 225,
+      "reference_length": 30,
+      "swapped_id": 179
+    },
+    {
+      "id": 244,
+      "filename": "Zombie/Zombie_SR.bvh",
+      "style": "Zombie",
+      "split": "seen",
+      "start": 0,
+      "reference_start": 435,
+      "reference_length": 30,
+      "swapped_id": 180
+    },
+    {
+      "id": 245,
+      "filename": "Zombie/Zombie_SR.bvh",
+      "style": "Zombie",
+      "split": "seen",
+      "start": 415,
+      "reference_start": 1123,
+      "reference_length": 90,
+      "swapped_id": 181
+    },
+    {
+      "id": 246,
+      "filename": "Zombie/Zombie_SR.bvh",
+      "style": "Zombie",
+      "split": "seen",
+      "start": 831,
+      "reference_start": 290,
+      "reference_length": 150,
+      "swapped_id": 182
+    },
+    {
+      "id": 247,
+      "filename": "Zombie/Zombie_SR.bvh",
+      "style": "Zombie",
+      "split": "seen",
+      "start": 1247,
+      "reference_start": 1068,
+      "reference_length": 30,
+      "swapped_id": 183
+    },
+    {
+      "id": 248,
+      "filename": "Zombie/Zombie_SW.bvh",
+      "style": "Zombie",
+      "split": "seen",
+      "start": 0,
+      "reference_start": 683,
+      "reference_length": 30,
+      "swapped_id": 184
+    },
+    {
+      "id": 249,
+      "filename": "Zombie/Zombie_SW.bvh",
+      "style": "Zombie",
+      "split": "seen",
+      "start": 929,
+      "reference_start": 1244,
+      "reference_length": 90,
+      "swapped_id": 185
+    },
+    {
+      "id": 250,
+      "filename": "Zombie/Zombie_SW.bvh",
+      "style": "Zombie",
+      "split": "seen",
+      "start": 1859,
+      "reference_start": 2125,
+      "reference_length": 150,
+      "swapped_id": 186
+    },
+    {
+      "id": 251,
+      "filename": "Zombie/Zombie_SW.bvh",
+      "style": "Zombie",
+      "split": "seen",
+      "start": 2789,
+      "reference_start": 2488,
+      "reference_length": 30,
+      "swapped_id": 187
+    },
+    {
+      "id": 252,
+      "filename": "Zombie/Zombie_TR1.bvh",
+      "style": "Zombie",
+      "split": "seen",
+      "start": 0,
+      "reference_start": 497,
+      "reference_length": 30,
+      "swapped_id": 188
+    },
+    {
+      "id": 253,
+      "filename": "Zombie/Zombie_TR1.bvh",
+      "style": "Zombie",
+      "split": "seen",
+      "start": 1170,
+      "reference_start": 2810,
+      "reference_length": 90,
+      "swapped_id": 189
+    },
+    {
+      "id": 254,
+      "filename": "Zombie/Zombie_TR1.bvh",
+      "style": "Zombie",
+      "split": "seen",
+      "start": 2340,
+      "reference_start": 1405,
+      "reference_length": 150,
+      "swapped_id": 190
+    },
+    {
+      "id": 255,
+      "filename": "Zombie/Zombie_TR1.bvh",
+      "style": "Zombie",
+      "split": "seen",
+      "start": 3511,
+      "reference_start": 19,
+      "reference_length": 30,
+      "swapped_id": 191
+    }
+  ],
+  "rollouts": [
+    {
+      "filename": "Neutral/Neutral_FW.bvh",
+      "style": "Neutral",
+      "split": "seen",
+      "reference_start": 679,
+      "reference_length": 150,
+      "history_start": 829
+    },
+    {
+      "filename": "Neutral/Neutral_FW.bvh",
+      "style": "Neutral",
+      "split": "seen",
+      "reference_start": 2209,
+      "reference_length": 150,
+      "history_start": 2359
+    },
+    {
+      "filename": "Zombie/Zombie_FW.bvh",
+      "style": "Zombie",
+      "split": "seen",
+      "reference_start": 931,
+      "reference_length": 150,
+      "history_start": 1081
+    },
+    {
+      "filename": "Zombie/Zombie_FW.bvh",
+      "style": "Zombie",
+      "split": "seen",
+      "reference_start": 3028,
+      "reference_length": 150,
+      "history_start": 3178
+    },
+    {
+      "filename": "Aeroplane/Aeroplane_FW.bvh",
+      "style": "Aeroplane",
+      "split": "heldout",
+      "reference_start": 674,
+      "reference_length": 150,
+      "history_start": 824
+    },
+    {
+      "filename": "Aeroplane/Aeroplane_FW.bvh",
+      "style": "Aeroplane",
+      "split": "heldout",
+      "reference_start": 2190,
+      "reference_length": 150,
+      "history_start": 2340
+    },
+    {
+      "filename": "Dinosaur/Dinosaur_FW.bvh",
+      "style": "Dinosaur",
+      "split": "heldout",
+      "reference_start": 826,
+      "reference_length": 150,
+      "history_start": 976
+    },
+    {
+      "filename": "Dinosaur/Dinosaur_FW.bvh",
+      "style": "Dinosaur",
+      "split": "heldout",
+      "reference_start": 2684,
+      "reference_length": 150,
+      "history_start": 2834
+    }
+  ],
+  "common_history": {
+    "filename": "Neutral/Neutral_FW.bvh",
+    "start": 1779
+  },
+  "commands": {
+    "straight": [
+      0.8,
+      0.0,
+      0.0
+    ],
+    "turn": [
+      0.8,
+      0.0,
+      0.3
+    ]
+  },
+  "primary_history_weights": {
+    "history": 0.85,
+    "no_history": 0.15
+  }
+}

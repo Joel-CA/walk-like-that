@@ -1,0 +1,39 @@
+{
+  "geometry": {
+    "clips": 28,
+    "max_vertical_range_error_m": 0.0048131382240134135,
+    "checkpoint_sha256": "9622fa9d384afa8fed817fcc1db06e24816be6b001b346759fc034230cdce245"
+  },
+  "pilot": {
+    "step": 32,
+    "epoch": 0,
+    "diagnostic_only": true,
+    "joint_protocol": {
+      "version": "cross_v2",
+      "amass_manifest_sha256": "fb092901d6d9ade489cee75233b964af3b09119652afa2c1256a2125049e4a68",
+      "stride": 10,
+      "sampling_mode": "balanced",
+      "amass_ratio": 0.5,
+      "sampler": "epoch_random_cycles_v2",
+      "seed": 42
+    },
+    "dataset_sha256": "62f9d5562a76fa716d38f8f5591969d5bd6fab664f85b3b3b45435c13aa62e84",
+    "data_protocol_sha256": "d44edeff5700adc6bacfdbf453930a685caa85960bc58547f936e30ba44b4eea",
+    "sources": {
+      "100style": {
+        "samples": 511,
+        "mse": 0.4447198212146759
+      },
+      "amass": {
+        "samples": 513,
+        "mse": 0.45278745889663696
+      }
+    }
+  },
+  "tests": {
+    "passed": 403,
+    "skipped": 3
+  },
+  "cluster_job": 13634604,
+  "source_archive_sha256": "6e53853feadf435a49a9ffc767618bfd0320c10291d31777f20d78aa8f62842e"
+}

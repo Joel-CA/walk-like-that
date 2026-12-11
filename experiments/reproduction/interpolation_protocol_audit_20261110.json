@@ -1,0 +1,55 @@
+{
+  "date": "2026-11-10",
+  "paper_sha256": "f942c640e63ada7adfac018dae58c3e546e528618a393848a16785a31d30d499",
+  "cadence": {
+    "offline_call_starts": [
+      0,
+      17,
+      34,
+      51,
+      68,
+      85,
+      102,
+      119
+    ],
+    "interactive_call_starts": [
+      0,
+      10,
+      20,
+      30,
+      40,
+      50,
+      60,
+      70,
+      80,
+      90,
+      100,
+      110
+    ],
+    "initial_10_frames_exact": true,
+    "scope": "Constant command/latent, parent checkpoint, shared starting RNG. Later RNG consumption differs because call counts differ; not an isolated motion-quality comparison."
+  },
+  "supplement": {
+    "url": "https://www.youtube.com/watch?v=roFnS6N7nJ4",
+    "author": "DisneyResearchHub",
+    "duration_seconds": 225,
+    "inspection": "public storyboard samples at 2-second spacing; no full playback",
+    "interpolation_frames_seconds": [
+      84,
+      86,
+      88,
+      90,
+      92
+    ],
+    "numeric_weights_recovered": false
+  },
+  "inspected_code": {
+    "walk_like_that/inference/style_interpolation.py": "26ad8dbc549f84e8c2507d53d726fc691b511885a4e8fe59af0b3a32431f71a8",
+    "walk_like_that/inference/interactive.py": "826b7e164ceacbbfe8fd95069b0304ee5247d1d7a85937a3d328c62cfe43d9a4",
+    "walk_like_that/inference/rollout.py": "3fa3a0f394cdefdbfcfed39f2833d24ec7697c3a34ed50ea7d9a24a66b4b1678",
+    "walk_like_that/models/style_encoder.py": "3b70929176edae759e7eaa3a75cb227a4cb38409637c37f0b60b835d9d868e5d",
+    "walk_like_that/models/diffusion_model.py": "e08481d88e69ae4fc2287568fe02b54ab1570b876c4efd0052bc30bbcfffcc33"
+  },
+  "validation": "10 focused interactive/attention/replay tests passed; git diff --check passed",
+  "cadence_script_sha256": "fa4f5651a7d4e48e2bb2e03cfe117a95483e0fb3c43700a308b6c72463574fa4"
+}

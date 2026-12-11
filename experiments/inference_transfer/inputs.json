@@ -1,0 +1,34 @@
+{
+  "control": {
+    "source": "$REMOTE_REPO/runs/velocity-replication-20261020-v1/inputs/control_0029.pt",
+    "sha256": "4a090db25759bd4b0680eab44a0fec64da60a951213a4705456a16e3358ce782",
+    "production": true,
+    "epoch": 29,
+    "step": 356120,
+    "diagnostic_updates": 0
+  },
+  "velocity_003": {
+    "source": "$REMOTE_REPO/runs/velocity-replication-20261020-v1/inputs/velocity_003_0029.pt",
+    "sha256": "52f0eac4938322c5c603390a79ffa84a1a17864e0f60f55b3e7203694dc79188",
+    "production": true,
+    "epoch": 29,
+    "step": 356120,
+    "diagnostic_updates": 0
+  },
+  "overfit_full": {
+    "source": "$REMOTE_REPO/runs/overfit-sanity-20261021-v1/results/full/update_02000.pt",
+    "sha256": "aad4f62af149e7b88a2e95cd4067dce8fb38eea2d7148c2ce9b0549533422935",
+    "production": false,
+    "epoch": 26,
+    "step": 321280,
+    "diagnostic_updates": 2000
+  },
+  "overfit_reconstruction": {
+    "source": "$REMOTE_REPO/runs/overfit-sanity-20261021-v1/results/reconstruction/update_02000.pt",
+    "sha256": "652129a7de2fe59ca6b206d7d1e785beb5b4759be89dae6609af703bedbe6673",
+    "production": false,
+    "epoch": 26,
+    "step": 321280,
+    "diagnostic_updates": 2000
+  }
+}

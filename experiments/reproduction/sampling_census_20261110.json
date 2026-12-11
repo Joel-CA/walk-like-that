@@ -1,0 +1,27 @@
+{
+  "100style": {
+    "clips": 610,
+    "frames": 1516778,
+    "hours": 14.044240740740742,
+    "windows": {
+      "5": 300053,
+      "10": 150182
+    }
+  },
+  "amass": {
+    "clips": 10635,
+    "frames": 3421283,
+    "hours": 31.678546296296297,
+    "windows": {
+      "5": 626859,
+      "10": 316088
+    }
+  },
+  "equal_stride5_amass_probability": 0.6762875008630809,
+  "scope": "Frozen training splits only; manifest census, not a new geometry audit",
+  "input_sha256": {
+    "style_protocol": "af33c3788dc1c8044d7b14dba6f9a0b09c12cbfc22babe29ec7e899bfa8615c1",
+    "amass_manifest": "714deeaf8d96c47108aeab13063eef36fe1baa9ace43a448c78f3d459d3c7ae3",
+    "amass_protocol": "4bcacfd905183c93acb26f6c3aee82c865fcbdf8a0d5dc0275a77179394fb247"
+  }
+}

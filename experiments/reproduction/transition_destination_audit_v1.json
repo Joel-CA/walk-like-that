@@ -1,0 +1,1754 @@
+{
+  "macro": {
+    "total_cases": 49500,
+    "successful_cases": 48415,
+    "overall_success_rate": 0.9780808080808081,
+    "post_switch_accuracy": {
+      "mean": 0.8839371492704826,
+      "median": 0.9444444444444444,
+      "std": 0.1944476114294704,
+      "p10": 0.7777777777777778,
+      "p25": 0.8888888888888888,
+      "p75": 0.9444444444444444,
+      "p90": 1.0
+    },
+    "switch_latency_seconds": {
+      "mean": 0.6200998313194946,
+      "median": 0.5333333333333333,
+      "std": 0.4137814364919022,
+      "min": 0.26666666666666666,
+      "p25": 0.5333333333333333,
+      "p75": 0.8,
+      "p90": 1.0666666666666667,
+      "p95": 1.3333333333333333,
+      "max": 4.8
+    },
+    "switch_latency_frames_30fps": {
+      "mean": 18.60299493958484,
+      "median": 16.0,
+      "std": 12.413443094757065,
+      "p25": 16.0,
+      "p75": 24.0,
+      "p90": 32.0,
+      "p95": 40.0
+    }
+  },
+  "bottom10_destination_accuracy": [
+    {
+      "style": "SpinAntiClock",
+      "count": 495,
+      "success_rate": 0.42828282828282827,
+      "post_switch_acc_mean": 0.20763187429854096,
+      "post_switch_acc_median": 0.0,
+      "post_switch_acc_std": 0.32397890460086826,
+      "latency_mean_sec": 0.9094339622641509,
+      "latency_median_sec": 0.8,
+      "latency_p90_sec": 1.3333333333333333,
+      "latency_mean_frames_30fps": 27.283018867924525,
+      "latency_median_frames_30fps": 24.0
+    },
+    {
+      "style": "CrowdAvoidance",
+      "count": 495,
+      "success_rate": 0.8909090909090909,
+      "post_switch_acc_mean": 0.388327721661055,
+      "post_switch_acc_median": 0.3333333333333333,
+      "post_switch_acc_std": 0.3020583406325892,
+      "latency_mean_sec": 1.7372637944066518,
+      "latency_median_sec": 1.0666666666666667,
+      "latency_p90_sec": 3.466666666666667,
+      "latency_mean_frames_30fps": 52.117913832199555,
+      "latency_median_frames_30fps": 32.0
+    },
+    {
+      "style": "Followed",
+      "count": 495,
+      "success_rate": 0.7333333333333333,
+      "post_switch_acc_mean": 0.4011223344556678,
+      "post_switch_acc_median": 0.3333333333333333,
+      "post_switch_acc_std": 0.353196067575969,
+      "latency_mean_sec": 1.6477502295684114,
+      "latency_median_sec": 1.0666666666666667,
+      "latency_p90_sec": 3.466666666666667,
+      "latency_mean_frames_30fps": 49.43250688705234,
+      "latency_median_frames_30fps": 32.0
+    },
+    {
+      "style": "DragRightLeg",
+      "count": 495,
+      "success_rate": 0.802020202020202,
+      "post_switch_acc_mean": 0.4920314253647587,
+      "post_switch_acc_median": 0.5,
+      "post_switch_acc_std": 0.34150857859010036,
+      "latency_mean_sec": 0.7758186397984886,
+      "latency_median_sec": 0.8,
+      "latency_p90_sec": 1.3333333333333333,
+      "latency_mean_frames_30fps": 23.27455919395466,
+      "latency_median_frames_30fps": 24.0
+    },
+    {
+      "style": "SpinClock",
+      "count": 495,
+      "success_rate": 1.0,
+      "post_switch_acc_mean": 0.5150392817059484,
+      "post_switch_acc_median": 0.5,
+      "post_switch_acc_std": 0.2281439564709234,
+      "latency_mean_sec": 1.494949494949495,
+      "latency_median_sec": 1.3333333333333333,
+      "latency_p90_sec": 3.7333333333333334,
+      "latency_mean_frames_30fps": 44.84848484848485,
+      "latency_median_frames_30fps": 40.0
+    },
+    {
+      "style": "Elated",
+      "count": 495,
+      "success_rate": 1.0,
+      "post_switch_acc_mean": 0.715712682379349,
+      "post_switch_acc_median": 0.8333333333333334,
+      "post_switch_acc_std": 0.23383255931597535,
+      "latency_mean_sec": 0.8624915824915825,
+      "latency_median_sec": 0.5333333333333333,
+      "latency_p90_sec": 1.6,
+      "latency_mean_frames_30fps": 25.874747474747476,
+      "latency_median_frames_30fps": 16.0
+    },
+    {
+      "style": "DuckFoot",
+      "count": 495,
+      "success_rate": 0.8222222222222222,
+      "post_switch_acc_mean": 0.7179573512906847,
+      "post_switch_acc_median": 0.8888888888888888,
+      "post_switch_acc_std": 0.35695469337941804,
+      "latency_mean_sec": 0.7777231777231777,
+      "latency_median_sec": 0.8,
+      "latency_p90_sec": 1.0666666666666667,
+      "latency_mean_frames_30fps": 23.33169533169533,
+      "latency_median_frames_30fps": 24.0
+    },
+    {
+      "style": "FairySteps",
+      "count": 495,
+      "success_rate": 0.806060606060606,
+      "post_switch_acc_mean": 0.7337822671156004,
+      "post_switch_acc_median": 0.8888888888888888,
+      "post_switch_acc_std": 0.3700635739154054,
+      "latency_mean_sec": 0.6629908103592314,
+      "latency_median_sec": 0.5333333333333333,
+      "latency_p90_sec": 1.0666666666666667,
+      "latency_mean_frames_30fps": 19.88972431077694,
+      "latency_median_frames_30fps": 16.0
+    },
+    {
+      "style": "Rushed",
+      "count": 495,
+      "success_rate": 1.0,
+      "post_switch_acc_mean": 0.7443322109988777,
+      "post_switch_acc_median": 0.8333333333333334,
+      "post_switch_acc_std": 0.20946249151644242,
+      "latency_mean_sec": 1.018181818181818,
+      "latency_median_sec": 0.8,
+      "latency_p90_sec": 3.2,
+      "latency_mean_frames_30fps": 30.545454545454543,
+      "latency_median_frames_30fps": 24.0
+    },
+    {
+      "style": "Crouched",
+      "count": 495,
+      "success_rate": 1.0,
+      "post_switch_acc_mean": 0.7451178451178451,
+      "post_switch_acc_median": 0.7222222222222222,
+      "post_switch_acc_std": 0.11791532300330136,
+      "latency_mean_sec": 0.6669360269360269,
+      "latency_median_sec": 0.5333333333333333,
+      "latency_p90_sec": 0.8,
+      "latency_mean_frames_30fps": 20.00808080808081,
+      "latency_median_frames_30fps": 16.0
+    }
+  ],
+  "top10_destination_accuracy": [
+    {
+      "style": "Swat",
+      "count": 495,
+      "success_rate": 1.0,
+      "post_switch_acc_mean": 0.9881032547699213,
+      "post_switch_acc_median": 1.0,
+      "post_switch_acc_std": 0.023331063181347523,
+      "latency_mean_sec": 0.32377104377104376,
+      "latency_median_sec": 0.26666666666666666,
+      "latency_p90_sec": 0.5333333333333333,
+      "latency_mean_frames_30fps": 9.713131313131314,
+      "latency_median_frames_30fps": 8.0
+    },
+    {
+      "style": "Flapping",
+      "count": 495,
+      "success_rate": 1.0,
+      "post_switch_acc_mean": 0.9703703703703704,
+      "post_switch_acc_median": 1.0,
+      "post_switch_acc_std": 0.034527794594732056,
+      "latency_mean_sec": 0.40888888888888886,
+      "latency_median_sec": 0.26666666666666666,
+      "latency_p90_sec": 0.5333333333333333,
+      "latency_mean_frames_30fps": 12.266666666666666,
+      "latency_median_frames_30fps": 8.0
+    },
+    {
+      "style": "Monk",
+      "count": 495,
+      "success_rate": 1.0,
+      "post_switch_acc_mean": 0.9698092031425365,
+      "post_switch_acc_median": 1.0,
+      "post_switch_acc_std": 0.03608335820492692,
+      "latency_mean_sec": 0.4115824915824916,
+      "latency_median_sec": 0.26666666666666666,
+      "latency_p90_sec": 0.5333333333333333,
+      "latency_mean_frames_30fps": 12.347474747474749,
+      "latency_median_frames_30fps": 8.0
+    },
+    {
+      "style": "ArmsAboveHead",
+      "count": 495,
+      "success_rate": 1.0,
+      "post_switch_acc_mean": 0.9665544332210999,
+      "post_switch_acc_median": 0.9444444444444444,
+      "post_switch_acc_std": 0.029608365665106336,
+      "latency_mean_sec": 0.42720538720538714,
+      "latency_median_sec": 0.5333333333333333,
+      "latency_p90_sec": 0.5333333333333333,
+      "latency_mean_frames_30fps": 12.816161616161615,
+      "latency_median_frames_30fps": 16.0
+    },
+    {
+      "style": "ArmsBehindBack",
+      "count": 495,
+      "success_rate": 1.0,
+      "post_switch_acc_mean": 0.9655443322109989,
+      "post_switch_acc_median": 0.9444444444444444,
+      "post_switch_acc_std": 0.03968622880094338,
+      "latency_mean_sec": 0.4320538720538721,
+      "latency_median_sec": 0.5333333333333333,
+      "latency_p90_sec": 0.8,
+      "latency_mean_frames_30fps": 12.961616161616162,
+      "latency_median_frames_30fps": 16.0
+    },
+    {
+      "style": "BeatChest",
+      "count": 495,
+      "success_rate": 1.0,
+      "post_switch_acc_mean": 0.9613916947250281,
+      "post_switch_acc_median": 0.9444444444444444,
+      "post_switch_acc_std": 0.03486361771586566,
+      "latency_mean_sec": 0.4519865319865319,
+      "latency_median_sec": 0.5333333333333333,
+      "latency_p90_sec": 0.5333333333333333,
+      "latency_mean_frames_30fps": 13.559595959595956,
+      "latency_median_frames_30fps": 16.0
+    },
+    {
+      "style": "Cat",
+      "count": 495,
+      "success_rate": 1.0,
+      "post_switch_acc_mean": 0.9597081930415263,
+      "post_switch_acc_median": 0.9444444444444444,
+      "post_switch_acc_std": 0.03356023999328938,
+      "latency_mean_sec": 0.46006734006733996,
+      "latency_median_sec": 0.5333333333333333,
+      "latency_p90_sec": 0.5333333333333333,
+      "latency_mean_frames_30fps": 13.802020202020199,
+      "latency_median_frames_30fps": 16.0
+    },
+    {
+      "style": "ShieldedLeft",
+      "count": 495,
+      "success_rate": 1.0,
+      "post_switch_acc_mean": 0.9590347923681258,
+      "post_switch_acc_median": 0.9444444444444444,
+      "post_switch_acc_std": 0.02617230047206707,
+      "latency_mean_sec": 0.46329966329966327,
+      "latency_median_sec": 0.5333333333333333,
+      "latency_p90_sec": 0.5333333333333333,
+      "latency_mean_frames_30fps": 13.898989898989898,
+      "latency_median_frames_30fps": 16.0
+    },
+    {
+      "style": "ArmsFolded",
+      "count": 495,
+      "success_rate": 1.0,
+      "post_switch_acc_mean": 0.958922558922559,
+      "post_switch_acc_median": 0.9444444444444444,
+      "post_switch_acc_std": 0.02948003251157918,
+      "latency_mean_sec": 0.46383838383838377,
+      "latency_median_sec": 0.5333333333333333,
+      "latency_p90_sec": 0.5333333333333333,
+      "latency_mean_frames_30fps": 13.915151515151512,
+      "latency_median_frames_30fps": 16.0
+    },
+    {
+      "style": "WalkingStickRight",
+      "count": 495,
+      "success_rate": 1.0,
+      "post_switch_acc_mean": 0.9581369248035915,
+      "post_switch_acc_median": 0.9444444444444444,
+      "post_switch_acc_std": 0.03802809663594859,
+      "latency_mean_sec": 0.46760942760942753,
+      "latency_median_sec": 0.5333333333333333,
+      "latency_p90_sec": 0.5333333333333333,
+      "latency_mean_frames_30fps": 14.028282828282826,
+      "latency_median_frames_30fps": 16.0
+    }
+  ],
+  "bottom10_confusion": {
+    "SpinAntiClock": {
+      "sampled_clips": 50,
+      "top_confusions": [
+        {
+          "predicted_style": "SlideFeet",
+          "count": 412
+        },
+        {
+          "predicted_style": "BouncyRight",
+          "count": 102
+        },
+        {
+          "predicted_style": "BouncyLeft",
+          "count": 90
+        },
+        {
+          "predicted_style": "Neutral",
+          "count": 29
+        },
+        {
+          "predicted_style": "StartStop",
+          "count": 12
+        }
+      ]
+    },
+    "CrowdAvoidance": {
+      "sampled_clips": 50,
+      "top_confusions": [
+        {
+          "predicted_style": "Tiptoe",
+          "count": 251
+        },
+        {
+          "predicted_style": "Neutral",
+          "count": 82
+        },
+        {
+          "predicted_style": "LimpRight",
+          "count": 80
+        },
+        {
+          "predicted_style": "SlideFeet",
+          "count": 57
+        },
+        {
+          "predicted_style": "Skip",
+          "count": 10
+        }
+      ]
+    },
+    "Followed": {
+      "sampled_clips": 50,
+      "top_confusions": [
+        {
+          "predicted_style": "SlideFeet",
+          "count": 472
+        },
+        {
+          "predicted_style": "FlickLegs",
+          "count": 22
+        },
+        {
+          "predicted_style": "LeanBack",
+          "count": 22
+        },
+        {
+          "predicted_style": "WiggleHips",
+          "count": 20
+        },
+        {
+          "predicted_style": "HandsBetweenLegs",
+          "count": 3
+        }
+      ]
+    },
+    "DragRightLeg": {
+      "sampled_clips": 50,
+      "top_confusions": [
+        {
+          "predicted_style": "DragLeftLeg",
+          "count": 336
+        },
+        {
+          "predicted_style": "CrossOver",
+          "count": 31
+        },
+        {
+          "predicted_style": "Neutral",
+          "count": 9
+        },
+        {
+          "predicted_style": "SlideFeet",
+          "count": 7
+        },
+        {
+          "predicted_style": "WiggleHips",
+          "count": 6
+        }
+      ]
+    },
+    "SpinClock": {
+      "sampled_clips": 50,
+      "top_confusions": [
+        {
+          "predicted_style": "SlideFeet",
+          "count": 255
+        },
+        {
+          "predicted_style": "BouncyRight",
+          "count": 104
+        },
+        {
+          "predicted_style": "BigSteps",
+          "count": 15
+        },
+        {
+          "predicted_style": "BouncyLeft",
+          "count": 15
+        },
+        {
+          "predicted_style": "OnToesBentForward",
+          "count": 7
+        }
+      ]
+    },
+    "Elated": {
+      "sampled_clips": 50,
+      "top_confusions": [
+        {
+          "predicted_style": "Skip",
+          "count": 99
+        },
+        {
+          "predicted_style": "Lunge",
+          "count": 38
+        },
+        {
+          "predicted_style": "TwoFootJump",
+          "count": 34
+        },
+        {
+          "predicted_style": "BouncyRight",
+          "count": 29
+        },
+        {
+          "predicted_style": "Proud",
+          "count": 25
+        }
+      ]
+    },
+    "DuckFoot": {
+      "sampled_clips": 50,
+      "top_confusions": [
+        {
+          "predicted_style": "Followed",
+          "count": 147
+        },
+        {
+          "predicted_style": "SlideFeet",
+          "count": 51
+        },
+        {
+          "predicted_style": "WiggleHips",
+          "count": 7
+        },
+        {
+          "predicted_style": "LeanBack",
+          "count": 5
+        },
+        {
+          "predicted_style": "DragLeftLeg",
+          "count": 5
+        }
+      ]
+    },
+    "FairySteps": {
+      "sampled_clips": 50,
+      "top_confusions": [
+        {
+          "predicted_style": "Lunge",
+          "count": 104
+        },
+        {
+          "predicted_style": "Neutral",
+          "count": 11
+        },
+        {
+          "predicted_style": "StartStop",
+          "count": 9
+        },
+        {
+          "predicted_style": "DragLeftLeg",
+          "count": 7
+        },
+        {
+          "predicted_style": "BentForward",
+          "count": 5
+        }
+      ]
+    },
+    "Rushed": {
+      "sampled_clips": 50,
+      "top_confusions": [
+        {
+          "predicted_style": "Stiff",
+          "count": 114
+        },
+        {
+          "predicted_style": "Proud",
+          "count": 30
+        },
+        {
+          "predicted_style": "Angry",
+          "count": 28
+        },
+        {
+          "predicted_style": "LimpRight",
+          "count": 6
+        },
+        {
+          "predicted_style": "Skip",
+          "count": 5
+        }
+      ]
+    },
+    "Crouched": {
+      "sampled_clips": 50,
+      "top_confusions": [
+        {
+          "predicted_style": "OnToesCrouched",
+          "count": 175
+        },
+        {
+          "predicted_style": "Lunge",
+          "count": 16
+        },
+        {
+          "predicted_style": "BentKnees",
+          "count": 9
+        },
+        {
+          "predicted_style": "Skip",
+          "count": 4
+        },
+        {
+          "predicted_style": "SlideFeet",
+          "count": 4
+        }
+      ]
+    }
+  },
+  "per_destination": {
+    "Aeroplane": {
+      "count": 495,
+      "success_rate": 0.9959595959595959,
+      "post_switch_acc_mean": 0.9026936026936028,
+      "post_switch_acc_median": 0.9444444444444444,
+      "post_switch_acc_std": 0.08491526419176339,
+      "latency_mean_sec": 0.7091277890466531,
+      "latency_median_sec": 0.5333333333333333,
+      "latency_p90_sec": 1.0666666666666667,
+      "latency_mean_frames_30fps": 21.273833671399593,
+      "latency_median_frames_30fps": 16.0
+    },
+    "Akimbo": {
+      "count": 495,
+      "success_rate": 1.0,
+      "post_switch_acc_mean": 0.9074074074074076,
+      "post_switch_acc_median": 0.8888888888888888,
+      "post_switch_acc_std": 0.0621757081232976,
+      "latency_mean_sec": 0.7111111111111111,
+      "latency_median_sec": 0.8,
+      "latency_p90_sec": 1.0666666666666667,
+      "latency_mean_frames_30fps": 21.333333333333336,
+      "latency_median_frames_30fps": 24.0
+    },
+    "Angry": {
+      "count": 495,
+      "success_rate": 1.0,
+      "post_switch_acc_mean": 0.95679012345679,
+      "post_switch_acc_median": 0.9444444444444444,
+      "post_switch_acc_std": 0.03699960697488583,
+      "latency_mean_sec": 0.474074074074074,
+      "latency_median_sec": 0.5333333333333333,
+      "latency_p90_sec": 0.5333333333333333,
+      "latency_mean_frames_30fps": 14.22222222222222,
+      "latency_median_frames_30fps": 16.0
+    },
+    "ArmsAboveHead": {
+      "count": 495,
+      "success_rate": 1.0,
+      "post_switch_acc_mean": 0.9665544332210999,
+      "post_switch_acc_median": 0.9444444444444444,
+      "post_switch_acc_std": 0.029608365665106336,
+      "latency_mean_sec": 0.42720538720538714,
+      "latency_median_sec": 0.5333333333333333,
+      "latency_p90_sec": 0.5333333333333333,
+      "latency_mean_frames_30fps": 12.816161616161615,
+      "latency_median_frames_30fps": 16.0
+    },
+    "ArmsBehindBack": {
+      "count": 495,
+      "success_rate": 1.0,
+      "post_switch_acc_mean": 0.9655443322109989,
+      "post_switch_acc_median": 0.9444444444444444,
+      "post_switch_acc_std": 0.03968622880094338,
+      "latency_mean_sec": 0.4320538720538721,
+      "latency_median_sec": 0.5333333333333333,
+      "latency_p90_sec": 0.8,
+      "latency_mean_frames_30fps": 12.961616161616162,
+      "latency_median_frames_30fps": 16.0
+    },
+    "ArmsBySide": {
+      "count": 495,
+      "success_rate": 1.0,
+      "post_switch_acc_mean": 0.9466891133557801,
+      "post_switch_acc_median": 0.9444444444444444,
+      "post_switch_acc_std": 0.05522866336842691,
+      "latency_mean_sec": 0.5225589225589224,
+      "latency_median_sec": 0.5333333333333333,
+      "latency_p90_sec": 0.8,
+      "latency_mean_frames_30fps": 15.676767676767673,
+      "latency_median_frames_30fps": 16.0
+    },
+    "ArmsFolded": {
+      "count": 495,
+      "success_rate": 1.0,
+      "post_switch_acc_mean": 0.958922558922559,
+      "post_switch_acc_median": 0.9444444444444444,
+      "post_switch_acc_std": 0.02948003251157918,
+      "latency_mean_sec": 0.46383838383838377,
+      "latency_median_sec": 0.5333333333333333,
+      "latency_p90_sec": 0.5333333333333333,
+      "latency_mean_frames_30fps": 13.915151515151512,
+      "latency_median_frames_30fps": 16.0
+    },
+    "Balance": {
+      "count": 495,
+      "success_rate": 1.0,
+      "post_switch_acc_mean": 0.92648709315376,
+      "post_switch_acc_median": 0.9444444444444444,
+      "post_switch_acc_std": 0.05286898187795231,
+      "latency_mean_sec": 0.6195286195286195,
+      "latency_median_sec": 0.5333333333333333,
+      "latency_p90_sec": 0.8,
+      "latency_mean_frames_30fps": 18.585858585858585,
+      "latency_median_frames_30fps": 16.0
+    },
+    "BeatChest": {
+      "count": 495,
+      "success_rate": 1.0,
+      "post_switch_acc_mean": 0.9613916947250281,
+      "post_switch_acc_median": 0.9444444444444444,
+      "post_switch_acc_std": 0.03486361771586566,
+      "latency_mean_sec": 0.4519865319865319,
+      "latency_median_sec": 0.5333333333333333,
+      "latency_p90_sec": 0.5333333333333333,
+      "latency_mean_frames_30fps": 13.559595959595956,
+      "latency_median_frames_30fps": 16.0
+    },
+    "BentForward": {
+      "count": 495,
+      "success_rate": 1.0,
+      "post_switch_acc_mean": 0.7608305274971942,
+      "post_switch_acc_median": 0.8333333333333334,
+      "post_switch_acc_std": 0.14368134292987214,
+      "latency_mean_sec": 0.9767003367003367,
+      "latency_median_sec": 0.8,
+      "latency_p90_sec": 1.3333333333333333,
+      "latency_mean_frames_30fps": 29.301010101010103,
+      "latency_median_frames_30fps": 24.0
+    },
+    "BentKnees": {
+      "count": 495,
+      "success_rate": 1.0,
+      "post_switch_acc_mean": 0.9349046015712683,
+      "post_switch_acc_median": 0.9444444444444444,
+      "post_switch_acc_std": 0.06570594898608018,
+      "latency_mean_sec": 0.579124579124579,
+      "latency_median_sec": 0.5333333333333333,
+      "latency_p90_sec": 1.0666666666666667,
+      "latency_mean_frames_30fps": 17.37373737373737,
+      "latency_median_frames_30fps": 16.0
+    },
+    "BigSteps": {
+      "count": 495,
+      "success_rate": 1.0,
+      "post_switch_acc_mean": 0.9050505050505051,
+      "post_switch_acc_median": 0.9444444444444444,
+      "post_switch_acc_std": 0.0827461200436245,
+      "latency_mean_sec": 0.654006734006734,
+      "latency_median_sec": 0.5333333333333333,
+      "latency_p90_sec": 1.0666666666666667,
+      "latency_mean_frames_30fps": 19.620202020202022,
+      "latency_median_frames_30fps": 16.0
+    },
+    "BouncyLeft": {
+      "count": 495,
+      "success_rate": 1.0,
+      "post_switch_acc_mean": 0.9499438832772167,
+      "post_switch_acc_median": 0.9444444444444444,
+      "post_switch_acc_std": 0.04564521950908186,
+      "latency_mean_sec": 0.4918518518518518,
+      "latency_median_sec": 0.5333333333333333,
+      "latency_p90_sec": 0.8,
+      "latency_mean_frames_30fps": 14.755555555555555,
+      "latency_median_frames_30fps": 16.0
+    },
+    "BouncyRight": {
+      "count": 495,
+      "success_rate": 1.0,
+      "post_switch_acc_mean": 0.9570145903479238,
+      "post_switch_acc_median": 0.9444444444444444,
+      "post_switch_acc_std": 0.051335730133056104,
+      "latency_mean_sec": 0.47299663299663297,
+      "latency_median_sec": 0.5333333333333333,
+      "latency_p90_sec": 0.8,
+      "latency_mean_frames_30fps": 14.189898989898989,
+      "latency_median_frames_30fps": 16.0
+    },
+    "Cat": {
+      "count": 495,
+      "success_rate": 1.0,
+      "post_switch_acc_mean": 0.9597081930415263,
+      "post_switch_acc_median": 0.9444444444444444,
+      "post_switch_acc_std": 0.03356023999328938,
+      "latency_mean_sec": 0.46006734006733996,
+      "latency_median_sec": 0.5333333333333333,
+      "latency_p90_sec": 0.5333333333333333,
+      "latency_mean_frames_30fps": 13.802020202020199,
+      "latency_median_frames_30fps": 16.0
+    },
+    "Chicken": {
+      "count": 495,
+      "success_rate": 1.0,
+      "post_switch_acc_mean": 0.931537598204265,
+      "post_switch_acc_median": 0.9444444444444444,
+      "post_switch_acc_std": 0.05857575240395691,
+      "latency_mean_sec": 0.5952861952861952,
+      "latency_median_sec": 0.5333333333333333,
+      "latency_p90_sec": 1.0666666666666667,
+      "latency_mean_frames_30fps": 17.858585858585855,
+      "latency_median_frames_30fps": 16.0
+    },
+    "CrossOver": {
+      "count": 495,
+      "success_rate": 1.0,
+      "post_switch_acc_mean": 0.94320987654321,
+      "post_switch_acc_median": 0.9444444444444444,
+      "post_switch_acc_std": 0.04183974941635129,
+      "latency_mean_sec": 0.5392592592592591,
+      "latency_median_sec": 0.5333333333333333,
+      "latency_p90_sec": 0.8,
+      "latency_mean_frames_30fps": 16.177777777777774,
+      "latency_median_frames_30fps": 16.0
+    },
+    "Crouched": {
+      "count": 495,
+      "success_rate": 1.0,
+      "post_switch_acc_mean": 0.7451178451178451,
+      "post_switch_acc_median": 0.7222222222222222,
+      "post_switch_acc_std": 0.11791532300330136,
+      "latency_mean_sec": 0.6669360269360269,
+      "latency_median_sec": 0.5333333333333333,
+      "latency_p90_sec": 0.8,
+      "latency_mean_frames_30fps": 20.00808080808081,
+      "latency_median_frames_30fps": 16.0
+    },
+    "CrowdAvoidance": {
+      "count": 495,
+      "success_rate": 0.8909090909090909,
+      "post_switch_acc_mean": 0.388327721661055,
+      "post_switch_acc_median": 0.3333333333333333,
+      "post_switch_acc_std": 0.3020583406325892,
+      "latency_mean_sec": 1.7372637944066518,
+      "latency_median_sec": 1.0666666666666667,
+      "latency_p90_sec": 3.466666666666667,
+      "latency_mean_frames_30fps": 52.117913832199555,
+      "latency_median_frames_30fps": 32.0
+    },
+    "Depressed": {
+      "count": 495,
+      "success_rate": 1.0,
+      "post_switch_acc_mean": 0.918406285072952,
+      "post_switch_acc_median": 0.9444444444444444,
+      "post_switch_acc_std": 0.0373108269555873,
+      "latency_mean_sec": 0.6583164983164983,
+      "latency_median_sec": 0.5333333333333333,
+      "latency_p90_sec": 0.8,
+      "latency_mean_frames_30fps": 19.74949494949495,
+      "latency_median_frames_30fps": 16.0
+    },
+    "Dinosaur": {
+      "count": 495,
+      "success_rate": 1.0,
+      "post_switch_acc_mean": 0.9479236812570148,
+      "post_switch_acc_median": 0.9444444444444444,
+      "post_switch_acc_std": 0.02792425865783882,
+      "latency_mean_sec": 0.5166329966329966,
+      "latency_median_sec": 0.5333333333333333,
+      "latency_p90_sec": 0.5333333333333333,
+      "latency_mean_frames_30fps": 15.498989898989898,
+      "latency_median_frames_30fps": 16.0
+    },
+    "DragLeftLeg": {
+      "count": 495,
+      "success_rate": 1.0,
+      "post_switch_acc_mean": 0.9245791245791247,
+      "post_switch_acc_median": 0.9444444444444444,
+      "post_switch_acc_std": 0.07751716361797109,
+      "latency_mean_sec": 0.6276094276094276,
+      "latency_median_sec": 0.5333333333333333,
+      "latency_p90_sec": 1.0666666666666667,
+      "latency_mean_frames_30fps": 18.828282828282827,
+      "latency_median_frames_30fps": 16.0
+    },
+    "DragRightLeg": {
+      "count": 495,
+      "success_rate": 0.802020202020202,
+      "post_switch_acc_mean": 0.4920314253647587,
+      "post_switch_acc_median": 0.5,
+      "post_switch_acc_std": 0.34150857859010036,
+      "latency_mean_sec": 0.7758186397984886,
+      "latency_median_sec": 0.8,
+      "latency_p90_sec": 1.3333333333333333,
+      "latency_mean_frames_30fps": 23.27455919395466,
+      "latency_median_frames_30fps": 24.0
+    },
+    "Drunk": {
+      "count": 495,
+      "success_rate": 0.9919191919191919,
+      "post_switch_acc_mean": 0.7898989898989899,
+      "post_switch_acc_median": 0.9444444444444444,
+      "post_switch_acc_std": 0.30529717024989134,
+      "latency_mean_sec": 0.7125594025797691,
+      "latency_median_sec": 0.5333333333333333,
+      "latency_p90_sec": 1.0666666666666667,
+      "latency_mean_frames_30fps": 21.376782077393074,
+      "latency_median_frames_30fps": 16.0
+    },
+    "DuckFoot": {
+      "count": 495,
+      "success_rate": 0.8222222222222222,
+      "post_switch_acc_mean": 0.7179573512906847,
+      "post_switch_acc_median": 0.8888888888888888,
+      "post_switch_acc_std": 0.35695469337941804,
+      "latency_mean_sec": 0.7777231777231777,
+      "latency_median_sec": 0.8,
+      "latency_p90_sec": 1.0666666666666667,
+      "latency_mean_frames_30fps": 23.33169533169533,
+      "latency_median_frames_30fps": 24.0
+    },
+    "Elated": {
+      "count": 495,
+      "success_rate": 1.0,
+      "post_switch_acc_mean": 0.715712682379349,
+      "post_switch_acc_median": 0.8333333333333334,
+      "post_switch_acc_std": 0.23383255931597535,
+      "latency_mean_sec": 0.8624915824915825,
+      "latency_median_sec": 0.5333333333333333,
+      "latency_p90_sec": 1.6,
+      "latency_mean_frames_30fps": 25.874747474747476,
+      "latency_median_frames_30fps": 16.0
+    },
+    "FairySteps": {
+      "count": 495,
+      "success_rate": 0.806060606060606,
+      "post_switch_acc_mean": 0.7337822671156004,
+      "post_switch_acc_median": 0.8888888888888888,
+      "post_switch_acc_std": 0.3700635739154054,
+      "latency_mean_sec": 0.6629908103592314,
+      "latency_median_sec": 0.5333333333333333,
+      "latency_p90_sec": 1.0666666666666667,
+      "latency_mean_frames_30fps": 19.88972431077694,
+      "latency_median_frames_30fps": 16.0
+    },
+    "Flapping": {
+      "count": 495,
+      "success_rate": 1.0,
+      "post_switch_acc_mean": 0.9703703703703704,
+      "post_switch_acc_median": 1.0,
+      "post_switch_acc_std": 0.034527794594732056,
+      "latency_mean_sec": 0.40888888888888886,
+      "latency_median_sec": 0.26666666666666666,
+      "latency_p90_sec": 0.5333333333333333,
+      "latency_mean_frames_30fps": 12.266666666666666,
+      "latency_median_frames_30fps": 8.0
+    },
+    "FlickLegs": {
+      "count": 495,
+      "success_rate": 1.0,
+      "post_switch_acc_mean": 0.9479236812570148,
+      "post_switch_acc_median": 0.9444444444444444,
+      "post_switch_acc_std": 0.06390943337559399,
+      "latency_mean_sec": 0.5166329966329966,
+      "latency_median_sec": 0.5333333333333333,
+      "latency_p90_sec": 0.8,
+      "latency_mean_frames_30fps": 15.498989898989898,
+      "latency_median_frames_30fps": 16.0
+    },
+    "Followed": {
+      "count": 495,
+      "success_rate": 0.7333333333333333,
+      "post_switch_acc_mean": 0.4011223344556678,
+      "post_switch_acc_median": 0.3333333333333333,
+      "post_switch_acc_std": 0.353196067575969,
+      "latency_mean_sec": 1.6477502295684114,
+      "latency_median_sec": 1.0666666666666667,
+      "latency_p90_sec": 3.466666666666667,
+      "latency_mean_frames_30fps": 49.43250688705234,
+      "latency_median_frames_30fps": 32.0
+    },
+    "GracefulArms": {
+      "count": 495,
+      "success_rate": 1.0,
+      "post_switch_acc_mean": 0.9375982042648711,
+      "post_switch_acc_median": 0.9444444444444444,
+      "post_switch_acc_std": 0.0427775830656309,
+      "latency_mean_sec": 0.5661952861952861,
+      "latency_median_sec": 0.5333333333333333,
+      "latency_p90_sec": 0.8,
+      "latency_mean_frames_30fps": 16.985858585858583,
+      "latency_median_frames_30fps": 16.0
+    },
+    "HandsBetweenLegs": {
+      "count": 495,
+      "success_rate": 1.0,
+      "post_switch_acc_mean": 0.9326599326599327,
+      "post_switch_acc_median": 0.9444444444444444,
+      "post_switch_acc_std": 0.0360756774033101,
+      "latency_mean_sec": 0.5898989898989899,
+      "latency_median_sec": 0.5333333333333333,
+      "latency_p90_sec": 0.8,
+      "latency_mean_frames_30fps": 17.6969696969697,
+      "latency_median_frames_30fps": 16.0
+    },
+    "HandsInPockets": {
+      "count": 495,
+      "success_rate": 1.0,
+      "post_switch_acc_mean": 0.9547699214365882,
+      "post_switch_acc_median": 0.9444444444444444,
+      "post_switch_acc_std": 0.038270782103578926,
+      "latency_mean_sec": 0.4837710437710438,
+      "latency_median_sec": 0.5333333333333333,
+      "latency_p90_sec": 0.8,
+      "latency_mean_frames_30fps": 14.513131313131314,
+      "latency_median_frames_30fps": 16.0
+    },
+    "Heavyset": {
+      "count": 495,
+      "success_rate": 1.0,
+      "post_switch_acc_mean": 0.8884399551066219,
+      "post_switch_acc_median": 0.8888888888888888,
+      "post_switch_acc_std": 0.0567199896982842,
+      "latency_mean_sec": 0.8021548821548822,
+      "latency_median_sec": 0.8,
+      "latency_p90_sec": 1.0666666666666667,
+      "latency_mean_frames_30fps": 24.064646464646465,
+      "latency_median_frames_30fps": 24.0
+    },
+    "HighKnees": {
+      "count": 495,
+      "success_rate": 0.8525252525252526,
+      "post_switch_acc_mean": 0.773625140291807,
+      "post_switch_acc_median": 0.9444444444444444,
+      "post_switch_acc_std": 0.3799947685024791,
+      "latency_mean_sec": 0.4796208530805687,
+      "latency_median_sec": 0.5333333333333333,
+      "latency_p90_sec": 0.8,
+      "latency_mean_frames_30fps": 14.38862559241706,
+      "latency_median_frames_30fps": 16.0
+    },
+    "InTheDark": {
+      "count": 495,
+      "success_rate": 1.0,
+      "post_switch_acc_mean": 0.915263748597082,
+      "post_switch_acc_median": 0.9444444444444444,
+      "post_switch_acc_std": 0.06021091620042102,
+      "latency_mean_sec": 0.6604713804713804,
+      "latency_median_sec": 0.5333333333333333,
+      "latency_p90_sec": 1.0666666666666667,
+      "latency_mean_frames_30fps": 19.814141414141414,
+      "latency_median_frames_30fps": 16.0
+    },
+    "KarateChop": {
+      "count": 495,
+      "success_rate": 1.0,
+      "post_switch_acc_mean": 0.9189674523007857,
+      "post_switch_acc_median": 0.9444444444444444,
+      "post_switch_acc_std": 0.04962140052517536,
+      "latency_mean_sec": 0.6556228956228956,
+      "latency_median_sec": 0.5333333333333333,
+      "latency_p90_sec": 1.0666666666666667,
+      "latency_mean_frames_30fps": 19.668686868686866,
+      "latency_median_frames_30fps": 16.0
+    },
+    "Kick": {
+      "count": 495,
+      "success_rate": 1.0,
+      "post_switch_acc_mean": 0.9323232323232323,
+      "post_switch_acc_median": 0.9444444444444444,
+      "post_switch_acc_std": 0.05674574507146723,
+      "latency_mean_sec": 0.5877441077441078,
+      "latency_median_sec": 0.5333333333333333,
+      "latency_p90_sec": 0.9600000000000061,
+      "latency_mean_frames_30fps": 17.632323232323234,
+      "latency_median_frames_30fps": 16.0
+    },
+    "LawnMower": {
+      "count": 495,
+      "success_rate": 1.0,
+      "post_switch_acc_mean": 0.9554433221099888,
+      "post_switch_acc_median": 0.9444444444444444,
+      "post_switch_acc_std": 0.029608365665106336,
+      "latency_mean_sec": 0.4805387205387205,
+      "latency_median_sec": 0.5333333333333333,
+      "latency_p90_sec": 0.5333333333333333,
+      "latency_mean_frames_30fps": 14.416161616161615,
+      "latency_median_frames_30fps": 16.0
+    },
+    "LeanBack": {
+      "count": 495,
+      "success_rate": 1.0,
+      "post_switch_acc_mean": 0.9178451178451179,
+      "post_switch_acc_median": 0.9444444444444444,
+      "post_switch_acc_std": 0.0707823873357469,
+      "latency_mean_sec": 0.6610101010101009,
+      "latency_median_sec": 0.5333333333333333,
+      "latency_p90_sec": 1.0666666666666667,
+      "latency_mean_frames_30fps": 19.83030303030303,
+      "latency_median_frames_30fps": 16.0
+    },
+    "LeanLeft": {
+      "count": 495,
+      "success_rate": 1.0,
+      "post_switch_acc_mean": 0.9138047138047138,
+      "post_switch_acc_median": 0.9444444444444444,
+      "post_switch_acc_std": 0.0582637532560896,
+      "latency_mean_sec": 0.6804040404040403,
+      "latency_median_sec": 0.5333333333333333,
+      "latency_p90_sec": 1.0666666666666667,
+      "latency_mean_frames_30fps": 20.41212121212121,
+      "latency_median_frames_30fps": 16.0
+    },
+    "LeanRight": {
+      "count": 495,
+      "success_rate": 1.0,
+      "post_switch_acc_mean": 0.9253647586980921,
+      "post_switch_acc_median": 0.9444444444444444,
+      "post_switch_acc_std": 0.05581399828350037,
+      "latency_mean_sec": 0.6243771043771044,
+      "latency_median_sec": 0.5333333333333333,
+      "latency_p90_sec": 1.0666666666666667,
+      "latency_mean_frames_30fps": 18.73131313131313,
+      "latency_median_frames_30fps": 16.0
+    },
+    "LeftHop": {
+      "count": 495,
+      "success_rate": 1.0,
+      "post_switch_acc_mean": 0.9455667789001122,
+      "post_switch_acc_median": 0.9444444444444444,
+      "post_switch_acc_std": 0.058015030228148544,
+      "latency_mean_sec": 0.5107070707070707,
+      "latency_median_sec": 0.5333333333333333,
+      "latency_p90_sec": 0.8,
+      "latency_mean_frames_30fps": 15.32121212121212,
+      "latency_median_frames_30fps": 16.0
+    },
+    "LegsApart": {
+      "count": 495,
+      "success_rate": 1.0,
+      "post_switch_acc_mean": 0.8571268237934906,
+      "post_switch_acc_median": 0.8888888888888888,
+      "post_switch_acc_std": 0.11069518224392924,
+      "latency_mean_sec": 0.8242424242424242,
+      "latency_median_sec": 0.8,
+      "latency_p90_sec": 1.3333333333333333,
+      "latency_mean_frames_30fps": 24.727272727272727,
+      "latency_median_frames_30fps": 24.0
+    },
+    "LimpLeft": {
+      "count": 495,
+      "success_rate": 1.0,
+      "post_switch_acc_mean": 0.9556677890011224,
+      "post_switch_acc_median": 0.9444444444444444,
+      "post_switch_acc_std": 0.051283439283735154,
+      "latency_mean_sec": 0.4773063973063973,
+      "latency_median_sec": 0.5333333333333333,
+      "latency_p90_sec": 0.8,
+      "latency_mean_frames_30fps": 14.319191919191919,
+      "latency_median_frames_30fps": 16.0
+    },
+    "LimpRight": {
+      "count": 495,
+      "success_rate": 1.0,
+      "post_switch_acc_mean": 0.926374859708193,
+      "post_switch_acc_median": 0.9444444444444444,
+      "post_switch_acc_std": 0.0927148803052582,
+      "latency_mean_sec": 0.541952861952862,
+      "latency_median_sec": 0.5333333333333333,
+      "latency_p90_sec": 0.8,
+      "latency_mean_frames_30fps": 16.25858585858586,
+      "latency_median_frames_30fps": 16.0
+    },
+    "LookUp": {
+      "count": 495,
+      "success_rate": 1.0,
+      "post_switch_acc_mean": 0.9090909090909091,
+      "post_switch_acc_median": 0.9444444444444444,
+      "post_switch_acc_std": 0.0717890599376611,
+      "latency_mean_sec": 0.6997979797979798,
+      "latency_median_sec": 0.5333333333333333,
+      "latency_p90_sec": 1.0666666666666667,
+      "latency_mean_frames_30fps": 20.993939393939392,
+      "latency_median_frames_30fps": 16.0
+    },
+    "Lunge": {
+      "count": 495,
+      "success_rate": 1.0,
+      "post_switch_acc_mean": 0.9471380471380472,
+      "post_switch_acc_median": 0.9444444444444444,
+      "post_switch_acc_std": 0.05230897369949752,
+      "latency_mean_sec": 0.5204040404040404,
+      "latency_median_sec": 0.5333333333333333,
+      "latency_p90_sec": 0.8,
+      "latency_mean_frames_30fps": 15.612121212121213,
+      "latency_median_frames_30fps": 16.0
+    },
+    "March": {
+      "count": 495,
+      "success_rate": 0.9959595959595959,
+      "post_switch_acc_mean": 0.7818181818181819,
+      "post_switch_acc_median": 0.9444444444444444,
+      "post_switch_acc_std": 0.3579689924974104,
+      "latency_mean_sec": 0.9822853279242731,
+      "latency_median_sec": 0.5333333333333333,
+      "latency_p90_sec": 3.2,
+      "latency_mean_frames_30fps": 29.468559837728193,
+      "latency_median_frames_30fps": 16.0
+    },
+    "Monk": {
+      "count": 495,
+      "success_rate": 1.0,
+      "post_switch_acc_mean": 0.9698092031425365,
+      "post_switch_acc_median": 1.0,
+      "post_switch_acc_std": 0.03608335820492692,
+      "latency_mean_sec": 0.4115824915824916,
+      "latency_median_sec": 0.26666666666666666,
+      "latency_p90_sec": 0.5333333333333333,
+      "latency_mean_frames_30fps": 12.347474747474749,
+      "latency_median_frames_30fps": 8.0
+    },
+    "Morris": {
+      "count": 495,
+      "success_rate": 1.0,
+      "post_switch_acc_mean": 0.9352413019079686,
+      "post_switch_acc_median": 0.9444444444444444,
+      "post_switch_acc_std": 0.037573236596594846,
+      "latency_mean_sec": 0.5640404040404039,
+      "latency_median_sec": 0.5333333333333333,
+      "latency_p90_sec": 0.8,
+      "latency_mean_frames_30fps": 16.92121212121212,
+      "latency_median_frames_30fps": 16.0
+    },
+    "Neutral": {
+      "count": 495,
+      "success_rate": 1.0,
+      "post_switch_acc_mean": 0.8043771043771044,
+      "post_switch_acc_median": 0.9444444444444444,
+      "post_switch_acc_std": 0.2751676163068946,
+      "latency_mean_sec": 0.7202693602693602,
+      "latency_median_sec": 0.5333333333333333,
+      "latency_p90_sec": 1.3333333333333333,
+      "latency_mean_frames_30fps": 21.608080808080807,
+      "latency_median_frames_30fps": 16.0
+    },
+    "Old": {
+      "count": 495,
+      "success_rate": 1.0,
+      "post_switch_acc_mean": 0.9333333333333333,
+      "post_switch_acc_median": 0.9444444444444444,
+      "post_switch_acc_std": 0.0374721911271387,
+      "latency_mean_sec": 0.5866666666666667,
+      "latency_median_sec": 0.5333333333333333,
+      "latency_p90_sec": 0.8,
+      "latency_mean_frames_30fps": 17.6,
+      "latency_median_frames_30fps": 16.0
+    },
+    "OnHeels": {
+      "count": 495,
+      "success_rate": 1.0,
+      "post_switch_acc_mean": 0.9124579124579125,
+      "post_switch_acc_median": 0.9444444444444444,
+      "post_switch_acc_std": 0.12050391687606443,
+      "latency_mean_sec": 0.5591919191919191,
+      "latency_median_sec": 0.5333333333333333,
+      "latency_p90_sec": 1.0666666666666667,
+      "latency_mean_frames_30fps": 16.775757575757574,
+      "latency_median_frames_30fps": 16.0
+    },
+    "OnPhoneLeft": {
+      "count": 495,
+      "success_rate": 1.0,
+      "post_switch_acc_mean": 0.95331088664422,
+      "post_switch_acc_median": 0.9444444444444444,
+      "post_switch_acc_std": 0.03201585676074747,
+      "latency_mean_sec": 0.4907744107744108,
+      "latency_median_sec": 0.5333333333333333,
+      "latency_p90_sec": 0.5333333333333333,
+      "latency_mean_frames_30fps": 14.723232323232324,
+      "latency_median_frames_30fps": 16.0
+    },
+    "OnPhoneRight": {
+      "count": 495,
+      "success_rate": 1.0,
+      "post_switch_acc_mean": 0.9488215488215489,
+      "post_switch_acc_median": 0.9444444444444444,
+      "post_switch_acc_std": 0.029956870598700648,
+      "latency_mean_sec": 0.5123232323232323,
+      "latency_median_sec": 0.5333333333333333,
+      "latency_p90_sec": 0.5333333333333333,
+      "latency_mean_frames_30fps": 15.36969696969697,
+      "latency_median_frames_30fps": 16.0
+    },
+    "OnToesBentForward": {
+      "count": 495,
+      "success_rate": 1.0,
+      "post_switch_acc_mean": 0.8859708193041528,
+      "post_switch_acc_median": 0.8888888888888888,
+      "post_switch_acc_std": 0.057628786976473334,
+      "latency_mean_sec": 0.8134680134680133,
+      "latency_median_sec": 0.8,
+      "latency_p90_sec": 1.3333333333333333,
+      "latency_mean_frames_30fps": 24.4040404040404,
+      "latency_median_frames_30fps": 24.0
+    },
+    "OnToesCrouched": {
+      "count": 495,
+      "success_rate": 1.0,
+      "post_switch_acc_mean": 0.9269360269360271,
+      "post_switch_acc_median": 0.9444444444444444,
+      "post_switch_acc_std": 0.0465036677996486,
+      "latency_mean_sec": 0.5915151515151514,
+      "latency_median_sec": 0.5333333333333333,
+      "latency_p90_sec": 0.8,
+      "latency_mean_frames_30fps": 17.745454545454542,
+      "latency_median_frames_30fps": 16.0
+    },
+    "PendulumHands": {
+      "count": 495,
+      "success_rate": 1.0,
+      "post_switch_acc_mean": 0.9354657687991023,
+      "post_switch_acc_median": 0.9444444444444444,
+      "post_switch_acc_std": 0.03712705450239573,
+      "latency_mean_sec": 0.5764309764309764,
+      "latency_median_sec": 0.5333333333333333,
+      "latency_p90_sec": 0.8,
+      "latency_mean_frames_30fps": 17.29292929292929,
+      "latency_median_frames_30fps": 16.0
+    },
+    "Penguin": {
+      "count": 495,
+      "success_rate": 1.0,
+      "post_switch_acc_mean": 0.8753086419753088,
+      "post_switch_acc_median": 0.8888888888888888,
+      "post_switch_acc_std": 0.0888265150906749,
+      "latency_mean_sec": 0.8651851851851852,
+      "latency_median_sec": 0.8,
+      "latency_p90_sec": 1.3333333333333333,
+      "latency_mean_frames_30fps": 25.955555555555556,
+      "latency_median_frames_30fps": 24.0
+    },
+    "PigeonToed": {
+      "count": 495,
+      "success_rate": 1.0,
+      "post_switch_acc_mean": 0.9340067340067341,
+      "post_switch_acc_median": 0.9444444444444444,
+      "post_switch_acc_std": 0.05513461587885325,
+      "latency_mean_sec": 0.5834343434343433,
+      "latency_median_sec": 0.5333333333333333,
+      "latency_p90_sec": 0.8,
+      "latency_mean_frames_30fps": 17.5030303030303,
+      "latency_median_frames_30fps": 16.0
+    },
+    "Proud": {
+      "count": 495,
+      "success_rate": 1.0,
+      "post_switch_acc_mean": 0.8681257014590348,
+      "post_switch_acc_median": 0.9444444444444444,
+      "post_switch_acc_std": 0.1395184069224362,
+      "latency_mean_sec": 0.5667340067340066,
+      "latency_median_sec": 0.5333333333333333,
+      "latency_p90_sec": 0.8,
+      "latency_mean_frames_30fps": 17.002020202020198,
+      "latency_median_frames_30fps": 16.0
+    },
+    "Punch": {
+      "count": 495,
+      "success_rate": 1.0,
+      "post_switch_acc_mean": 0.9511784511784512,
+      "post_switch_acc_median": 0.9444444444444444,
+      "post_switch_acc_std": 0.026275573084345697,
+      "latency_mean_sec": 0.501010101010101,
+      "latency_median_sec": 0.5333333333333333,
+      "latency_p90_sec": 0.5333333333333333,
+      "latency_mean_frames_30fps": 15.030303030303031,
+      "latency_median_frames_30fps": 16.0
+    },
+    "Quail": {
+      "count": 495,
+      "success_rate": 1.0,
+      "post_switch_acc_mean": 0.9369248035914703,
+      "post_switch_acc_median": 0.9444444444444444,
+      "post_switch_acc_std": 0.03963382346128841,
+      "latency_mean_sec": 0.5694276094276094,
+      "latency_median_sec": 0.5333333333333333,
+      "latency_p90_sec": 0.8,
+      "latency_mean_frames_30fps": 17.08282828282828,
+      "latency_median_frames_30fps": 16.0
+    },
+    "RaisedLeftArm": {
+      "count": 495,
+      "success_rate": 1.0,
+      "post_switch_acc_mean": 0.9364758698092033,
+      "post_switch_acc_median": 0.9444444444444444,
+      "post_switch_acc_std": 0.035031220965026984,
+      "latency_mean_sec": 0.5715824915824915,
+      "latency_median_sec": 0.5333333333333333,
+      "latency_p90_sec": 0.8,
+      "latency_mean_frames_30fps": 17.147474747474746,
+      "latency_median_frames_30fps": 16.0
+    },
+    "RaisedRightArm": {
+      "count": 495,
+      "success_rate": 1.0,
+      "post_switch_acc_mean": 0.9485970819304153,
+      "post_switch_acc_median": 0.9444444444444444,
+      "post_switch_acc_std": 0.052748047827945316,
+      "latency_mean_sec": 0.5134006734006734,
+      "latency_median_sec": 0.5333333333333333,
+      "latency_p90_sec": 0.8,
+      "latency_mean_frames_30fps": 15.402020202020202,
+      "latency_median_frames_30fps": 16.0
+    },
+    "RightHop": {
+      "count": 495,
+      "success_rate": 0.8929292929292929,
+      "post_switch_acc_mean": 0.7695847362514029,
+      "post_switch_acc_median": 0.9444444444444444,
+      "post_switch_acc_std": 0.35929773773800533,
+      "latency_mean_sec": 0.547812971342383,
+      "latency_median_sec": 0.5333333333333333,
+      "latency_p90_sec": 0.8,
+      "latency_mean_frames_30fps": 16.43438914027149,
+      "latency_median_frames_30fps": 16.0
+    },
+    "Roadrunner": {
+      "count": 495,
+      "success_rate": 1.0,
+      "post_switch_acc_mean": 0.9453423120089787,
+      "post_switch_acc_median": 0.9444444444444444,
+      "post_switch_acc_std": 0.03367489676814319,
+      "latency_mean_sec": 0.5290235690235691,
+      "latency_median_sec": 0.5333333333333333,
+      "latency_p90_sec": 0.8,
+      "latency_mean_frames_30fps": 15.870707070707072,
+      "latency_median_frames_30fps": 16.0
+    },
+    "Robot": {
+      "count": 495,
+      "success_rate": 1.0,
+      "post_switch_acc_mean": 0.949719416386083,
+      "post_switch_acc_median": 0.9444444444444444,
+      "post_switch_acc_std": 0.03936595102839771,
+      "latency_mean_sec": 0.5080134680134679,
+      "latency_median_sec": 0.5333333333333333,
+      "latency_p90_sec": 0.8,
+      "latency_mean_frames_30fps": 15.240404040404037,
+      "latency_median_frames_30fps": 16.0
+    },
+    "Rocket": {
+      "count": 495,
+      "success_rate": 1.0,
+      "post_switch_acc_mean": 0.9423120089786756,
+      "post_switch_acc_median": 0.9444444444444444,
+      "post_switch_acc_std": 0.027155855685452965,
+      "latency_mean_sec": 0.5435690235690235,
+      "latency_median_sec": 0.5333333333333333,
+      "latency_p90_sec": 0.8,
+      "latency_mean_frames_30fps": 16.307070707070704,
+      "latency_median_frames_30fps": 16.0
+    },
+    "Rushed": {
+      "count": 495,
+      "success_rate": 1.0,
+      "post_switch_acc_mean": 0.7443322109988777,
+      "post_switch_acc_median": 0.8333333333333334,
+      "post_switch_acc_std": 0.20946249151644242,
+      "latency_mean_sec": 1.018181818181818,
+      "latency_median_sec": 0.8,
+      "latency_p90_sec": 3.2,
+      "latency_mean_frames_30fps": 30.545454545454543,
+      "latency_median_frames_30fps": 24.0
+    },
+    "ShieldedLeft": {
+      "count": 495,
+      "success_rate": 1.0,
+      "post_switch_acc_mean": 0.9590347923681258,
+      "post_switch_acc_median": 0.9444444444444444,
+      "post_switch_acc_std": 0.02617230047206707,
+      "latency_mean_sec": 0.46329966329966327,
+      "latency_median_sec": 0.5333333333333333,
+      "latency_p90_sec": 0.5333333333333333,
+      "latency_mean_frames_30fps": 13.898989898989898,
+      "latency_median_frames_30fps": 16.0
+    },
+    "ShieldedRight": {
+      "count": 495,
+      "success_rate": 1.0,
+      "post_switch_acc_mean": 0.9575757575757575,
+      "post_switch_acc_median": 0.9444444444444444,
+      "post_switch_acc_std": 0.03417798664094148,
+      "latency_mean_sec": 0.4703030303030303,
+      "latency_median_sec": 0.5333333333333333,
+      "latency_p90_sec": 0.5333333333333333,
+      "latency_mean_frames_30fps": 14.109090909090908,
+      "latency_median_frames_30fps": 16.0
+    },
+    "Skip": {
+      "count": 495,
+      "success_rate": 1.0,
+      "post_switch_acc_mean": 0.9517396184062852,
+      "post_switch_acc_median": 0.9444444444444444,
+      "post_switch_acc_std": 0.061695736692899635,
+      "latency_mean_sec": 0.4961616161616162,
+      "latency_median_sec": 0.5333333333333333,
+      "latency_p90_sec": 0.8,
+      "latency_mean_frames_30fps": 14.884848484848487,
+      "latency_median_frames_30fps": 16.0
+    },
+    "SlideFeet": {
+      "count": 495,
+      "success_rate": 1.0,
+      "post_switch_acc_mean": 0.9465768799102132,
+      "post_switch_acc_median": 0.9444444444444444,
+      "post_switch_acc_std": 0.05506351732960526,
+      "latency_mean_sec": 0.5155555555555555,
+      "latency_median_sec": 0.5333333333333333,
+      "latency_p90_sec": 0.8,
+      "latency_mean_frames_30fps": 15.466666666666667,
+      "latency_median_frames_30fps": 16.0
+    },
+    "SpinAntiClock": {
+      "count": 495,
+      "success_rate": 0.42828282828282827,
+      "post_switch_acc_mean": 0.20763187429854096,
+      "post_switch_acc_median": 0.0,
+      "post_switch_acc_std": 0.32397890460086826,
+      "latency_mean_sec": 0.9094339622641509,
+      "latency_median_sec": 0.8,
+      "latency_p90_sec": 1.3333333333333333,
+      "latency_mean_frames_30fps": 27.283018867924525,
+      "latency_median_frames_30fps": 24.0
+    },
+    "SpinClock": {
+      "count": 495,
+      "success_rate": 1.0,
+      "post_switch_acc_mean": 0.5150392817059484,
+      "post_switch_acc_median": 0.5,
+      "post_switch_acc_std": 0.2281439564709234,
+      "latency_mean_sec": 1.494949494949495,
+      "latency_median_sec": 1.3333333333333333,
+      "latency_p90_sec": 3.7333333333333334,
+      "latency_mean_frames_30fps": 44.84848484848485,
+      "latency_median_frames_30fps": 40.0
+    },
+    "Star": {
+      "count": 495,
+      "success_rate": 1.0,
+      "post_switch_acc_mean": 0.9278338945005613,
+      "post_switch_acc_median": 0.9444444444444444,
+      "post_switch_acc_std": 0.04221022150245173,
+      "latency_mean_sec": 0.613063973063973,
+      "latency_median_sec": 0.5333333333333333,
+      "latency_p90_sec": 0.8,
+      "latency_mean_frames_30fps": 18.39191919191919,
+      "latency_median_frames_30fps": 16.0
+    },
+    "StartStop": {
+      "count": 495,
+      "success_rate": 1.0,
+      "post_switch_acc_mean": 0.8703703703703703,
+      "post_switch_acc_median": 0.8888888888888888,
+      "post_switch_acc_std": 0.11250528246871125,
+      "latency_mean_sec": 0.7035690235690235,
+      "latency_median_sec": 0.8,
+      "latency_p90_sec": 1.0666666666666667,
+      "latency_mean_frames_30fps": 21.107070707070704,
+      "latency_median_frames_30fps": 24.0
+    },
+    "Stiff": {
+      "count": 495,
+      "success_rate": 1.0,
+      "post_switch_acc_mean": 0.950841750841751,
+      "post_switch_acc_median": 0.9444444444444444,
+      "post_switch_acc_std": 0.05358086285395988,
+      "latency_mean_sec": 0.5026262626262626,
+      "latency_median_sec": 0.5333333333333333,
+      "latency_p90_sec": 0.8,
+      "latency_mean_frames_30fps": 15.07878787878788,
+      "latency_median_frames_30fps": 16.0
+    },
+    "Strutting": {
+      "count": 495,
+      "success_rate": 1.0,
+      "post_switch_acc_mean": 0.9175084175084175,
+      "post_switch_acc_median": 0.9444444444444444,
+      "post_switch_acc_std": 0.06042809636258624,
+      "latency_mean_sec": 0.6626262626262627,
+      "latency_median_sec": 0.5333333333333333,
+      "latency_p90_sec": 1.0666666666666667,
+      "latency_mean_frames_30fps": 19.87878787878788,
+      "latency_median_frames_30fps": 16.0
+    },
+    "Superman": {
+      "count": 495,
+      "success_rate": 1.0,
+      "post_switch_acc_mean": 0.941189674523008,
+      "post_switch_acc_median": 0.9444444444444444,
+      "post_switch_acc_std": 0.03453691382986032,
+      "latency_mean_sec": 0.5489562289562289,
+      "latency_median_sec": 0.5333333333333333,
+      "latency_p90_sec": 0.8,
+      "latency_mean_frames_30fps": 16.468686868686866,
+      "latency_median_frames_30fps": 16.0
+    },
+    "Swat": {
+      "count": 495,
+      "success_rate": 1.0,
+      "post_switch_acc_mean": 0.9881032547699213,
+      "post_switch_acc_median": 1.0,
+      "post_switch_acc_std": 0.023331063181347523,
+      "latency_mean_sec": 0.32377104377104376,
+      "latency_median_sec": 0.26666666666666666,
+      "latency_p90_sec": 0.5333333333333333,
+      "latency_mean_frames_30fps": 9.713131313131314,
+      "latency_median_frames_30fps": 8.0
+    },
+    "Sweep": {
+      "count": 495,
+      "success_rate": 1.0,
+      "post_switch_acc_mean": 0.8765432098765432,
+      "post_switch_acc_median": 0.8888888888888888,
+      "post_switch_acc_std": 0.07139758669367773,
+      "latency_mean_sec": 0.8587205387205386,
+      "latency_median_sec": 0.8,
+      "latency_p90_sec": 1.3333333333333333,
+      "latency_mean_frames_30fps": 25.761616161616157,
+      "latency_median_frames_30fps": 24.0
+    },
+    "Swimming": {
+      "count": 495,
+      "success_rate": 1.0,
+      "post_switch_acc_mean": 0.9281705948372615,
+      "post_switch_acc_median": 0.9444444444444444,
+      "post_switch_acc_std": 0.10700974954577938,
+      "latency_mean_sec": 0.5365656565656566,
+      "latency_median_sec": 0.26666666666666666,
+      "latency_p90_sec": 1.6,
+      "latency_mean_frames_30fps": 16.096969696969698,
+      "latency_median_frames_30fps": 8.0
+    },
+    "SwingArmsRound": {
+      "count": 495,
+      "success_rate": 1.0,
+      "post_switch_acc_mean": 0.947811447811448,
+      "post_switch_acc_median": 0.9444444444444444,
+      "post_switch_acc_std": 0.034071678493396686,
+      "latency_mean_sec": 0.5171717171717172,
+      "latency_median_sec": 0.5333333333333333,
+      "latency_p90_sec": 0.8,
+      "latency_mean_frames_30fps": 15.515151515151516,
+      "latency_median_frames_30fps": 16.0
+    },
+    "SwingShoulders": {
+      "count": 495,
+      "success_rate": 1.0,
+      "post_switch_acc_mean": 0.9333333333333333,
+      "post_switch_acc_median": 0.9444444444444444,
+      "post_switch_acc_std": 0.03878051276859084,
+      "latency_mean_sec": 0.5855892255892257,
+      "latency_median_sec": 0.5333333333333333,
+      "latency_p90_sec": 0.8,
+      "latency_mean_frames_30fps": 17.56767676767677,
+      "latency_median_frames_30fps": 16.0
+    },
+    "Teapot": {
+      "count": 495,
+      "success_rate": 1.0,
+      "post_switch_acc_mean": 0.9476992143658811,
+      "post_switch_acc_median": 0.9444444444444444,
+      "post_switch_acc_std": 0.0356036615242831,
+      "latency_mean_sec": 0.5177104377104377,
+      "latency_median_sec": 0.5333333333333333,
+      "latency_p90_sec": 0.8,
+      "latency_mean_frames_30fps": 15.53131313131313,
+      "latency_median_frames_30fps": 16.0
+    },
+    "Tiptoe": {
+      "count": 495,
+      "success_rate": 1.0,
+      "post_switch_acc_mean": 0.9527497194163861,
+      "post_switch_acc_median": 0.9444444444444444,
+      "post_switch_acc_std": 0.04962368511420068,
+      "latency_mean_sec": 0.49346801346801344,
+      "latency_median_sec": 0.5333333333333333,
+      "latency_p90_sec": 0.8,
+      "latency_mean_frames_30fps": 14.804040404040403,
+      "latency_median_frames_30fps": 16.0
+    },
+    "TogetherStep": {
+      "count": 495,
+      "success_rate": 0.8,
+      "post_switch_acc_mean": 0.7529741863075197,
+      "post_switch_acc_median": 0.9444444444444444,
+      "post_switch_acc_std": 0.3785323825527324,
+      "latency_mean_sec": 0.548148148148148,
+      "latency_median_sec": 0.5333333333333333,
+      "latency_p90_sec": 0.8,
+      "latency_mean_frames_30fps": 16.444444444444443,
+      "latency_median_frames_30fps": 16.0
+    },
+    "TwoFootJump": {
+      "count": 495,
+      "success_rate": 0.804040404040404,
+      "post_switch_acc_mean": 0.750280583613917,
+      "post_switch_acc_median": 0.9444444444444444,
+      "post_switch_acc_std": 0.3770090000170892,
+      "latency_mean_sec": 0.5654941373534338,
+      "latency_median_sec": 0.5333333333333333,
+      "latency_p90_sec": 0.8,
+      "latency_mean_frames_30fps": 16.964824120603012,
+      "latency_median_frames_30fps": 16.0
+    },
+    "WalkingStickLeft": {
+      "count": 495,
+      "success_rate": 1.0,
+      "post_switch_acc_mean": 0.9448933782267117,
+      "post_switch_acc_median": 0.9444444444444444,
+      "post_switch_acc_std": 0.04295829511154528,
+      "latency_mean_sec": 0.5311784511784511,
+      "latency_median_sec": 0.5333333333333333,
+      "latency_p90_sec": 0.8,
+      "latency_mean_frames_30fps": 15.935353535353533,
+      "latency_median_frames_30fps": 16.0
+    },
+    "WalkingStickRight": {
+      "count": 495,
+      "success_rate": 1.0,
+      "post_switch_acc_mean": 0.9581369248035915,
+      "post_switch_acc_median": 0.9444444444444444,
+      "post_switch_acc_std": 0.03802809663594859,
+      "latency_mean_sec": 0.46760942760942753,
+      "latency_median_sec": 0.5333333333333333,
+      "latency_p90_sec": 0.5333333333333333,
+      "latency_mean_frames_30fps": 14.028282828282826,
+      "latency_median_frames_30fps": 16.0
+    },
+    "Waving": {
+      "count": 495,
+      "success_rate": 1.0,
+      "post_switch_acc_mean": 0.9471380471380472,
+      "post_switch_acc_median": 0.9444444444444444,
+      "post_switch_acc_std": 0.04287611415415921,
+      "latency_mean_sec": 0.5101683501683502,
+      "latency_median_sec": 0.5333333333333333,
+      "latency_p90_sec": 0.8,
+      "latency_mean_frames_30fps": 15.305050505050504,
+      "latency_median_frames_30fps": 16.0
+    },
+    "WhirlArms": {
+      "count": 495,
+      "success_rate": 1.0,
+      "post_switch_acc_mean": 0.9420875420875422,
+      "post_switch_acc_median": 0.9444444444444444,
+      "post_switch_acc_std": 0.05044440803710616,
+      "latency_mean_sec": 0.5435690235690236,
+      "latency_median_sec": 0.5333333333333333,
+      "latency_p90_sec": 0.8,
+      "latency_mean_frames_30fps": 16.307070707070707,
+      "latency_median_frames_30fps": 16.0
+    },
+    "WideLegs": {
+      "count": 495,
+      "success_rate": 1.0,
+      "post_switch_acc_mean": 0.9164983164983167,
+      "post_switch_acc_median": 0.9444444444444444,
+      "post_switch_acc_std": 0.06364972335847592,
+      "latency_mean_sec": 0.6674747474747474,
+      "latency_median_sec": 0.5333333333333333,
+      "latency_p90_sec": 1.0666666666666667,
+      "latency_mean_frames_30fps": 20.024242424242424,
+      "latency_median_frames_30fps": 16.0
+    },
+    "WiggleHips": {
+      "count": 495,
+      "success_rate": 1.0,
+      "post_switch_acc_mean": 0.9414141414141414,
+      "post_switch_acc_median": 0.9444444444444444,
+      "post_switch_acc_std": 0.051145213378409986,
+      "latency_mean_sec": 0.5478787878787877,
+      "latency_median_sec": 0.5333333333333333,
+      "latency_p90_sec": 0.8,
+      "latency_mean_frames_30fps": 16.436363636363634,
+      "latency_median_frames_30fps": 16.0
+    },
+    "WildArms": {
+      "count": 495,
+      "success_rate": 1.0,
+      "post_switch_acc_mean": 0.9519640852974187,
+      "post_switch_acc_median": 0.9444444444444444,
+      "post_switch_acc_std": 0.03330819414277375,
+      "latency_mean_sec": 0.4972390572390572,
+      "latency_median_sec": 0.5333333333333333,
+      "latency_p90_sec": 0.5333333333333333,
+      "latency_mean_frames_30fps": 14.917171717171716,
+      "latency_median_frames_30fps": 16.0
+    },
+    "WildLegs": {
+      "count": 495,
+      "success_rate": 0.9919191919191919,
+      "post_switch_acc_mean": 0.8133557800224468,
+      "post_switch_acc_median": 0.9444444444444444,
+      "post_switch_acc_std": 0.25589437256690484,
+      "latency_mean_sec": 0.773387644263408,
+      "latency_median_sec": 0.5333333333333333,
+      "latency_p90_sec": 1.8666666666666667,
+      "latency_mean_frames_30fps": 23.20162932790224,
+      "latency_median_frames_30fps": 16.0
+    },
+    "Zombie": {
+      "count": 495,
+      "success_rate": 1.0,
+      "post_switch_acc_mean": 0.9308641975308642,
+      "post_switch_acc_median": 0.9444444444444444,
+      "post_switch_acc_std": 0.043352338505677525,
+      "latency_mean_sec": 0.5985185185185184,
+      "latency_median_sec": 0.5333333333333333,
+      "latency_p90_sec": 0.8,
+      "latency_mean_frames_30fps": 17.955555555555552,
+      "latency_median_frames_30fps": 16.0
+    }
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "dataset_sha256": "62f9d5562a76fa716d38f8f5591969d5bd6fab664f85b3b3b45435c13aa62e84",
+  "segments": [
+    {
+      "style": "Neutral",
+      "filename": "Neutral/Neutral_FW.bvh",
+      "start": 829,
+      "reference_start": 679,
+      "reference_length": 150,
+      "source_sha256": "2f28800baa299547c42c257d1c926172542a1e69b46a3d3e6aa0aded0e9b40f6",
+      "source_start": 327,
+      "source_stop": 7445,
+      "source_frames": 7896,
+      "stored_frames": 3559,
+      "metrics": {
+        "source_saved_position_max_m": 6.869582160649355e-07,
+        "source_saved_rotation_max_abs": 3.206626402740831e-07,
+        "encoded_world_position_max_m": 6.051045602362137e-07,
+        "decoded_fk_position_max_m": 6.447335749726335e-07,
+        "native_trajectory_max_abs": 6.556510925292969e-07
+      }
+    },
+    {
+      "style": "Zombie",
+      "filename": "Zombie/Zombie_FW.bvh",
+      "start": 1081,
+      "reference_start": 931,
+      "reference_length": 150,
+      "source_sha256": "de7e80f07d879e7541aa75cc7eac2e3a6318d1b116bec9376ae309e024028d12",
+      "source_start": 413,
+      "source_stop": 10051,
+      "source_frames": 10377,
+      "stored_frames": 4819,
+      "metrics": {
+        "source_saved_position_max_m": 8.476970410754713e-07,
+        "source_saved_rotation_max_abs": 3.176628537437942e-07,
+        "encoded_world_position_max_m": 7.251218221426825e-07,
+        "decoded_fk_position_max_m": 9.830249609876773e-07,
+        "native_trajectory_max_abs": 1.7881393432617188e-07
+      }
+    }
+  ],
+  "fps": 30,
+  "past_frames": 10,
+  "horizon": 300,
+  "method": "Independent float64 source-axis FK; production quaternion/6D/world/FK paths; exact unaligned errors",
+  "caveat": "Uses existing hierarchy parser and SciPy Euler/Slerp convention; not an independent BVH reader."
+}
