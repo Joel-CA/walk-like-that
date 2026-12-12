@@ -1,0 +1,2444 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Walk Like That: Open-Source Reproduction of Walk Like This</title>
+  <style>
+    :root {
+      --bg: #ffffff;
+      --surface: #f8fafc;
+      --surface-alt: #f1f5f9;
+      --border: #e2e8f0;
+      --border-strong: #cbd5e1;
+      --text: #0f172a;
+      --text-muted: #475569;
+      --text-subtle: #64748b;
+      --accent: #2563eb;
+      --accent-soft: #eff6ff;
+      --emerald: #059669;
+      --emerald-soft: #ecfdf5;
+      --amber: #d97706;
+      --amber-soft: #fffbeb;
+      --rose: #e11d48;
+      --shadow-sm: 0 1px 2px rgba(15, 23, 42, 0.05);
+      --shadow-md: 0 8px 24px rgba(15, 23, 42, 0.06);
+      --radius: 12px;
+      --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      --mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace;
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: var(--sans);
+      color: var(--text);
+      background: var(--bg);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    code {
+      font-family: var(--mono);
+      font-size: 0.88em;
+      background: var(--surface-alt);
+      padding: 0.14em 0.38em;
+      border-radius: 5px;
+      color: #1e293b;
+    }
+
+    /* Sticky minimalist academic navbar */
+    nav.topbar {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: rgba(255, 255, 255, 0.92);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border);
+    }
+    .nav-inner {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 10px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+    .nav-brand {
+      font-weight: 700;
+      font-size: 0.96rem;
+      color: var(--text);
+      letter-spacing: -0.01em;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .nav-badge {
+      font-family: var(--mono);
+      font-size: 0.72rem;
+      font-weight: 600;
+      background: var(--accent-soft);
+      color: var(--accent);
+      border: 1px solid #bfdbfe;
+      padding: 2px 7px;
+      border-radius: 999px;
+    }
+    .nav-links {
+      display: flex;
+      gap: 18px;
+      flex-wrap: wrap;
+      font-size: 0.88rem;
+      font-weight: 500;
+    }
+    .nav-links a { color: var(--text-muted); }
+    .nav-links a:hover { color: var(--accent); text-decoration: none; }
+
+    .container {
+      max-width: 1060px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* Hero section */
+    header.hero {
+      padding: 52px 0 32px;
+      text-align: center;
+      border-bottom: 1px solid var(--border);
+      background: radial-gradient(circle at 50% 0%, #f8fafc 0%, #ffffff 70%);
+    }
+    .venue-tag {
+      display: inline-block;
+      font-size: 0.78rem;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      color: var(--text-muted);
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+      padding: 4px 12px;
+      border-radius: 999px;
+      margin-bottom: 16px;
+    }
+    h1.paper-title {
+      margin: 0 auto 12px;
+      max-width: 880px;
+      font-size: clamp(1.85rem, 3.5vw, 2.65rem);
+      line-height: 1.18;
+      font-weight: 800;
+      letter-spacing: -0.028em;
+      color: var(--text);
+    }
+    .paper-subtitle {
+      margin: 0 auto 18px;
+      max-width: 780px;
+      font-size: 1.05rem;
+      color: var(--text-muted);
+      font-weight: 400;
+    }
+    .authors {
+      font-size: 1.02rem;
+      margin-bottom: 6px;
+      font-weight: 600;
+    }
+    .affiliations {
+      font-size: 0.9rem;
+      color: var(--text-subtle);
+      margin-bottom: 24px;
+    }
+    .pill-row {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 28px;
+    }
+    .pill-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      padding: 9px 16px;
+      border-radius: 999px;
+      font-size: 0.9rem;
+      font-weight: 600;
+      background: #1e293b;
+      color: #ffffff;
+      border: 1px solid #1e293b;
+      box-shadow: var(--shadow-sm);
+      transition: transform 0.12s ease, background 0.12s ease;
+    }
+    .pill-btn:hover {
+      background: #0f172a;
+      text-decoration: none;
+      transform: translateY(-1px);
+    }
+    .pill-btn.secondary {
+      background: #ffffff;
+      color: var(--text);
+      border-color: var(--border-strong);
+    }
+    .pill-btn.secondary:hover {
+      background: var(--surface);
+      border-color: #94a3b8;
+    }
+    .pill-btn.accent {
+      background: var(--accent);
+      border-color: var(--accent);
+    }
+    .pill-btn.accent:hover { background: #1d4ed8; }
+
+    /* Spec strip */
+    .spec-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 12px;
+      max-width: 920px;
+      margin: 0 auto;
+    }
+    .spec-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 12px 14px;
+      text-align: center;
+    }
+    .spec-val {
+      font-family: var(--mono);
+      font-size: 1.15rem;
+      font-weight: 700;
+      color: var(--text);
+    }
+    .spec-lbl {
+      font-size: 0.78rem;
+      color: var(--text-subtle);
+      margin-top: 2px;
+    }
+
+    /* Sections */
+    section {
+      padding: 46px 0;
+      border-bottom: 1px solid var(--border);
+    }
+    section:last-of-type { border-bottom: none; }
+    h2.sec-title {
+      margin: 0 0 10px;
+      font-size: 1.55rem;
+      font-weight: 750;
+      letter-spacing: -0.02em;
+      color: var(--text);
+    }
+    h3.subsec-title {
+      margin: 28px 0 10px;
+      font-size: 1.15rem;
+      font-weight: 700;
+      color: var(--text);
+    }
+    .sec-lead {
+      margin: 0 0 22px;
+      color: var(--text-muted);
+      max-width: 840px;
+    }
+
+    /* Interactive 3D Viewport Card */
+    .panel {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow-md);
+      overflow: hidden;
+    }
+    .controls-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 14px 18px;
+      background: #ffffff;
+      border-bottom: 1px solid var(--border);
+    }
+    .btn-group {
+      display: inline-flex;
+      flex-wrap: wrap;
+      background: var(--surface-alt);
+      padding: 3px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      gap: 3px;
+    }
+    .tab-btn {
+      border: none;
+      background: transparent;
+      color: var(--text-muted);
+      font-family: var(--sans);
+      font-size: 0.85rem;
+      font-weight: 600;
+      padding: 6px 12px;
+      border-radius: 6px;
+      cursor: pointer;
+      transition: all 0.12s ease;
+    }
+    .tab-btn.active {
+      background: #ffffff;
+      color: var(--text);
+      box-shadow: var(--shadow-sm);
+    }
+    .tab-btn:hover:not(.active) { color: var(--text); }
+
+    .sub-controls {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      padding: 11px 18px;
+      background: var(--surface);
+      border-bottom: 1px solid var(--border);
+      font-size: 0.86rem;
+    }
+    .sub-controls-left {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 16px;
+    }
+    .control-label {
+      font-weight: 600;
+      color: var(--text-muted);
+      font-size: 0.8rem;
+      text-transform: uppercase;
+      letter-spacing: 0.03em;
+    }
+    .slider-wrap {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex: 1;
+      min-width: 220px;
+      max-width: 420px;
+    }
+    input[type="range"] {
+      accent-color: var(--accent);
+      cursor: pointer;
+      flex: 1;
+    }
+    .weight-pill {
+      font-family: var(--mono);
+      font-size: 0.8rem;
+      font-weight: 700;
+      background: var(--accent-soft);
+      color: var(--accent);
+      border: 1px solid #bfdbfe;
+      padding: 2px 8px;
+      border-radius: 6px;
+      text-align: center;
+    }
+    .loop-pill {
+      font-family: var(--mono);
+      font-size: 0.78rem;
+      font-weight: 600;
+      background: #ffffff;
+      color: var(--text-muted);
+      border: 1px solid var(--border-strong);
+      padding: 2px 8px;
+      border-radius: 999px;
+    }
+
+    .canvas-stage {
+      position: relative;
+      background: linear-gradient(180deg, #fafcff 0%, #f1f5f9 100%);
+      height: 410px;
+      width: 100%;
+      cursor: grab;
+      user-select: none;
+    }
+    .canvas-stage.compact { height: 350px; }
+    .canvas-stage:active { cursor: grabbing; }
+    canvas.skel-canvas {
+      width: 100%;
+      height: 100%;
+      display: block;
+    }
+    .stage-overlay-top {
+      position: absolute;
+      top: 12px;
+      left: 14px;
+      right: 14px;
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      pointer-events: none;
+      gap: 12px;
+    }
+    .stage-legend {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      background: rgba(255, 255, 255, 0.92);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 6px 10px;
+      font-size: 0.78rem;
+      color: var(--text-muted);
+      backdrop-filter: blur(4px);
+    }
+    .legend-dot {
+      display: inline-block;
+      width: 9px;
+      height: 9px;
+      border-radius: 50%;
+      margin-right: 4px;
+      vertical-align: middle;
+    }
+    .stage-hint {
+      background: rgba(255, 255, 255, 0.92);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 5px 10px;
+      font-size: 0.76rem;
+      color: var(--text-subtle);
+      font-family: var(--mono);
+    }
+
+    .playback-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      padding: 12px 18px;
+      background: #ffffff;
+      border-top: 1px solid var(--border);
+    }
+    .play-controls {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex: 1;
+      min-width: 260px;
+    }
+    .icon-btn {
+      border: 1px solid var(--border-strong);
+      background: #ffffff;
+      color: var(--text);
+      font-size: 0.83rem;
+      font-weight: 600;
+      padding: 6px 11px;
+      border-radius: 7px;
+      cursor: pointer;
+    }
+    .icon-btn:hover { background: var(--surface-alt); }
+    .icon-btn.primary {
+      background: var(--accent);
+      color: #ffffff;
+      border-color: var(--accent);
+    }
+    .icon-btn.primary:hover { background: #1d4ed8; }
+    .telemetry-strip {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+      font-family: var(--mono);
+      font-size: 0.8rem;
+      color: var(--text-muted);
+    }
+    .telemetry-strip strong { color: var(--text); }
+
+    /* Media Gallery */
+    .gallery-frame {
+      background: #ffffff;
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 16px;
+      box-shadow: var(--shadow-sm);
+      text-align: center;
+    }
+    .gallery-frame img {
+      max-width: 100%;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      display: block;
+      margin: 0 auto 12px;
+    }
+    .caption {
+      font-size: 0.9rem;
+      color: var(--text-muted);
+      text-align: left;
+      max-width: 920px;
+      margin: 0 auto;
+    }
+
+    /* Architecture cards */
+    .arch-wrap {
+      background: #ffffff;
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 18px;
+      box-shadow: var(--shadow-sm);
+    }
+    .arch-wrap img {
+      width: 100%;
+      height: auto;
+      display: block;
+      border-radius: 8px;
+      margin-bottom: 16px;
+    }
+    .cards-3 {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 14px;
+      margin-top: 16px;
+    }
+    .info-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 16px;
+      cursor: pointer;
+      transition: border-color 0.15s ease, box-shadow 0.15s ease;
+    }
+    .info-card.active, .info-card:hover {
+      border-color: var(--accent);
+      background: #ffffff;
+      box-shadow: var(--shadow-sm);
+    }
+    .info-card h3 {
+      margin: 0 0 6px;
+      font-size: 1rem;
+      color: var(--text);
+    }
+    .info-card p {
+      margin: 0;
+      font-size: 0.87rem;
+      color: var(--text-muted);
+    }
+    .arch-detail {
+      margin-top: 14px;
+      padding: 14px 16px;
+      background: var(--accent-soft);
+      border: 1px solid #bfdbfe;
+      border-radius: 8px;
+      font-size: 0.9rem;
+      color: #1e3a8a;
+    }
+
+    /* Limitations & Interactive Diagnostic Chart */
+    .two-col {
+      display: grid;
+      grid-template-columns: 1.2fr 1fr;
+      gap: 22px;
+      align-items: start;
+      margin-top: 24px;
+    }
+    .chart-box {
+      background: #ffffff;
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 16px;
+      box-shadow: var(--shadow-sm);
+    }
+    .chart-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 8px;
+    }
+    .chart-header h3 {
+      margin: 0;
+      font-size: 1rem;
+    }
+    svg#blendChart {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+    .chart-readout {
+      margin-top: 8px;
+      font-family: var(--mono);
+      font-size: 0.8rem;
+      color: var(--text-muted);
+      background: var(--surface);
+      padding: 8px 10px;
+      border-radius: 6px;
+      border: 1px solid var(--border);
+    }
+
+    .finding-list {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+    .finding-item {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--amber);
+      border-radius: 8px;
+      padding: 12px 14px;
+    }
+    .finding-item.info { border-left-color: var(--accent); }
+    .finding-item h4 {
+      margin: 0 0 4px;
+      font-size: 0.94rem;
+    }
+    .finding-item p {
+      margin: 0;
+      font-size: 0.86rem;
+      color: var(--text-muted);
+    }
+
+    table.clean {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 22px;
+      font-size: 0.87rem;
+      background: #ffffff;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      overflow: hidden;
+    }
+    table.clean th, table.clean td {
+      padding: 9px 12px;
+      border-bottom: 1px solid var(--border);
+      text-align: left;
+    }
+    table.clean th {
+      background: var(--surface);
+      font-weight: 600;
+      color: var(--text-muted);
+    }
+    table.clean tr:last-child td { border-bottom: none; }
+
+    /* Code & BibTeX */
+    .code-panel {
+      background: #0f172a;
+      color: #e2e8f0;
+      border-radius: 10px;
+      overflow: hidden;
+      margin-top: 12px;
+      box-shadow: var(--shadow-sm);
+    }
+    .code-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 8px 14px;
+      background: #1e293b;
+      font-family: var(--mono);
+      font-size: 0.78rem;
+      color: #94a3b8;
+    }
+    .copy-btn {
+      background: #334155;
+      color: #f8fafc;
+      border: none;
+      padding: 4px 10px;
+      border-radius: 5px;
+      font-size: 0.76rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .copy-btn:hover { background: #475569; }
+    pre {
+      margin: 0;
+      padding: 14px 16px;
+      overflow-x: auto;
+      font-family: var(--mono);
+      font-size: 0.84rem;
+      line-height: 1.5;
+    }
+
+    footer {
+      padding: 28px 0 42px;
+      text-align: center;
+      font-size: 0.85rem;
+      color: var(--text-subtle);
+      border-top: 1px solid var(--border);
+      background: var(--surface);
+    }
+
+    /* Video-to-Style Live Studio */
+    .studio-grid {
+      display: grid;
+      grid-template-columns: 1fr 1.15fr;
+      border-bottom: 1px solid var(--border);
+    }
+    .studio-col {
+      display: flex;
+      flex-direction: column;
+      min-width: 0;
+    }
+    .studio-col + .studio-col {
+      border-left: 1px solid var(--border);
+    }
+    .studio-pane-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+      padding: 11px 16px;
+      background: var(--surface);
+      border-bottom: 1px solid var(--border);
+    }
+    .studio-pane-title {
+      font-size: 0.88rem;
+      font-weight: 700;
+      color: var(--text);
+    }
+    .studio-reference-preview {
+      position: relative;
+    }
+    .studio-video-wrap {
+      background: #0f172a;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+    }
+    .studio-video-wrap.dragover::after {
+      content: "Drop .mp4 reference video";
+      position: absolute;
+      inset: 8px;
+      border: 2px dashed #60a5fa;
+      border-radius: 10px;
+      background: rgba(15, 23, 42, 0.82);
+      color: #eff6ff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 700;
+      font-size: 1rem;
+      pointer-events: none;
+    }
+    .studio-video-wrap video {
+      max-width: 100%;
+      max-height: 100%;
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+    }
+    .studio-upload-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+      padding: 10px 16px;
+      background: #ffffff;
+      border-top: 1px solid var(--border);
+    }
+    .upload-label {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: var(--accent);
+      color: #ffffff;
+      font-size: 0.82rem;
+      font-weight: 600;
+      padding: 6px 12px;
+      border-radius: 7px;
+      cursor: pointer;
+    }
+    .upload-label:hover { background: #1d4ed8; }
+    .trim-box {
+      padding: 10px 16px 12px;
+      background: var(--surface);
+      border-top: 1px solid var(--border);
+      font-size: 0.8rem;
+      color: var(--text-muted);
+    }
+    .trim-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+      margin-top: 6px;
+    }
+    .trim-row label {
+      display: flex;
+      flex-direction: column;
+      gap: 3px;
+      font-weight: 500;
+    }
+    .studio-steer-bar {
+      padding: 14px 18px;
+      background: var(--surface);
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+    .steer-top {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+    }
+    .steer-sliders {
+      display: grid;
+      grid-template-columns: repeat(5, minmax(0, 1fr));
+      gap: 12px;
+    }
+    .slider-card {
+      background: #ffffff;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 7px 10px;
+      font-size: 0.76rem;
+      color: var(--text-muted);
+    }
+    .slider-card-head {
+      display: flex;
+      justify-content: space-between;
+      font-weight: 600;
+      margin-bottom: 4px;
+    }
+    .slider-card-head code { font-size: 0.75rem; color: var(--accent); background: none; padding: 0; }
+    .slider-card input[type="range"] { width: 100%; margin: 0; }
+    .studio-actions {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding-top: 4px;
+    }
+    .status-banner {
+      font-size: 0.82rem;
+      padding: 7px 12px;
+      border-radius: 7px;
+      background: #ffffff;
+      border: 1px solid var(--border);
+      color: var(--text-muted);
+      flex: 1;
+      min-width: 240px;
+    }
+    .status-banner.busy { background: #eff6ff; border-color: #93c5fd; color: #1e40af; }
+    .status-banner.ok { background: #ecfdf5; border-color: #6ee7b7; color: #065f46; }
+    .status-banner.err { background: #fef2f2; border-color: #fca5a5; color: #991b1b; }
+    @media (max-width: 860px) {
+      .spec-grid, .cards-3, .two-col, .studio-grid { grid-template-columns: 1fr; }
+      .studio-col + .studio-col { border-left: none; border-top: 1px solid var(--border); }
+      .steer-sliders { grid-template-columns: repeat(2, 1fr); }
+      .nav-links { display: none; }
+      .canvas-stage { height: 340px; }
+    }
+    #studioGuide { position:fixed; inset:auto 0 1rem; margin:0 auto; width:min(26rem,90vw); box-sizing:border-box; padding:1.2rem; border:1px solid var(--border); border-radius:12px; color:var(--text); box-shadow:0 4px 24px #0003; }
+    #studioGuide::backdrop { background:#14253633; }
+    #studioGuide h3, #studioGuide p { margin:0.4rem 0 0.75rem; }
+    #studio .guide-target { outline:3px solid var(--accent); outline-offset:3px; }
+    #studio [hidden] { display:none !important; }
+  </style>
+</head>
+<body>
+
+<nav class="topbar">
+  <div class="nav-inner">
+    <a class="nav-brand" href="#top" aria-label="Walk Like That, back to top">
+      Walk Like That <span class="nav-badge">v0.1.0-preliminary</span>
+    </a>
+    <div class="nav-links">
+      <a href="#explorer">3D Rollouts</a>
+      <a href="#studio">Live .mp4 Studio</a>
+      <a href="#previews">Comparisons</a>
+      <a href="#architecture">Architecture</a>
+      <a href="#limitations">Limitations &amp; SLERP</a>
+      <a href="#quickstart">Quickstart</a>
+      <a href="#bibtex">BibTeX</a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="container">
+    <div class="venue-tag">Preliminary Open-Source Release &amp; Diagnostic Suite</div>
+    <h1 class="paper-title">Walk Like That: Open-Source Reproduction of <a href="https://la.disneyresearch.com/publication/walk-like-this-stylized-locomotion-for-physics-based-characters-through-example-driven-diffusion/">Walk Like This</a></h1>
+    <p class="paper-subtitle">
+      A stylized locomotion framework for physics-based characters through example-driven diffusion &mdash; PyTorch implementation, interactive 3D rollout explorer, and joint 100STYLE + AMASS checkpoint (<code>epoch_0100.pt</code>).
+    </p>
+    <div class="authors">
+      Joel Castro Hernandez &middot; <code>joel.e.castro@usc.edu</code>
+    </div>
+    <div class="affiliations">
+      Open-Source Reproduction of Aurand et al. (CoRL 2026) &middot; Apache-2.0 License
+    </div>
+
+    <div class="pill-row">
+      <a class="pill-btn" href="https://github.com/Joel-CA/walk-like-that" target="_blank" rel="noopener">
+        GitHub Repository
+      </a>
+      <a class="pill-btn accent" href="https://github.com/Joel-CA/walk-like-that/releases/tag/v0.1.0-preliminary" target="_blank" rel="noopener">
+        Model Weights (epoch_0100.pt &middot; 78 MB)
+      </a>
+      <a class="pill-btn secondary" href="https://github.com/Joel-CA/walk-like-that/blob/main/LIMITATIONS.md" target="_blank" rel="noopener">
+        Limitations &amp; Future Work
+      </a>
+      <a class="pill-btn secondary" href="https://github.com/Joel-CA/walk-like-that/blob/main/docs/REPRODUCTION.md" target="_blank" rel="noopener">
+        Reproduction Log
+      </a>
+    </div>
+
+    <div class="spec-grid">
+      <div class="spec-card">
+        <div class="spec-val">1,875,400</div>
+        <div class="spec-lbl">Optimizer Updates (100 Epochs)</div>
+      </div>
+      <div class="spec-card">
+        <div class="spec-val">610 + 10,635</div>
+        <div class="spec-lbl">100STYLE + AMASS Clips (50/50)</div>
+      </div>
+      <div class="spec-card">
+        <div class="spec-val">23 Joints / 348D</div>
+        <div class="spec-lbl">Eq. 6 Motion State @ 30 FPS</div>
+      </div>
+      <div class="spec-card">
+        <div class="spec-val">8 DDPM Steps</div>
+        <div class="spec-lbl">4-Layer Transformer (d=256)</div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main class="container">
+
+  <!-- 1. Pretrained Style Library Explorer (Non-blended only + Auto-advance after 2 playthroughs) -->
+  <section id="explorer">
+    <h2 class="sec-title">Interactive 3D Kinematic Rollouts</h2>
+    <p class="sec-lead">
+      Inspect real 3D world-space non-blended rollouts from our published <code>epoch_0100.pt</code> checkpoint at 0.8 m/s forward command alongside ground-truth reference clips. Each clip plays twice before automatically advancing to the next style.
+    </p>
+
+    <div class="panel">
+      <div class="controls-bar">
+        <div class="btn-group" role="tablist">
+          <button class="tab-btn active" data-split="seen">Seen Styles (100STYLE)</button>
+          <button class="tab-btn" data-split="unseen">Unseen References (HumanEva)</button>
+        </div>
+        <div id="heroStyleButtons" class="btn-group"></div>
+      </div>
+
+      <div class="sub-controls">
+        <div class="sub-controls-left">
+          <label style="display:inline-flex;align-items:center;gap:6px;cursor:pointer;font-weight:500;">
+            <input id="heroShowRef" type="checkbox" checked>
+            Side-by-side Reference Skeleton (emerald)
+          </label>
+          <label style="display:inline-flex;align-items:center;gap:6px;cursor:pointer;font-weight:500;">
+            <input id="heroAutoAdvance" type="checkbox" checked>
+            Auto-advance after 2 playthroughs
+          </label>
+        </div>
+        <div style="display:flex;align-items:center;gap:8px;">
+          <span id="heroClipLabel" style="font-size:0.82rem;color:var(--text-muted);font-weight:600;">Seen &middot; Aeroplane</span>
+          <span id="heroLoopPill" class="loop-pill">Loop 1 / 2</span>
+        </div>
+      </div>
+
+      <div class="canvas-stage" id="heroStage">
+        <canvas id="heroCanvas" class="skel-canvas"></canvas>
+        <div class="stage-overlay-top">
+          <div class="stage-legend">
+            <span><span class="legend-dot" style="background:#2563eb;"></span>Generated Torso</span>
+            <span><span class="legend-dot" style="background:#0284c7;"></span>Generated Left</span>
+            <span><span class="legend-dot" style="background:#ea580c;"></span>Generated Right</span>
+            <span id="heroRefLegend"><span class="legend-dot" style="background:#059669;"></span>Reference Clip</span>
+          </div>
+          <div class="stage-hint">Drag to orbit &middot; Scroll to zoom</div>
+        </div>
+      </div>
+
+      <div class="playback-bar">
+        <div class="play-controls">
+          <button id="heroPlayBtn" class="icon-btn primary">Pause</button>
+          <button id="heroSpeedBtn" class="icon-btn">1.0&times;</button>
+          <button id="heroResetCam" class="icon-btn">Reset Camera</button>
+          <input id="heroScrubber" type="range" min="0" max="119" step="1" value="0" style="flex:1;margin-left:6px;">
+        </div>
+        <div class="telemetry-strip">
+          <span>Frame <strong id="heroFrame">0</strong>/119 (<strong id="heroTime">0.00s</strong>)</span>
+          <span>Wrist Span <strong id="heroWrist">0.00 m</strong></span>
+          <span>Root Z <strong id="heroRootZ">0.00 m</strong></span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2. Interactive Video-to-Style Studio (.mp4 -> GVHMR -> epoch_0100.pt) -->
+  <section id="studio">
+    <h2 class="sec-title">Interactive Video-to-Style Studio (<code>.mp4</code> &rarr; Diffusion Model)</h2>
+    <p class="sec-lead">
+      Start with the trainer video at 1:49, choose another start time, or upload a clip up to 25 MB. Pick a 1–5 second style window, then steer an eight-second rollout. Live inference allows six runs per network per UTC day, subject to the studio’s 30-run daily cap.
+      <button id="studioGuideBtn" class="icon-btn">Studio guide</button>
+    </p>
+
+    <div class="panel">
+      <div class="studio-grid">
+        <!-- Left Pane: Reference .mp4 & Extracted GVHMR Pose -->
+        <div class="studio-col" id="studioDropZone">
+          <div class="studio-pane-head">
+            <span class="studio-pane-title">1. Reference Input &amp; Extracted Pose</span>
+            <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap;">
+              <label style="display:inline-flex;align-items:center;gap:5px;font-size:0.75rem;color:var(--text-muted);cursor:pointer;font-weight:500;">
+                <input id="studioAutoAlt" type="checkbox" checked>
+                Auto-switch
+              </label>
+              <div class="btn-group">
+                <button class="tab-btn active" data-refview="video">Source .mp4</button>
+                <button class="tab-btn" data-refview="pose">GVHMR 3D Pose</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="studio-reference-preview">
+            <div id="studioVideoBox" class="studio-video-wrap">
+              <video id="studioVideo" src="assets/trainer.mp4" controls autoplay muted playsinline></video>
+            </div>
+
+            <div id="studioRefStageWrap" style="visibility:hidden;">
+              <div class="canvas-stage compact" id="studioRefStage" style="height:330px;">
+                <canvas id="studioRefCanvas" class="skel-canvas"></canvas>
+                <div class="stage-overlay-top">
+                  <div class="stage-legend">
+                    <span><span class="legend-dot" style="background:#059669;"></span>Retargeted GVHMR Pose (23 joints)</span>
+                  </div>
+                  <div class="stage-hint">Drag to orbit &middot; Scroll to zoom</div>
+                </div>
+              </div>
+              <div class="playback-bar" style="padding:8px 14px;">
+                <div class="play-controls" style="min-width:200px;">
+                  <button id="studioRefPlayBtn" class="icon-btn primary">Pause</button>
+                  <button id="studioRefSpeedBtn" class="icon-btn">1.0&times;</button>
+                  <button id="studioRefResetCam" class="icon-btn">Reset</button>
+                  <input id="studioRefScrubber" type="range" min="0" max="119" step="1" value="0" style="flex:1;margin-left:4px;">
+                </div>
+                <div class="telemetry-strip" style="font-size:0.74rem;gap:10px;">
+                  <span><strong id="studioRefFrame">0</strong>/<span id="studioRefMaxFrame">119</span> (<strong id="studioRefTime">0.00s</strong>)</span>
+                  <span style="display:none;">Wrist <strong id="studioRefWrist">0.00 m</strong></span>
+                  <span style="display:none;">Z <strong id="studioRefRootZ">0.00 m</strong></span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="studio-upload-bar">
+            <label class="upload-label" for="studioFileInput">
+              Upload Your .mp4
+              <input id="studioFileInput" type="file" accept="video/mp4,video/quicktime,.mp4,.mov" hidden>
+            </label>
+            <button id="studioUseExampleBtn" class="icon-btn">Use example</button>
+            <span id="studioFileLabel" style="font-size:0.78rem;color:var(--text-subtle);font-family:var(--mono);overflow:hidden;text-overflow:ellipsis;white-space:nowrap;max-width:210px;">Trainer video · 0:10–1:53</span>
+          </div>
+
+          <div class="trim-box" id="studioTrimBox">
+            <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:6px;">
+              <strong>Trim Style Window (1&ndash;5s @ 30 FPS)</strong>
+              <span id="studioTrimReadout" style="font-family:var(--mono);color:var(--accent);font-weight:600;">109.00s &rarr; 113.00s (120 frames)</span>
+            </div>
+            <div class="trim-row">
+              <label>
+                Start in original video (s)
+                <input id="studioTrimStart" type="range" min="10" max="109" step="0.1" value="109">
+              </label>
+              <label>
+                Window Length (s)
+                <input id="studioTrimWindow" type="range" min="1.0" max="5.0" step="0.5" value="4.0">
+              </label>
+            </div>
+            <label style="display:inline-flex;align-items:center;gap:6px;margin-top:6px;cursor:pointer;">
+              <input id="studioStaticCam" type="checkbox">
+              Static camera (<code>--static_cam</code> &mdash; only check for tripod/fixed camera)
+            </label>
+          </div>
+        </div>
+
+        <!-- Right Pane: Generated Diffusion Rollout -->
+        <div class="studio-col">
+          <div class="studio-pane-head">
+            <span class="studio-pane-title">2. Generated Kinematic Rollout (<code>epoch_0100.pt</code>)</span>
+            <span id="studioSourcePill" class="loop-pill">Preloaded Default (Unseen) &middot; 8.0s</span>
+          </div>
+
+          <div class="canvas-stage" id="studioOutStage" style="height:410px;">
+            <canvas id="studioOutCanvas" class="skel-canvas"></canvas>
+            <div class="stage-overlay-top">
+              <div class="stage-legend">
+                <span><span class="legend-dot" style="background:#2563eb;"></span>Torso</span>
+                <span><span class="legend-dot" style="background:#0284c7;"></span>Left</span>
+                <span><span class="legend-dot" style="background:#ea580c;"></span>Right</span>
+              </div>
+              <div class="stage-hint">Drag to orbit &middot; Scroll to zoom</div>
+            </div>
+          </div>
+
+          <div class="playback-bar" style="margin-top:auto;">
+            <div class="play-controls">
+              <button id="studioOutPlayBtn" class="icon-btn primary">Pause</button>
+              <button id="studioOutSpeedBtn" class="icon-btn">1.0&times;</button>
+              <button id="studioOutResetCam" class="icon-btn">Reset Camera</button>
+              <input id="studioOutScrubber" type="range" min="0" max="239" step="1" value="0" style="flex:1;margin-left:6px;">
+            </div>
+            <div class="telemetry-strip">
+              <span>Frame <strong id="studioOutFrame">0</strong>/<span id="studioOutMaxFrame">239</span> (<strong id="studioOutTime">0.00s</strong>)</span>
+              <span>Wrist <strong id="studioOutWrist">0.00 m</strong></span>
+              <span>Root Z <strong id="studioOutRootZ">0.00 m</strong></span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Steering & Modal Inference Controls -->
+      <div class="studio-steer-bar">
+        <div class="steer-top">
+          <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;">
+            <span style="font-size:0.82rem;font-weight:700;color:var(--text);">Path Preset:</span>
+            <div class="btn-group" id="studioPresetGroup">
+              <button class="tab-btn active" data-preset="constant">Forward (0.8 m/s)</button>
+              <button class="tab-btn" data-preset="left_circle">Left Circle</button>
+              <button class="tab-btn" data-preset="right_circle">Right Circle</button>
+              <button class="tab-btn" data-preset="s_curve">S-Curve</button>
+              <button class="tab-btn" data-preset="strafe_left">Strafe</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="steer-sliders">
+          <div class="slider-card">
+            <div class="slider-card-head"><span>Forward <code>vx</code></span><span id="valVx">0.80 m/s</span></div>
+            <input id="ctrlVx" type="range" min="-0.8" max="1.6" step="0.1" value="0.8">
+          </div>
+          <div class="slider-card">
+            <div class="slider-card-head"><span>Lateral <code>vy</code></span><span id="valVy">0.00 m/s</span></div>
+            <input id="ctrlVy" type="range" min="-0.8" max="0.8" step="0.1" value="0.0">
+          </div>
+          <div class="slider-card">
+            <div class="slider-card-head"><span>Turn <code>yaw</code></span><span id="valYaw">0.00 rad/s</span></div>
+            <input id="ctrlYaw" type="range" min="-1.5" max="1.5" step="0.1" value="0.0">
+          </div>
+          <div class="slider-card">
+            <div class="slider-card-head"><span>Style CFG <code>w_s</code></span><span id="valStyleW">4.0</span></div>
+            <input id="ctrlStyleW" type="range" min="0.0" max="4.0" step="0.2" value="4.0">
+          </div>
+          <div class="slider-card">
+            <div class="slider-card-head"><span>History CFG <code>w_p</code></span><span id="valPastW">1.0</span></div>
+            <input id="ctrlPastW" type="range" min="-2.0" max="1.0" step="0.2" value="1.0">
+          </div>
+        </div>
+
+        <div class="studio-actions">
+          <div style="display:flex;gap:8px;flex-wrap:wrap;">
+            <button id="studioExtractBtn" class="icon-btn primary">Extract Pose &amp; Generate</button>
+            <button id="studioSteerBtn" class="icon-btn primary">Generate</button>
+          </div>
+          <div id="studioStatus" class="status-banner ok">
+            Example pose and rollout loaded. Change the path or guidance, then select Generate.
+          </div>
+        </div>
+
+        <dialog id="studioGuide" aria-labelledby="studioGuideTitle" aria-describedby="studioGuideText">
+          <small id="studioGuideStep"></small>
+          <h3 id="studioGuideTitle"></h3>
+          <p id="studioGuideText"></p>
+          <button id="studioGuideSkip" class="icon-btn">Skip guide</button>
+          <button id="studioGuideNext" class="icon-btn primary">Next</button>
+        </dialog>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2. Non-Blended Visual Comparisons (Seen & Unseen GIFs) -->
+  <section id="previews">
+    <h2 class="sec-title">Multi-Checkpoint Rollout Comparisons</h2>
+    <p class="sec-lead">
+      Comparison across training stages (Reference / 100STYLE-only Epoch 100 / Joint Epoch 34 / Joint Epoch 100, seconds 4&ndash;8 at 0.8 m/s forward command from a common Neutral history).
+    </p>
+
+    <div style="margin-bottom: 14px;">
+      <div class="btn-group">
+        <button class="tab-btn active" data-gif="seen">Seen Styles (100STYLE)</button>
+        <button class="tab-btn" data-gif="unseen">Unseen References (HumanEva)</button>
+      </div>
+    </div>
+
+    <div class="gallery-frame">
+      <img id="gifImg" src="assets/seen_common.gif" alt="Seen styles comparison">
+      <p id="gifCaption" class="caption"></p>
+    </div>
+  </section>
+
+  <!-- 3. Model Architecture -->
+  <section id="architecture">
+    <h2 class="sec-title">Architecture &amp; Training Data</h2>
+    <p class="sec-lead">
+      Two-stage transformer architecture reproducing the kinematic diffusion generator of Aurand et al., trained jointly on 100STYLE and AMASS for 100 epochs (1,875,400 updates) on an NVIDIA Tesla V100 GPU.
+    </p>
+
+    <div class="arch-wrap">
+      <img src="assets/architecture.png" alt="Walk Like That Kinematic Motion Diffusion Architecture">
+      <p class="caption">
+        <strong>Figure 1:</strong> Overview of the <strong>Walk Like That</strong> kinematic motion diffusion architecture (<code>StyleEncoder</code> + 8-step <code>MotionModel</code> denoiser, <code>d=256</code>, 4 Transformer layers, 4 heads, <code>FF=1024</code>, GELU, <code>J=23</code> articulated joints / <code>D=348</code> Eq. 6 features at 30 FPS). <strong>Published checkpoint (<code>epoch_0100.pt</code>):</strong> trained jointly with 50/50 balanced sampling across <strong>100STYLE</strong> (610 usable clips, stride 5, 300,053 windows) and <strong>AMASS</strong> (10,635 usable clips across CMU, BMLmovi, BMLrub, HDM05, KIT, and Transitions at stride 10, 316,088 windows; 818 development clips held out).
+      </p>
+
+      <div class="cards-3">
+        <div class="info-card active" data-arch="encoder">
+          <h3>1. Style Encoder</h3>
+          <p>Variable-length 30&ndash;150 frame reference &rarr; unit latent <code>z &isin; S^255</code> via learned register token and padding mask.</p>
+        </div>
+        <div class="info-card" data-arch="denoiser">
+          <h3>2. Diffusion Denoiser</h3>
+          <p>62-token transformer predicting clean <code>x&#770;_0</code> over 8 cosine DDPM steps with additive attention bias (<code>+2</code> style, <code>-1</code> past).</p>
+        </div>
+        <div class="info-card" data-arch="streaming">
+          <h3>3. Streaming &amp; Losses</h3>
+          <p>17-frame nominal stride (10-frame early command response), 3-frame overlap blend, and <code>camdm_adapted_v1</code> loss contract.</p>
+        </div>
+      </div>
+      <div id="archDetail" class="arch-detail"></div>
+    </div>
+  </section>
+
+  <!-- 4. Known Limitations & Future Work (Including Interactive Autoregressive SLERP Demo & Fixed Chart) -->
+  <section id="limitations">
+    <h2 class="sec-title">Known Limitations &amp; Future Work</h2>
+    <p class="sec-lead">
+      While single-style steering and streaming work reliably, systematic diagnostics on <code>epoch_0100.pt</code> uncovered sharp, switch-like latent interpolation transitions under <strong>autoregressive rollout</strong>, alongside unfinished ablations and full-scale physics tracking left for future work.
+    </p>
+
+    <h3 class="subsec-title">Interactive Autoregressive SLERP Interpolation Demo</h3>
+    <p class="sec-lead" style="margin-bottom: 14px;">
+      Trajectories below use <strong>autoregressive rollout</strong> (8 sequential diffusion calls at 17-frame cadence starting from a Neutral 10-frame history). Compare smooth blending on <code>Aeroplane &harr; FlickLegs</code> against the abrupt transition between 50% and 75% on <code>Aeroplane &harr; Dinosaur</code>.
+    </p>
+
+    <div class="panel">
+      <div class="controls-bar">
+        <div class="btn-group">
+          <button class="tab-btn active" data-slerp-pair="Aeroplane_FlickLegs">Aeroplane &harr; FlickLegs</button>
+          <button class="tab-btn" data-slerp-pair="Aeroplane_Dinosaur">Aeroplane &harr; Dinosaur</button>
+        </div>
+        <span class="weight-pill" style="min-width:auto;">Autoregressive Rollout (17f stride)</span>
+      </div>
+
+      <div class="sub-controls">
+        <div class="sub-controls-left" style="flex:1;">
+          <span class="control-label">SLERP Blend Weight (B)</span>
+          <div class="slider-wrap">
+            <span>0%</span>
+            <input id="slerpSlider" type="range" min="0" max="4" step="1" value="2">
+            <span>100%</span>
+            <span id="slerpWeightPill" class="weight-pill">50% B</span>
+          </div>
+        </div>
+        <span id="slerpNote" style="color:var(--text-subtle);font-size:0.84rem;"></span>
+      </div>
+
+      <div class="canvas-stage compact" id="slerpStage">
+        <canvas id="slerpCanvas" class="skel-canvas"></canvas>
+        <div class="stage-overlay-top">
+          <div class="stage-legend">
+            <span><span class="legend-dot" style="background:#2563eb;"></span>Torso / Head</span>
+            <span><span class="legend-dot" style="background:#0284c7;"></span>Left Limbs</span>
+            <span><span class="legend-dot" style="background:#ea580c;"></span>Right Limbs</span>
+          </div>
+          <div class="stage-hint">Drag to orbit &middot; Scroll to zoom</div>
+        </div>
+      </div>
+
+      <div class="playback-bar">
+        <div class="play-controls">
+          <button id="slerpPlayBtn" class="icon-btn primary">Pause</button>
+          <button id="slerpSpeedBtn" class="icon-btn">1.0&times;</button>
+          <button id="slerpResetCam" class="icon-btn">Reset Camera</button>
+          <input id="slerpScrubber" type="range" min="0" max="119" step="1" value="0" style="flex:1;margin-left:6px;">
+        </div>
+        <div class="telemetry-strip">
+          <span>Frame <strong id="slerpFrame">0</strong>/119 (<strong id="slerpTime">0.00s</strong>)</span>
+          <span>Wrist Span <strong id="slerpWrist">0.00 m</strong></span>
+          <span>Root Z <strong id="slerpRootZ">0.00 m</strong></span>
+        </div>
+      </div>
+    </div>
+
+    <div class="two-col">
+      <div class="chart-box">
+        <div class="chart-header">
+          <h3>Fixed-History vs. Autoregressive Blend Response</h3>
+          <div class="btn-group">
+            <button class="tab-btn active" data-clip="FW">FW</button>
+            <button class="tab-btn" data-clip="SW">SW</button>
+            <button class="tab-btn" data-clip="TR1">TR1</button>
+          </div>
+        </div>
+        <svg id="blendChart" viewBox="0 0 560 350" aria-label="Fixed-History vs Autoregressive Blend Response"></svg>
+        <div id="chartReadout" class="chart-readout">
+          Hover over points on the curves to inspect mean wrist spacing (m) across 3 noise seeds.
+        </div>
+      </div>
+
+      <div class="finding-list">
+        <div class="finding-item">
+          <h4>1. Autoregressive History Lock-In (~93 cm Shift)</h4>
+          <p>
+            Holding the style latent, command trajectory, and diffusion RNG fixed while swapping only the 10-frame past history shifts predicted wrist spacing by <strong>92.68&ndash;93.74 cm</strong> near the switching boundary (driven ~<code>-93 cm</code> by pose-history tokens vs. <code>&lt;0.05 cm</code> by motion differences).
+          </p>
+        </div>
+        <div class="finding-item">
+          <h4>2. Sharp Transitions &amp; Negative Ablations</h4>
+          <p>
+            On <code>Aeroplane/Dinosaur</code>, 10&ndash;90% rollout transition widths are only <strong>4.21&ndash;8.51 percentage points</strong>. Weakening pose-history attention bias (<code>-1 &rarr; -1.5, -2</code>) and doubling training history masking (<code>0.15 &rarr; 0.30</code>) failed predeclared smoothing and steering gates.
+          </p>
+        </div>
+        <div class="finding-item info">
+          <h4>3. Unfinished Sampling Ablation &amp; Physics RL</h4>
+          <p>
+            A 10,000-update equal-stride / proportional AMASS weighting screen (67.63% AMASS at stride 5) finished 7/8 cluster runs before freeze (1 transient CUDA failure) and remains unevaluated. Full-scale MuJoCo PPO tracking is also left for future work.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <h3 class="subsec-title">Autoregressive SLERP Hysteresis Sweeps (GIFs)</h3>
+    <div style="margin-bottom: 12px;">
+      <div class="btn-group">
+        <button class="tab-btn active" data-slerp-gif="dino">Aeroplane &rarr; Dinosaur (Abrupt + Hysteresis)</button>
+        <button class="tab-btn" data-slerp-gif="flick">Aeroplane &rarr; FlickLegs (Comparatively Smooth)</button>
+      </div>
+    </div>
+    <div class="gallery-frame">
+      <img id="slerpGifImg" src="assets/Aeroplane_Dinosaur.gif" alt="SLERP Sweep GIF">
+      <p id="slerpGifCaption" class="caption"></p>
+    </div>
+
+    <table class="clean">
+      <thead>
+        <tr>
+          <th>Model / Probe</th>
+          <th>100STYLE Dev MSE</th>
+          <th>AMASS Dev MSE</th>
+          <th>Key Observation</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>100STYLE-only Epoch 100</td>
+          <td><code>0.002606</code></td>
+          <td><code>0.022785</code></td>
+          <td>Strong 100STYLE fit; poor out-of-domain AMASS denoising</td>
+        </tr>
+        <tr>
+          <td>Joint Epoch 34</td>
+          <td><code>0.003176</code></td>
+          <td><code>0.004690</code></td>
+          <td>Rapid initial AMASS transfer improvement</td>
+        </tr>
+        <tr>
+          <td><strong>Joint Epoch 100 (Published)</strong></td>
+          <td><code>0.002942</code></td>
+          <td><code>0.004403</code></td>
+          <td><strong>&minus;80.7%</strong> AMASS MSE vs. 100STYLE-only; mixed novel visual transfer</td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+  <!-- 5. Quickstart & Downloads -->
+  <section id="quickstart">
+    <h2 class="sec-title">Quickstart &amp; Pretrained Weights</h2>
+    <p class="sec-lead">
+      Clone Walk Like That, create the Conda environment, and fetch the verified <code>epoch_0100.pt</code> checkpoint (SHA-256 <code>3aac342b...ab47</code>) from GitHub Releases.
+    </p>
+
+    <div class="btn-group">
+      <button class="tab-btn active" data-code="setup">1. Setup &amp; Weights</button>
+      <button class="tab-btn" data-code="demo">2. Interactive Viewer</button>
+      <button class="tab-btn" data-code="generate">3. Offline Generation</button>
+      <button class="tab-btn" data-code="train">4. Training &amp; Eval</button>
+    </div>
+
+    <div class="code-panel">
+      <div class="code-bar">
+        <span id="codeTitle">bash &mdash; setup &amp; verified checkpoint download</span>
+        <button class="copy-btn" data-copy="codeBlock">Copy</button>
+      </div>
+      <pre id="codeBlock"></pre>
+    </div>
+  </section>
+
+  <!-- 6. BibTeX -->
+  <section id="bibtex">
+    <h2 class="sec-title">Citation</h2>
+    <p class="sec-lead">
+      If you use Walk Like That in your research, please cite both the original paper (Aurand et al., CoRL 2026) and this open-source reproduction:
+    </p>
+
+    <div class="code-panel">
+      <div class="code-bar">
+        <span>bibtex</span>
+        <button class="copy-btn" data-copy="bibBlock">Copy</button>
+      </div>
+      <pre id="bibBlock">@inproceedings{aurand2026walklikethis,
+  title={Walk Like This: Stylized Locomotion for Physics-Based Characters through Example-Driven Diffusion},
+  author={Aurand, Joshua and others},
+  booktitle={Conference on Robot Learning (CoRL)},
+  year={2026}
+}
+
+@misc{castro2026walklikethat,
+  title={Walk Like That: Open-Source Reproduction of Walk Like This},
+  author={Castro Hernandez, Joel},
+  year={2026},
+  howpublished={\url{https://github.com/Joel-CA/walk-like-that}},
+  note={Release v0.1.0-preliminary}
+}</pre>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="container">
+    Walk Like That &mdash; Open-Source Reproduction of Walk Like This &middot;
+    <a href="https://github.com/Joel-CA/walk-like-that">GitHub</a> &middot;
+    <a href="https://github.com/Joel-CA/walk-like-that/blob/main/LIMITATIONS.md">Limitations</a> &middot;
+    <a href="https://github.com/Joel-CA/walk-like-that/blob/main/LICENSE">Apache-2.0 License</a>
+  </div>
+</footer>
+
+<script src="assets/motion_data.js"></script>
+<script src="assets/in_the_wild.js"></script>
+<script>
+(function () {
+  const DATA = window.WLT_MOTION_DATA;
+  const STUDIO_EXAMPLE = window.WLT_STUDIO_EXAMPLE;
+  if (!DATA) return;
+  const parents = DATA.parents;
+
+  function boneColor(j, isRef) {
+    if (isRef) return '#059669';
+    if ((j >= 7 && j <= 10) || (j >= 15 && j <= 18)) return '#ea580c';
+    if ((j >= 11 && j <= 14) || (j >= 19 && j <= 22)) return '#0284c7';
+    return '#1d4ed8';
+  }
+
+  function getJointPos(flat, frame, j) {
+    const base = (frame * DATA.joints + j) * 3;
+    return [flat[base] * 0.001, flat[base + 1] * 0.001, flat[base + 2] * 0.001];
+  }
+
+  // Reusable orbitable 3D skeleton canvas controller
+  function createSkeletonViewer(opts) {
+    const stage = document.getElementById(opts.stageId);
+    const canvas = document.getElementById(opts.canvasId);
+    const ctx = canvas.getContext('2d');
+    const playBtn = document.getElementById(opts.playBtnId);
+    const speedBtn = document.getElementById(opts.speedBtnId);
+    const resetBtn = document.getElementById(opts.resetBtnId);
+    const scrubber = document.getElementById(opts.scrubberId);
+    const elFrame = document.getElementById(opts.frameId);
+    const elTime = document.getElementById(opts.timeId);
+    const elWrist = document.getElementById(opts.wristId);
+    const elRootZ = document.getElementById(opts.rootZId);
+    const elFrameTotal = opts.frameTotalId ? document.getElementById(opts.frameTotalId) : null;
+
+    const vs = {
+      playing: true,
+      speed: 1.0,
+      frame: 0,
+      yaw: 0.72,
+      pitch: 0.34,
+      zoom: 1.0,
+      lastTime: performance.now(),
+      acc: 0,
+      totalFrames: DATA.frames,
+    };
+
+    function resize() {
+      const dpr = window.devicePixelRatio || 1;
+      const rect = stage.getBoundingClientRect();
+      canvas.width = Math.max(1, Math.floor(rect.width * dpr));
+      canvas.height = Math.max(1, Math.floor(rect.height * dpr));
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    }
+    window.addEventListener('resize', resize);
+    resize();
+
+    function project3D(pt, center, w, h) {
+      const dx = pt[0] - center[0];
+      const dy = pt[1] - center[1];
+      const dz = pt[2] - 0.85;
+      const cy = Math.cos(vs.yaw), sy = Math.sin(vs.yaw);
+      const cp = Math.cos(vs.pitch), sp = Math.sin(vs.pitch);
+      const x1 = cy * dx - sy * dy;
+      const y1 = sy * dx + cy * dy;
+      const y2 = cp * y1 - sp * dz;
+      const z2 = sp * y1 + cp * dz;
+      const depth = (4.6 / vs.zoom) + y2;
+      if (depth < 0.3) return null;
+      const scale = (Math.min(w, h) * 1.15) / depth;
+      return { x: w * 0.5 + x1 * scale, y: h * 0.52 - z2 * scale, depth, scale };
+    }
+
+    function drawGrid(center, w, h) {
+      ctx.lineWidth = 1;
+      const cx = Math.floor(center[0]), cy = Math.floor(center[1]);
+      for (let gx = cx - 3; gx <= cx + 4; gx += 0.5) {
+        const p1 = project3D([gx, cy - 3, 0], center, w, h);
+        const p2 = project3D([gx, cy + 4, 0], center, w, h);
+        if (p1 && p2) {
+          ctx.strokeStyle = Math.abs(gx - Math.round(gx)) < 0.01 ? '#cbd5e1' : '#e2e8f0';
+          ctx.beginPath(); ctx.moveTo(p1.x, p1.y); ctx.lineTo(p2.x, p2.y); ctx.stroke();
+        }
+      }
+      for (let gy = cy - 3; gy <= cy + 4; gy += 0.5) {
+        const p1 = project3D([cx - 3, gy, 0], center, w, h);
+        const p2 = project3D([cx + 4, gy, 0], center, w, h);
+        if (p1 && p2) {
+          ctx.strokeStyle = Math.abs(gy - Math.round(gy)) < 0.01 ? '#cbd5e1' : '#e2e8f0';
+          ctx.beginPath(); ctx.moveTo(p1.x, p1.y); ctx.lineTo(p2.x, p2.y); ctx.stroke();
+        }
+      }
+    }
+
+    function drawSkeleton(flat, frame, offsetXY, camCenter, w, h, isRef) {
+      const pts = [];
+      for (let j = 0; j < DATA.joints; j++) {
+        const p = getJointPos(flat, frame, j);
+        pts.push([p[0] + offsetXY[0], p[1] + offsetXY[1], p[2]]);
+      }
+      ctx.lineWidth = 1.6;
+      ctx.strokeStyle = isRef ? 'rgba(5, 150, 105, 0.35)' : 'rgba(37, 99, 235, 0.35)';
+      ctx.beginPath();
+      let started = false;
+      for (let f = 0; f <= frame; f += 2) {
+        const rp = getJointPos(flat, f, 0);
+        const pr = project3D([rp[0] + offsetXY[0], rp[1] + offsetXY[1], 0.01], camCenter, w, h);
+        if (pr) {
+          if (!started) { ctx.moveTo(pr.x, pr.y); started = true; }
+          else ctx.lineTo(pr.x, pr.y);
+        }
+      }
+      ctx.stroke();
+
+      const hip = pts[0];
+      const sh = project3D([hip[0], hip[1], 0.005], camCenter, w, h);
+      if (sh) {
+        ctx.fillStyle = 'rgba(15, 23, 42, 0.09)';
+        ctx.beginPath();
+        ctx.ellipse(sh.x, sh.y, Math.max(6, sh.scale * 0.19), Math.max(3, sh.scale * 0.08), 0, 0, Math.PI * 2);
+        ctx.fill();
+      }
+
+      const proj = pts.map(p => project3D(p, camCenter, w, h));
+      const bones = [];
+      for (let j = 1; j < DATA.joints; j++) {
+        const pIdx = parents[j];
+        if (!proj[j] || !proj[pIdx]) continue;
+        bones.push({ j, pIdx, a: proj[pIdx], b: proj[j], depth: (proj[j].depth + proj[pIdx].depth) * 0.5 });
+      }
+      bones.sort((u, v) => v.depth - u.depth);
+
+      for (const bone of bones) {
+        ctx.strokeStyle = boneColor(bone.j, isRef);
+        ctx.lineWidth = Math.max(2.0, Math.min(5.0, bone.a.scale * 0.018));
+        ctx.lineCap = 'round';
+        ctx.beginPath(); ctx.moveTo(bone.a.x, bone.a.y); ctx.lineTo(bone.b.x, bone.b.y); ctx.stroke();
+      }
+      for (let j = 0; j < DATA.joints; j++) {
+        const pr = proj[j];
+        if (!pr) continue;
+        ctx.fillStyle = isRef ? '#047857' : (j === 6 ? '#0f172a' : '#1e293b');
+        const r = j === 6 ? Math.max(3.5, pr.scale * 0.032) : Math.max(2.0, pr.scale * 0.015);
+        ctx.beginPath(); ctx.arc(pr.x, pr.y, r, 0, Math.PI * 2); ctx.fill();
+      }
+      return pts;
+    }
+
+    function renderFrame() {
+      const rect = stage.getBoundingClientRect();
+      const w = rect.width, h = rect.height;
+      if (w < 2 || h < 2) return;
+      ctx.clearRect(0, 0, w, h);
+      const { primary, secondary, primaryIsRef } = opts.getTrajectories();
+      if (!primary || primary.length < DATA.joints * 3) return;
+      const totalFrames = Math.max(1, Math.floor(primary.length / (DATA.joints * 3)));
+      vs.totalFrames = totalFrames;
+      if (parseInt(scrubber.max, 10) !== totalFrames - 1) scrubber.max = totalFrames - 1;
+      if (elFrameTotal) elFrameTotal.textContent = totalFrames - 1;
+      const f = Math.min(totalFrames - 1, Math.max(0, vs.frame));
+      const rootP = getJointPos(primary, f, 0);
+      let camCenter = [rootP[0], rootP[1], 0];
+      if (secondary) {
+        const secFrames = Math.max(1, Math.floor(secondary.length / (DATA.joints * 3)));
+        const rootS = getJointPos(secondary, Math.min(f, secFrames - 1), 0);
+        camCenter = [(rootP[0] + rootS[0]) * 0.5, (rootP[1] + rootS[1]) * 0.5, 0];
+      }
+      drawGrid(camCenter, w, h);
+      let pts;
+      if (secondary) {
+        const secFrames = Math.max(1, Math.floor(secondary.length / (DATA.joints * 3)));
+        drawSkeleton(secondary, Math.min(f, secFrames - 1), [0, -0.65], camCenter, w, h, true);
+        pts = drawSkeleton(primary, f, [0, 0.65], camCenter, w, h, !!primaryIsRef);
+      } else {
+        pts = drawSkeleton(primary, f, [0, 0], camCenter, w, h, !!primaryIsRef);
+      }
+      const rw = pts[10], lw = pts[14];
+      const wristDist = Math.hypot(rw[0] - lw[0], rw[1] - lw[1], rw[2] - lw[2]);
+      elFrame.textContent = f;
+      elTime.textContent = (f / DATA.fps).toFixed(2) + 's';
+      elWrist.textContent = wristDist.toFixed(2) + ' m';
+      elRootZ.textContent = rootP[2].toFixed(2) + ' m';
+      scrubber.value = f;
+    }
+
+    function tick(now) {
+      const dt = Math.min(0.1, (now - vs.lastTime) / 1000);
+      vs.lastTime = now;
+      if (vs.playing) {
+        vs.acc += dt * DATA.fps * vs.speed;
+        if (vs.acc >= 1) {
+          const step = Math.floor(vs.acc);
+          vs.acc -= step;
+          const totalFrames = Math.max(1, vs.totalFrames);
+          const next = vs.frame + step;
+          if (next >= totalFrames) {
+            vs.frame = next % totalFrames;
+            if (opts.onLoopEnd) opts.onLoopEnd();
+          } else {
+            vs.frame = next;
+          }
+        }
+      }
+      renderFrame();
+      requestAnimationFrame(tick);
+    }
+    requestAnimationFrame(tick);
+
+    let dragging = false, lx = 0, ly = 0;
+    stage.addEventListener('pointerdown', e => {
+      dragging = true; lx = e.clientX; ly = e.clientY;
+      stage.setPointerCapture(e.pointerId);
+    });
+    stage.addEventListener('pointermove', e => {
+      if (!dragging) return;
+      vs.yaw -= (e.clientX - lx) * 0.008;
+      vs.pitch = Math.max(-0.2, Math.min(1.25, vs.pitch + (e.clientY - ly) * 0.006));
+      lx = e.clientX; ly = e.clientY;
+    });
+    stage.addEventListener('pointerup', () => { dragging = false; });
+    stage.addEventListener('wheel', e => {
+      e.preventDefault();
+      vs.zoom = Math.max(0.55, Math.min(2.2, vs.zoom * (e.deltaY > 0 ? 0.92 : 1.08)));
+    }, { passive: false });
+
+    playBtn.onclick = () => {
+      vs.playing = !vs.playing;
+      playBtn.textContent = vs.playing ? 'Pause' : 'Play';
+    };
+    speedBtn.onclick = () => {
+      vs.speed = vs.speed === 1.0 ? 0.5 : 1.0;
+      speedBtn.textContent = vs.speed.toFixed(1) + '×';
+    };
+    resetBtn.onclick = () => { vs.yaw = 0.72; vs.pitch = 0.34; vs.zoom = 1.0; };
+    scrubber.oninput = e => {
+      vs.playing = false;
+      playBtn.textContent = 'Play';
+      vs.frame = parseInt(e.target.value, 10);
+    };
+
+    return {
+      resetFrame() { vs.frame = 0; vs.acc = 0; },
+      setPlaying(flag) {
+        vs.playing = !!flag;
+        vs.lastTime = performance.now();
+        vs.acc = 0;
+        playBtn.textContent = vs.playing ? 'Pause' : 'Play';
+      },
+      resize,
+    };
+  }
+
+  // --- 0. Main Hero: Interactive Video-to-Style Studio (.mp4 -> GVHMR -> epoch_0100.pt) ---
+  (function initStudio() {
+    if (!STUDIO_EXAMPLE) return;
+    const DEFAULT_API_URL = 'https://joelcast--studio-api.us-east.modal.run';
+    const MAX_MB = 25;
+    const trainerOffset = 10;
+    const trainerDuration = 103;
+    const defaultStart = 109;
+    const elVideo = document.getElementById('studioVideo');
+    const elVideoBox = document.getElementById('studioVideoBox');
+    const elRefStageWrap = document.getElementById('studioRefStageWrap');
+    const elAutoAlt = document.getElementById('studioAutoAlt');
+    const elFileInput = document.getElementById('studioFileInput');
+    const elUseExample = document.getElementById('studioUseExampleBtn');
+    const elFileLabel = document.getElementById('studioFileLabel');
+    const elTrimStart = document.getElementById('studioTrimStart');
+    const elTrimWindow = document.getElementById('studioTrimWindow');
+    const elTrimReadout = document.getElementById('studioTrimReadout');
+    const elStaticCam = document.getElementById('studioStaticCam');
+    const elSourcePill = document.getElementById('studioSourcePill');
+    const elStatus = document.getElementById('studioStatus');
+    const elExtractBtn = document.getElementById('studioExtractBtn');
+    const elSteerBtn = document.getElementById('studioSteerBtn');
+
+    const ctrlVx = document.getElementById('ctrlVx');
+    const ctrlVy = document.getElementById('ctrlVy');
+    const ctrlYaw = document.getElementById('ctrlYaw');
+    const ctrlStyleW = document.getElementById('ctrlStyleW');
+    const ctrlPastW = document.getElementById('ctrlPastW');
+
+    const studioState = {
+      preset: 'constant',
+      referenceId: STUDIO_EXAMPLE.reference_id,
+      refView: 'video',
+      customFile: null,
+      objectUrl: null,
+      duration: trainerDuration,
+      ref: STUDIO_EXAMPLE.ref,
+      gen: STUDIO_EXAMPLE.epoch100,
+      busy: false,
+    };
+
+    function setStatus(kind, msg) {
+      elStatus.className = 'status-banner ' + (kind || '');
+      elStatus.textContent = msg;
+    }
+
+    function mediaStart() {
+      return Number(elTrimStart.value) - (studioState.customFile ? 0 : trainerOffset);
+    }
+
+    function updateTrimBounds() {
+      const dur = Math.max(1.0, studioState.duration || trainerDuration);
+      const maxWin = Math.min(5.0, Math.floor(dur * 2) / 2);
+      elTrimWindow.min = '1.0';
+      elTrimWindow.max = String(Math.max(1.0, maxWin));
+      let win = parseFloat(elTrimWindow.value);
+      if (win > maxWin) {
+        win = maxWin;
+        elTrimWindow.value = String(win);
+      }
+      const offset = studioState.customFile ? 0 : trainerOffset;
+      elTrimStart.min = String(offset);
+      const maxStart = offset + Math.max(0, Math.floor((dur - win) * 10 + 1e-6) / 10);
+      elTrimStart.max = String(maxStart);
+      let st = parseFloat(elTrimStart.value);
+      if (st > maxStart) {
+        st = maxStart;
+        elTrimStart.value = String(st);
+      }
+      const end = Math.min(offset + dur, st + win);
+      const frames = Math.round((end - st) * 30);
+      elTrimReadout.textContent = `${st.toFixed(2)}s → ${end.toFixed(2)}s (${frames} frames @ 30fps)`;
+    }
+
+    function updateSliderLabels() {
+      document.getElementById('valVx').textContent = parseFloat(ctrlVx.value).toFixed(2) + ' m/s';
+      document.getElementById('valVy').textContent = parseFloat(ctrlVy.value).toFixed(2) + ' m/s';
+      document.getElementById('valYaw').textContent = parseFloat(ctrlYaw.value).toFixed(2) + ' rad/s';
+      document.getElementById('valStyleW').textContent = parseFloat(ctrlStyleW.value).toFixed(1);
+      document.getElementById('valPastW').textContent = parseFloat(ctrlPastW.value).toFixed(1);
+    }
+
+    const studioRefViewer = createSkeletonViewer({
+      stageId: 'studioRefStage',
+      canvasId: 'studioRefCanvas',
+      playBtnId: 'studioRefPlayBtn',
+      speedBtnId: 'studioRefSpeedBtn',
+      resetBtnId: 'studioRefResetCam',
+      scrubberId: 'studioRefScrubber',
+      frameId: 'studioRefFrame',
+      frameTotalId: 'studioRefMaxFrame',
+      timeId: 'studioRefTime',
+      wristId: 'studioRefWrist',
+      rootZId: 'studioRefRootZ',
+      getTrajectories() { return { primary: studioState.ref, secondary: null, primaryIsRef: true }; },
+      onLoopEnd() {
+        if (studioState.refView === 'pose' && elAutoAlt.checked) {
+          setRefView('video', { restart: true });
+        }
+      },
+    });
+    studioRefViewer.setPlaying(false);
+
+    const studioOutViewer = createSkeletonViewer({
+      stageId: 'studioOutStage',
+      canvasId: 'studioOutCanvas',
+      playBtnId: 'studioOutPlayBtn',
+      speedBtnId: 'studioOutSpeedBtn',
+      resetBtnId: 'studioOutResetCam',
+      scrubberId: 'studioOutScrubber',
+      frameId: 'studioOutFrame',
+      frameTotalId: 'studioOutMaxFrame',
+      timeId: 'studioOutTime',
+      wristId: 'studioOutWrist',
+      rootZId: 'studioOutRootZ',
+      getTrajectories() { return { primary: studioState.gen, secondary: null, primaryIsRef: false }; },
+    });
+
+    function setRefView(view, opts = {}) {
+      const showPose = view === 'pose';
+      studioState.refView = showPose ? 'pose' : 'video';
+      document.querySelectorAll('[data-refview]').forEach(b => {
+        b.classList.toggle('active', b.dataset.refview === studioState.refView);
+      });
+      elVideoBox.style.visibility = showPose ? 'hidden' : 'visible';
+      elRefStageWrap.style.visibility = showPose ? 'visible' : 'hidden';
+      if (showPose) {
+        elVideo.pause();
+        studioRefViewer.resize();
+        if (opts.restart) studioRefViewer.resetFrame();
+        studioRefViewer.setPlaying(true);
+      } else {
+        studioRefViewer.setPlaying(false);
+        if (opts.restart && elVideo.readyState >= 1) elVideo.currentTime = mediaStart();
+        elVideo.play().catch(() => {});
+      }
+    }
+
+    function enforceVideoWindow() {
+      if (studioState.refView !== 'video' || !elVideo.readyState || elVideo.seeking) return;
+      const start = mediaStart();
+      const end = Math.min(elVideo.duration, start + Number(elTrimWindow.value));
+      if (elVideo.currentTime < start) {
+        elVideo.currentTime = start;
+      } else if (elVideo.ended || elVideo.currentTime >= end) {
+        const playing = !elVideo.paused || elVideo.ended;
+        elVideo.currentTime = start;
+        if (playing && elAutoAlt.checked && studioState.referenceId) {
+          setRefView('pose', { restart: true });
+        } else if (playing) {
+          elVideo.play().catch(() => {});
+        }
+      }
+    }
+    for (const event of ['play', 'seeked', 'ended', 'timeupdate']) {
+      elVideo.addEventListener(event, enforceVideoWindow);
+    }
+    if (elVideo.requestVideoFrameCallback) {
+      function onVideoFrame() {
+        enforceVideoWindow();
+        elVideo.requestVideoFrameCallback(onVideoFrame);
+      }
+      elVideo.requestVideoFrameCallback(onVideoFrame);
+    }
+
+    function updateActions() {
+      const ready = Boolean(studioState.referenceId);
+      elExtractBtn.hidden = ready;
+      elSteerBtn.hidden = !ready;
+      document.querySelector('[data-refview="pose"]').disabled = !ready;
+      for (const control of [elExtractBtn, elSteerBtn, elFileInput, elUseExample,
+                             elTrimStart, elTrimWindow, elStaticCam]) {
+        control.disabled = studioState.busy;
+      }
+    }
+
+    function selectionChanged() {
+      const useExample = !studioState.customFile && Number(elTrimStart.value) === defaultStart &&
+        Number(elTrimWindow.value) === 4 && !elStaticCam.checked;
+      studioState.referenceId = useExample ? STUDIO_EXAMPLE.reference_id : '';
+      studioState.ref = useExample ? STUDIO_EXAMPLE.ref : null;
+      studioState.gen = useExample ? STUDIO_EXAMPLE.epoch100 : null;
+      studioRefViewer.resetFrame();
+      studioOutViewer.resetFrame();
+      elSourcePill.textContent = useExample ? 'Bundled rollout · 8.0s' : 'Waiting for pose extraction';
+      setStatus('ok', useExample ? 'Example pose ready. Select Generate to run with your settings.' :
+        'Choose your steering settings, then select Extract Pose & Generate.');
+      updateActions();
+      setRefView('video', { restart: true });
+    }
+
+    document.querySelectorAll('[data-refview]').forEach(btn => {
+      btn.onclick = () => setRefView(btn.dataset.refview, { restart: false });
+    });
+
+    function loadUserVideo(file) {
+      if (!file || studioState.busy) return;
+      if (file.size > MAX_MB * 1024 * 1024) {
+        setStatus('err', `File is ${(file.size / 1048576).toFixed(1)} MB (limit is ${MAX_MB} MB). Please upload a shorter or compressed .mp4.`);
+        return;
+      }
+      if (studioState.objectUrl) URL.revokeObjectURL(studioState.objectUrl);
+      studioState.objectUrl = URL.createObjectURL(file);
+      studioState.customFile = file;
+      studioState.referenceId = '';
+      elVideo.src = studioState.objectUrl;
+      elVideo.play().catch(() => {});
+      elFileLabel.textContent = `${file.name} (${(file.size / 1048576).toFixed(1)} MB)`;
+      elTrimStart.min = '0';
+      elTrimStart.value = '0';
+      elTrimWindow.max = '5';
+      elTrimWindow.value = '4';
+      selectionChanged();
+    }
+
+    elVideo.onloadedmetadata = () => {
+      if (Number.isFinite(elVideo.duration) && elVideo.duration > 0) {
+        studioState.duration = elVideo.duration;
+        updateTrimBounds();
+        enforceVideoWindow();
+      }
+    };
+    elTrimStart.oninput = elTrimWindow.oninput = () => {
+      updateTrimBounds();
+      selectionChanged();
+    };
+    elStaticCam.onchange = selectionChanged;
+
+    elFileInput.onchange = e => { if (e.target.files && e.target.files[0]) loadUserVideo(e.target.files[0]); };
+    ['dragenter', 'dragover'].forEach(ev => elVideoBox.addEventListener(ev, e => {
+      e.preventDefault(); elVideoBox.classList.add('dragover');
+    }));
+    ['dragleave', 'drop'].forEach(ev => elVideoBox.addEventListener(ev, e => {
+      e.preventDefault(); elVideoBox.classList.remove('dragover');
+      if (ev === 'drop' && e.dataTransfer.files && e.dataTransfer.files[0]) loadUserVideo(e.dataTransfer.files[0]);
+    }));
+
+    elUseExample.onclick = () => {
+      if (studioState.objectUrl) { URL.revokeObjectURL(studioState.objectUrl); studioState.objectUrl = null; }
+      studioState.customFile = null;
+      studioState.duration = trainerDuration;
+      elVideo.src = 'assets/trainer.mp4';
+      elFileInput.value = '';
+      elFileLabel.textContent = 'Trainer video · 0:10–1:53';
+      elTrimWindow.max = '5';
+      elTrimWindow.value = '4';
+      elStaticCam.checked = false;
+      updateTrimBounds();
+      elTrimStart.value = String(defaultStart);
+      updateTrimBounds();
+      selectionChanged();
+    };
+
+    const presetDefaults = {
+      constant: { vx: 0.8, vy: 0.0, yaw: 0.0 },
+      left_circle: { vx: 0.8, vy: 0.0, yaw: 0.55 },
+      right_circle: { vx: 0.8, vy: 0.0, yaw: -0.55 },
+      s_curve: { vx: 0.8, vy: 0.0, yaw: 0.0 },
+      strafe_left: { vx: 0.3, vy: 0.6, yaw: 0.0 },
+    };
+    document.querySelectorAll('#studioPresetGroup [data-preset]').forEach(btn => {
+      btn.onclick = () => {
+        document.querySelectorAll('#studioPresetGroup [data-preset]').forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        studioState.preset = btn.dataset.preset;
+        const d = presetDefaults[studioState.preset];
+        if (d) { ctrlVx.value = d.vx; ctrlVy.value = d.vy; ctrlYaw.value = d.yaw; updateSliderLabels(); }
+      };
+    });
+    [ctrlVx, ctrlVy, ctrlYaw, ctrlStyleW, ctrlPastW].forEach(el => {
+      el.oninput = () => {
+        if (el === ctrlVy || el === ctrlYaw) {
+          studioState.preset = 'constant';
+          document.querySelectorAll('#studioPresetGroup [data-preset]').forEach(b => b.classList.toggle('active', b.dataset.preset === 'constant'));
+        }
+        updateSliderLabels();
+      };
+    });
+
+    function applyInferenceResponse(data) {
+      studioState.referenceId = data.reference_id;
+      studioState.ref = data.ref;
+      studioState.gen = data.epoch100;
+      studioRefViewer.resetFrame();
+      studioOutViewer.resetFrame();
+      const ms = data.timing_ms || {};
+      const secs = ((ms.total_ms || 0) / 1000).toFixed(2);
+      const spec = data.command_spec || {};
+      const badge = data.cached ? `Modal GPU (Cached Ref) · ${secs}s` : `Modal GVHMR + epoch_0100 · ${secs}s`;
+      elSourcePill.textContent = badge;
+      setStatus('ok', `Generated ${data.gen_frames} frames with Style CFG ${spec.style_weight} and History CFG ${spec.past_weight}.`);
+    }
+
+    elExtractBtn.onclick = async () => {
+      if (studioState.busy) return;
+      studioState.busy = true;
+      updateActions();
+      try {
+        setStatus('busy', 'Extracting the selected pose and generating a rollout…');
+        let fileBlob = studioState.customFile;
+        let fileName = fileBlob ? fileBlob.name : 'trainer.mp4';
+        if (!fileBlob) {
+          const resp = await fetch('assets/trainer.mp4');
+          fileBlob = await resp.blob();
+        }
+        const fd = new FormData();
+        fd.append('video', fileBlob, fileName);
+        fd.append('start_seconds', String(mediaStart()));
+        fd.append('window_seconds', elTrimWindow.value);
+        fd.append('static_camera', elStaticCam.checked ? 'true' : 'false');
+        fd.append('preset', studioState.preset);
+        fd.append('vx', ctrlVx.value);
+        fd.append('vy', ctrlVy.value);
+        fd.append('yaw_rate', ctrlYaw.value);
+        fd.append('style_weight', ctrlStyleW.value);
+        fd.append('past_weight', ctrlPastW.value);
+        fd.append('seconds', '8.0');
+        const r = await fetch(`${DEFAULT_API_URL}/api/extract-and-rollout`, { method: 'POST', body: fd });
+        const body = await r.json().catch(() => ({}));
+        if (!r.ok) throw new Error(body.detail || `HTTP ${r.status}`);
+        applyInferenceResponse(body);
+      } catch (err) {
+        setStatus('err', `Inference failed: ${err.message}`);
+      } finally {
+        studioState.busy = false;
+        updateActions();
+      }
+    };
+
+    elSteerBtn.onclick = async () => {
+      if (studioState.busy || !studioState.referenceId) return;
+      if (studioState.referenceId === STUDIO_EXAMPLE.reference_id && studioState.preset === 'constant' &&
+          Number(ctrlVx.value) === 0.8 && Number(ctrlVy.value) === 0 && Number(ctrlYaw.value) === 0 &&
+          Number(ctrlStyleW.value) === 4 && Number(ctrlPastW.value) === 1) {
+        studioState.gen = STUDIO_EXAMPLE.epoch100;
+        studioOutViewer.resetFrame();
+        studioOutViewer.setPlaying(true);
+        elSourcePill.textContent = 'Bundled rollout · 8.0s';
+        setStatus('ok', 'Replaying the bundled rollout for these settings.');
+        return;
+      }
+      studioState.busy = true;
+      updateActions();
+      try {
+        setStatus('busy', 'Generating a rollout from the extracted pose…');
+        const r = await fetch(`${DEFAULT_API_URL}/api/steer`, {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({
+            reference_id: studioState.referenceId,
+            preset: studioState.preset,
+            vx: parseFloat(ctrlVx.value),
+            vy: parseFloat(ctrlVy.value),
+            yaw_rate: parseFloat(ctrlYaw.value),
+            style_weight: parseFloat(ctrlStyleW.value),
+            past_weight: parseFloat(ctrlPastW.value),
+            seconds: 8.0,
+          }),
+        });
+        const body = await r.json().catch(() => ({}));
+        if (!r.ok) throw new Error(body.detail || `HTTP ${r.status}`);
+        applyInferenceResponse(body);
+      } catch (err) {
+        setStatus('err', `Steering request failed: ${err.message}`);
+      } finally {
+        studioState.busy = false;
+        updateActions();
+      }
+    };
+
+    const guide = document.getElementById('studioGuide');
+    const guideButton = document.getElementById('studioGuideBtn');
+    const steps = [
+      ['.studio-upload-bar', 'Choose a style', 'Keep the default trainer video and start time, choose a different window, or upload your own video.'],
+      ['.steer-sliders', 'Set the motion', 'Keep the defaults or change the path, speed, and guidance. The example uses Style CFG 4.0 and History CFG 1.0.'],
+      ['.studio-actions', 'Generate a rollout', 'Select Generate to reuse the extracted pose. After changing the video, window, or camera setting, select Extract Pose & Generate.']
+    ];
+    let step;
+    let target;
+    function showStep(index) {
+      step = index;
+      target?.classList.remove('guide-target');
+      const [selector, title, description] = steps[index];
+      target = document.querySelector('#studio ' + selector);
+      target.classList.add('guide-target');
+      target.scrollIntoView({ block: 'center' });
+      document.getElementById('studioGuideStep').textContent = `Step ${index + 1} of ${steps.length}`;
+      document.getElementById('studioGuideTitle').textContent = title;
+      document.getElementById('studioGuideText').textContent = description;
+      document.getElementById('studioGuideNext').textContent = index === steps.length - 1 ? 'Done' : 'Next';
+      if (!guide.open) guide.showModal();
+    }
+    const uploadButton = document.querySelector('label[for="studioFileInput"]');
+    const navbar = document.querySelector('nav.topbar');
+
+    function startGuide() {
+      window.removeEventListener('scroll', checkUploadVisibility);
+      window.removeEventListener('resize', checkUploadVisibility);
+      uploadObserver.disconnect();
+      showStep(0);
+    }
+
+    function checkUploadVisibility() {
+      const rect = uploadButton.getBoundingClientRect();
+      const visibleTop = navbar.getBoundingClientRect().bottom;
+      const viewport = document.documentElement;
+      if (rect.top >= visibleTop && rect.bottom <= viewport.clientHeight &&
+          rect.left >= 0 && rect.right <= viewport.clientWidth) startGuide();
+    }
+
+    guideButton.onclick = startGuide;
+    document.getElementById('studioGuideNext').onclick = () => step + 1 < steps.length ? showStep(step + 1) : guide.close();
+    document.getElementById('studioGuideSkip').onclick = () => guide.close();
+    guide.onclose = () => target?.classList.remove('guide-target');
+    const uploadObserver = new IntersectionObserver(checkUploadVisibility, { threshold: 1 });
+    uploadObserver.observe(uploadButton);
+    window.addEventListener('scroll', checkUploadVisibility, { passive: true });
+    window.addEventListener('resize', checkUploadVisibility);
+    updateActions();
+    updateTrimBounds();
+    updateSliderLabels();
+  })();
+
+  // --- 1. Pretrained Style Explorer (Non-blended only, cycles all 6 clips after 2 loops each) ---
+  const heroPlaylist = [
+    { split: 'seen', style: 'Aeroplane' },
+    { split: 'seen', style: 'Dinosaur' },
+    { split: 'seen', style: 'Zombie' },
+    { split: 'unseen', style: 'Box' },
+    { split: 'unseen', style: 'Jog' },
+    { split: 'unseen', style: 'Gestures' },
+  ];
+  const heroState = {
+    idx: 0,
+    loopCount: 1,
+    showRef: true,
+    autoAdvance: true,
+  };
+
+  function refreshHeroUI() {
+    const cur = heroPlaylist[heroState.idx];
+    document.querySelectorAll('[data-split]').forEach(btn => {
+      btn.classList.toggle('active', btn.dataset.split === cur.split);
+    });
+    const wrap = document.getElementById('heroStyleButtons');
+    wrap.innerHTML = '';
+    const stylesInSplit = heroPlaylist.filter(item => item.split === cur.split);
+    for (const item of stylesInSplit) {
+      const b = document.createElement('button');
+      b.className = 'tab-btn' + (item.style === cur.style ? ' active' : '');
+      b.textContent = item.style;
+      b.onclick = () => {
+        heroState.idx = heroPlaylist.findIndex(x => x.split === cur.split && x.style === item.style);
+        heroState.loopCount = 1;
+        heroViewer.resetFrame();
+        refreshHeroUI();
+      };
+      wrap.appendChild(b);
+    }
+    const splitTitle = cur.split === 'seen' ? 'Seen (100STYLE)' : 'Unseen (HumanEva)';
+    document.getElementById('heroClipLabel').textContent = `${splitTitle} · ${cur.style}`;
+    document.getElementById('heroLoopPill').textContent = heroState.autoAdvance
+      ? `Loop ${heroState.loopCount} / 2`
+      : 'Looping current';
+    document.getElementById('heroRefLegend').style.display = heroState.showRef ? 'inline' : 'none';
+  }
+
+  const heroViewer = createSkeletonViewer({
+    stageId: 'heroStage',
+    canvasId: 'heroCanvas',
+    playBtnId: 'heroPlayBtn',
+    speedBtnId: 'heroSpeedBtn',
+    resetBtnId: 'heroResetCam',
+    scrubberId: 'heroScrubber',
+    frameId: 'heroFrame',
+    timeId: 'heroTime',
+    wristId: 'heroWrist',
+    rootZId: 'heroRootZ',
+    getTrajectories() {
+      const cur = heroPlaylist[heroState.idx];
+      const entry = DATA.clips[cur.split][cur.style];
+      return { primary: entry.generated, secondary: heroState.showRef ? entry.reference : null };
+    },
+    onLoopEnd() {
+      if (!heroState.autoAdvance) return;
+      if (heroState.loopCount < 2) {
+        heroState.loopCount += 1;
+      } else {
+        heroState.idx = (heroState.idx + 1) % heroPlaylist.length;
+        heroState.loopCount = 1;
+      }
+      refreshHeroUI();
+    },
+  });
+
+  document.querySelectorAll('[data-split]').forEach(btn => {
+    btn.onclick = () => {
+      const targetSplit = btn.dataset.split;
+      const nextIdx = heroPlaylist.findIndex(x => x.split === targetSplit);
+      if (nextIdx >= 0) {
+        heroState.idx = nextIdx;
+        heroState.loopCount = 1;
+        heroViewer.resetFrame();
+        refreshHeroUI();
+      }
+    };
+  });
+  document.getElementById('heroShowRef').onchange = e => {
+    heroState.showRef = e.target.checked;
+    refreshHeroUI();
+  };
+  document.getElementById('heroAutoAdvance').onchange = e => {
+    heroState.autoAdvance = e.target.checked;
+    heroState.loopCount = 1;
+    refreshHeroUI();
+  };
+  refreshHeroUI();
+
+  // --- 2. Non-blended GIF Gallery Switcher ---
+  const gifs = {
+    seen: {
+      src: 'assets/seen_common.gif',
+      cap: '<strong>Seen 100STYLE Clips (Aeroplane, Dinosaur, Zombie):</strong> Columns show Reference / 100STYLE-only Epoch 100 / Joint Epoch 34 / Joint Epoch 100 (seconds 4–8, 0.8 m/s forward command, common Neutral starting history).'
+    },
+    unseen: {
+      src: 'assets/unseen_common.gif',
+      cap: '<strong>Unseen HumanEva References (Box, Jog, Gestures):</strong> Columns show Reference / 100STYLE-only Epoch 100 / Joint Epoch 34 / Joint Epoch 100. HumanEva comes from a collection held out from joint training.'
+    },
+  };
+  function setGif(k) {
+    document.getElementById('gifImg').src = gifs[k].src;
+    document.getElementById('gifCaption').innerHTML = gifs[k].cap;
+  }
+  document.querySelectorAll('[data-gif]').forEach(btn => {
+    btn.onclick = () => {
+      document.querySelectorAll('[data-gif]').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      setGif(btn.dataset.gif);
+    };
+  });
+  setGif('seen');
+
+  // --- 3. Architecture Details ---
+  const archDetails = {
+    encoder: '<strong>StyleEncoder:</strong> Encodes a padded variable-length style clip (30–150 frames, 348 features/frame) through a linear projection (348&rarr;256), prepends a learned <code>[REG]</code> token with sinusoidal positional encoding, passes through a 4-layer Transformer (d=256, 4 heads, FF=1024, GELU, dropout 0.2), and L2-normalizes the register output onto the unit sphere <code>S^255</code>.',
+    denoiser: '<strong>MotionModel Denoiser:</strong> Concatenates 62 tokens (1 timestep embedding + 1 SLERP style token + 20 future target trajectory <code>[x,y,sin&psi;,cos&psi;]</code> + 10 past pose history + 10 past motion differences + 20 noisy future frames). During training, past &amp; diff streams are jointly zeroed with <code>p=0.15</code>; at inference, additive attention biases weight style <code>+2</code> and past/diff <code>-1</code>.',
+    streaming: '<strong>Causal Streaming &amp; Loss Contract:</strong> Normal autoregression generates 20 future frames every 17 displayed frames with 3-frame overlap blending (and triggers early at 10 frames on joystick velocity change). Trained with <code>camdm_adapted_v1</code> losses: <code>L_rec + L_vel + L_geom + L_consist (FK pos/rot) + L_foot</code> using Adam (1e-4).',
+  };
+  function setArch(k) { document.getElementById('archDetail').innerHTML = archDetails[k]; }
+  document.querySelectorAll('[data-arch]').forEach(card => {
+    card.onclick = () => {
+      document.querySelectorAll('[data-arch]').forEach(c => c.classList.remove('active'));
+      card.classList.add('active');
+      setArch(card.dataset.arch);
+    };
+  });
+  setArch('encoder');
+
+  // --- 4. Limitations: Interactive Autoregressive SLERP 3D Viewer ---
+  const slerpState = {
+    pair: 'Aeroplane_FlickLegs',
+    weightIdx: 2,
+  };
+  function refreshSlerpUI() {
+    const pct = Math.round(parseFloat(DATA.slerp_weights[slerpState.weightIdx]) * 100);
+    document.getElementById('slerpWeightPill').textContent = pct + '% B';
+    document.getElementById('slerpNote').textContent =
+      slerpState.pair === 'Aeroplane_FlickLegs'
+        ? 'Gradual intermediate posture around 50%.'
+        : 'Abrupt switch between 50% and 75% Dinosaur.';
+  }
+  createSkeletonViewer({
+    stageId: 'slerpStage',
+    canvasId: 'slerpCanvas',
+    playBtnId: 'slerpPlayBtn',
+    speedBtnId: 'slerpSpeedBtn',
+    resetBtnId: 'slerpResetCam',
+    scrubberId: 'slerpScrubber',
+    frameId: 'slerpFrame',
+    timeId: 'slerpTime',
+    wristId: 'slerpWrist',
+    rootZId: 'slerpRootZ',
+    getTrajectories() {
+      const w = DATA.slerp_weights[slerpState.weightIdx];
+      return { primary: DATA.slerp[slerpState.pair][w], secondary: null };
+    },
+  });
+  document.querySelectorAll('[data-slerp-pair]').forEach(btn => {
+    btn.onclick = () => {
+      document.querySelectorAll('[data-slerp-pair]').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      slerpState.pair = btn.dataset.slerpPair;
+      refreshSlerpUI();
+    };
+  });
+  document.getElementById('slerpSlider').oninput = e => {
+    slerpState.weightIdx = parseInt(e.target.value, 10);
+    refreshSlerpUI();
+  };
+  refreshSlerpUI();
+
+  // --- 5. Limitations: SLERP GIF Switcher ---
+  const slerpGifs = {
+    dino: {
+      src: 'assets/Aeroplane_Dinosaur.gif',
+      cap: '<strong>Aeroplane &rarr; Dinosaur (Autoregressive SLERP Rollout):</strong> Columns 0/25/50/75/100% Dinosaur. Row 1 resets to Neutral history; Rows 2–3 sweep continuously ascending/descending while retaining generated history, showing abrupt switching and hysteresis.'
+    },
+    flick: {
+      src: 'assets/Aeroplane_FlickLegs.gif',
+      cap: '<strong>Aeroplane &rarr; FlickLegs (Autoregressive SLERP Rollout):</strong> Columns 0/25/50/75/100% FlickLegs; rows compare independent Neutral starts against continuous ascending/descending sweeps.'
+    },
+  };
+  function setSlerpGif(k) {
+    document.getElementById('slerpGifImg').src = slerpGifs[k].src;
+    document.getElementById('slerpGifCaption').innerHTML = slerpGifs[k].cap;
+  }
+  document.querySelectorAll('[data-slerp-gif]').forEach(btn => {
+    btn.onclick = () => {
+      document.querySelectorAll('[data-slerp-gif]').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      setSlerpGif(btn.dataset.slerpGif);
+    };
+  });
+  setSlerpGif('dino');
+
+  // --- 6. Limitations: Fixed SVG Diagnostic Chart (Legend placed ABOVE plot grid) ---
+  let currentClip = 'FW';
+  function renderChart() {
+    const svg = document.getElementById('blendChart');
+    const c = DATA.curves[currentClip];
+    // Top margin T=54 reserves clean dedicated header space above y=1.45m so curves/dots never touch the legend.
+    const W = 560, H = 350, L = 58, R = 20, T = 54, B = 44;
+    const pw = W - L - R, ph = H - T - B;
+    const minY = 0.25, maxY = 1.45;
+    const sx = w => L + w * pw;
+    const sy = y => T + (1 - (y - minY) / (maxY - minY)) * ph;
+
+    let html = '';
+
+    // Dedicated Legend Bar above plot grid (y = 8..38)
+    html += `<rect x="${L}" y="8" width="${pw}" height="32" rx="7" fill="#f8fafc" stroke="#e2e8f0"/>`;
+    html += `<line x1="${L + 16}" y1="24" x2="${L + 40}" y2="24" stroke="#059669" stroke-width="2.6"/>`;
+    html += `<circle cx="${L + 28}" cy="24" r="3.5" fill="#059669"/>`;
+    html += `<text x="${L + 48}" y="28" font-size="11.5" font-weight="600" fill="#0f172a">Fixed-history full diffusion</text>`;
+    html += `<line x1="${L + 240}" y1="24" x2="${L + 264}" y2="24" stroke="#e11d48" stroke-width="2.6"/>`;
+    html += `<circle cx="${L + 252}" cy="24" r="4" fill="#e11d48"/>`;
+    html += `<text x="${L + 272}" y="28" font-size="11.5" font-weight="600" fill="#0f172a">Autoregressive rollout (1–4 s)</text>`;
+
+    // Grid lines
+    for (let y = 0.4; y <= 1.41; y += 0.2) {
+      const py = sy(y).toFixed(1);
+      html += `<line x1="${L}" y1="${py}" x2="${W - R}" y2="${py}" stroke="#e2e8f0" stroke-width="1"/>`;
+      html += `<text x="${L - 8}" y="${parseFloat(py) + 4}" text-anchor="end" font-size="11" fill="#64748b" font-family="monospace">${y.toFixed(1)}m</text>`;
+    }
+    for (let x = 0; x <= 1.01; x += 0.2) {
+      const px = sx(x).toFixed(1);
+      html += `<line x1="${px}" y1="${T}" x2="${px}" y2="${H - B}" stroke="#e2e8f0" stroke-width="1"/>`;
+      html += `<text x="${px}" y="${H - B + 18}" text-anchor="middle" font-size="11" fill="#64748b" font-family="monospace">${Math.round(x * 100)}%</text>`;
+    }
+    html += `<text x="${L + pw / 2}" y="${H - 8}" text-anchor="middle" font-size="12" fill="#334155" font-weight="600">Dinosaur SLERP Weight (%)</text>`;
+
+    // Seed bands
+    const topPts = c.fixed.map(p => `${sx(p[0]).toFixed(1)},${sy(p[3]).toFixed(1)}`);
+    const botPts = c.fixed.slice().reverse().map(p => `${sx(p[0]).toFixed(1)},${sy(p[2]).toFixed(1)}`);
+    html += `<polygon points="${topPts.concat(botPts).join(' ')}" fill="rgba(5, 150, 105, 0.14)"/>`;
+
+    const rTop = c.rollout.map(p => `${sx(p[0]).toFixed(1)},${sy(p[3]).toFixed(1)}`);
+    const rBot = c.rollout.slice().reverse().map(p => `${sx(p[0]).toFixed(1)},${sy(p[2]).toFixed(1)}`);
+    html += `<polygon points="${rTop.concat(rBot).join(' ')}" fill="rgba(225, 29, 72, 0.14)"/>`;
+
+    // Curves
+    const fixedPath = c.fixed.map((p, i) => `${i === 0 ? 'M' : 'L'}${sx(p[0]).toFixed(1)},${sy(p[1]).toFixed(1)}`).join(' ');
+    const rollPath = c.rollout.map((p, i) => `${i === 0 ? 'M' : 'L'}${sx(p[0]).toFixed(1)},${sy(p[1]).toFixed(1)}`).join(' ');
+    html += `<path d="${fixedPath}" fill="none" stroke="#059669" stroke-width="2.5"/>`;
+    html += `<path d="${rollPath}" fill="none" stroke="#e11d48" stroke-width="2.5"/>`;
+
+    // Interactive points
+    c.fixed.forEach((p, idx) => {
+      html += `<circle class="pt" data-series="Fixed-history" data-idx="${idx}" cx="${sx(p[0]).toFixed(1)}" cy="${sy(p[1]).toFixed(1)}" r="4" fill="#059669" stroke="white" stroke-width="1.2" style="cursor:pointer;"/>`;
+    });
+    c.rollout.forEach((p, idx) => {
+      html += `<circle class="pt" data-series="Autoregressive rollout" data-idx="${idx}" cx="${sx(p[0]).toFixed(1)}" cy="${sy(p[1]).toFixed(1)}" r="4.5" fill="#e11d48" stroke="white" stroke-width="1.2" style="cursor:pointer;"/>`;
+    });
+
+    svg.innerHTML = html;
+    svg.querySelectorAll('.pt').forEach(el => {
+      el.addEventListener('mouseenter', () => {
+        const series = el.dataset.series;
+        const arr = series === 'Fixed-history' ? c.fixed : c.rollout;
+        const p = arr[parseInt(el.dataset.idx, 10)];
+        document.getElementById('chartReadout').textContent =
+          `${currentClip} · ${series} @ ${Math.round(p[0] * 100)}% Dinosaur: mean ${p[1].toFixed(3)} m (seeds min ${p[2].toFixed(3)} – max ${p[3].toFixed(3)} m)`;
+      });
+    });
+  }
+  document.querySelectorAll('[data-clip]').forEach(btn => {
+    btn.onclick = () => {
+      document.querySelectorAll('[data-clip]').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      currentClip = btn.dataset.clip;
+      renderChart();
+    };
+  });
+  renderChart();
+
+  // --- 7. Quickstart Code Tabs & Copy Buttons ---
+  const codeSnippets = {
+    setup: {
+      title: 'bash — setup environment & download verified checkpoint (epoch_0100.pt)',
+      code: `git clone --recursive https://github.com/Joel-CA/walk-like-that.git
+cd walk-like-that
+conda env create -f environment.yaml
+conda activate walk-like-that
+
+# Download & SHA-256 verify epoch_0100.pt (78 MB) into checkpoints/epoch_0100.pt
+python scripts/download_checkpoint.py`
+    },
+    demo: {
+      title: 'bash — preprocess 100STYLE & launch interactive viewer',
+      code: `python scripts/download_100style.py --list
+python scripts/download_100style.py --file '<archive name>'
+walk-like-that preprocess --input-dir data/100STYLE --output-path data/100style.pkl
+
+# Launch interactive viewer (W/S/A/D/Q/E steer, [ / ] adjust SLERP blend)
+bash scripts/live_demo.sh --style Aeroplane --style-b Dinosaur --blend 0.5`
+    },
+    generate: {
+      title: 'bash — offline rollout generation & preview GIF',
+      code: `walk-like-that generate \\
+  --checkpoint checkpoints/epoch_0100.pt \\
+  --data data/100style.pkl \\
+  --style-index 0 \\
+  --seconds 10 \\
+  --command 1 0 0.3 \\
+  --output runs/generated/example.npz \\
+  --preview`
+    },
+    train: {
+      title: 'bash — train kinematic diffusion & evaluate with clip-disjoint classifier',
+      code: `walk-like-that train \\
+  --data data/100style.pkl \\
+  --output runs/diffusion \\
+  --config walk_like_that/config/config.yaml \\
+  --device cuda
+
+walk-like-that train-classifier --data data/100style.pkl \\
+  --manifest experiments/reproduction/classifier_manifest_local.json \\
+  --output runs/reproduction/classifier.pt --epochs 20 --device cuda --cache-windows
+
+walk-like-that evaluate --data data/100style.pkl \\
+  --generated runs/generated --classifier runs/reproduction/classifier.pt`
+    },
+  };
+  function setCodeTab(k) {
+    document.getElementById('codeTitle').textContent = codeSnippets[k].title;
+    document.getElementById('codeBlock').textContent = codeSnippets[k].code;
+  }
+  document.querySelectorAll('[data-code]').forEach(btn => {
+    btn.onclick = () => {
+      document.querySelectorAll('[data-code]').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      setCodeTab(btn.dataset.code);
+    };
+  });
+  setCodeTab('setup');
+
+  document.querySelectorAll('.copy-btn').forEach(btn => {
+    btn.onclick = async () => {
+      const txt = document.getElementById(btn.dataset.copy).textContent;
+      try {
+        await navigator.clipboard.writeText(txt);
+        const orig = btn.textContent;
+        btn.textContent = 'Copied!';
+        setTimeout(() => { btn.textContent = orig; }, 1400);
+      } catch (_) {}
+    };
+  });
+})();
+</script>
+</body>
+</html>

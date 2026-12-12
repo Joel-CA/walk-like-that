@@ -9,6 +9,11 @@ Thumbs.db
 # Environment variables
 .env
 .env.local
+.env.*
+!.env.example
+.aws/
+.modal.toml
+.modal/
 
 # Node / Dependencies (if applicable)
 node_modules/
@@ -36,3 +41,4 @@ wandb/
 
 # Licensed source body-model downloads (canonical copies live in ignored data/).
 /SMPL*.npz
+/modal_backend/.staged_assets/

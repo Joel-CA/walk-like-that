@@ -1,6 +1,6 @@
-# Known Limitations and Future Work
+# Known Limitations and Future Work — Walk Like That
 
-This preliminary publication freezes our reproduction at the **joint 100STYLE + AMASS epoch-100 kinematic diffusion checkpoint** (`epoch_0100.pt`, 1,875,400 updates, SHA-256 `3aac342b6b27639a908da579bae40049e0c36d7f096a52297727c1e48d35ab47`). While single-style locomotion, steering control, and causal streaming work reliably, systematic diagnostics uncovered several open challenges in latent-space style interpolation, unseen-style generalization, and full-stack physics tracking that remain for future work.
+This preliminary publication of **Walk Like That** (our open-source PyTorch reproduction of *Walk Like This*) freezes our baseline at the **joint 100STYLE + AMASS epoch-100 kinematic diffusion checkpoint** (`epoch_0100.pt`, 1,875,400 updates, SHA-256 `3aac342b6b27639a908da579bae40049e0c36d7f096a52297727c1e48d35ab47`). While single-style locomotion, steering control, and causal streaming work reliably, systematic diagnostics uncovered several open challenges in latent-space style interpolation, unseen-style generalization, and full-stack physics tracking that remain for future work.
 
 ---
 
@@ -55,8 +55,8 @@ Under our joint training schedule (`epoch_0100.pt`), 100STYLE uses stride 5 (300
 ## 3. Unseen Style Transfer & Generalization Limits
 
 - Joint 100STYLE + AMASS training (`epoch_0100.pt`) reduces AMASS development denoising MSE by **80.7%** relative to the 100STYLE-only baseline (`0.022785 -> 0.004403`), while 100STYLE denoising MSE is **12.9%** higher (`0.002606 -> 0.002942`) ([`JOINT_FINAL_PREVIEW_20261109.md`](experiments/reproduction/JOINT_FINAL_PREVIEW_20261109.md)).
-- Note that all 100 named 100STYLE classes were included in this checkpoint's training split; unseen-style tests use held-out HumanEva clips (`Box`, `Jog`, `Gestures`) and external monocular video references (GVHMR-extracted).
-- Transfer quality on novel references remains mixed (e.g., partial posture transfer and reduced knee crouch on unseen references and custom video clips).
+- Note that all 100 named 100STYLE classes were included in this checkpoint's training split; unseen-style tests use held-out HumanEva clips (`Box`, `Jog`, `Gestures`) and external monocular video references (GVHMR-extracted), including the default **"Chicken Dance"** demo clip (completely unseen during training).
+- Transfer quality on novel references remains mixed (e.g., partial posture transfer, reduced knee crouch, and weakened unseen style expression during turning maneuvers at default CFG `w_s = 2.0`).
 
 ---
 

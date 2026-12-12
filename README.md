@@ -1,6 +1,10 @@
-# Walk Like That — Preliminary PyTorch Reproduction of [Walk Like This](https://la.disneyresearch.com/publication/walk-like-this-stylized-locomotion-for-physics-based-characters-through-example-driven-diffusion/)
+# Walk Like That: Open-Source Reproduction of [Walk Like This](https://la.disneyresearch.com/publication/walk-like-this-stylized-locomotion-for-physics-based-characters-through-example-driven-diffusion/)
 
-PyTorch implementation of **Walk Like This: Stylized Locomotion for Physics-Based Characters through Example-Driven Diffusion** (Aurand et al., CoRL 2026), featuring our **joint 100STYLE + AMASS epoch-100 kinematic diffusion checkpoint**, interactive steering and SLERP style-blending viewer, GVHMR video-to-style reference importer, and diagnostic suite.
+*(a stylized locomotion framework for physics-based characters through example-driven diffusion)*
+
+**[Interactive Project Page](https://joel-ca.github.io/walk-like-that/)** · **[Known Limitations](LIMITATIONS.md)** · **[Pretrained Weights (`v0.1.0-preliminary`)](https://github.com/Joel-CA/walk-like-that/releases/tag/v0.1.0-preliminary)**
+
+**Walk Like That** is an open-source PyTorch reproduction of **Walk Like This: Stylized Locomotion for Physics-Based Characters through Example-Driven Diffusion** (Aurand et al., CoRL 2026), featuring our **joint 100STYLE + AMASS epoch-100 kinematic diffusion checkpoint**, interactive steering and SLERP style-blending viewer, GVHMR video-to-style reference importer, and diagnostic suite.
 
 > **Preliminary Release Scope:** This release publishes the verified **kinematic motion diffusion model** (`epoch_0100.pt`, trained jointly on 100STYLE + AMASS for 100 epochs / 1,875,400 updates on an NVIDIA Tesla V100 GPU) along with known latent-space interpolation limitations and full reproduction diagnostics. Full-scale physics RL tracking and sim-to-real deployment are left for future work — see [LIMITATIONS.md](LIMITATIONS.md).
 
@@ -8,7 +12,7 @@ PyTorch implementation of **Walk Like This: Stylized Locomotion for Physics-Base
 
 ## Model Architecture
 
-![Walk Like This — Kinematic Motion Diffusion Architecture](docs/assets/architecture.png)
+![Walk Like That — Kinematic Motion Diffusion Architecture](docs/assets/architecture.png)
 
 *Figure 1: Overview of our PyTorch kinematic motion diffusion architecture (`StyleEncoder` + 8-step `MotionModel` denoiser, `d=256`, 4 Transformer layers, 4 heads, `FF=1024`, GELU, `J=23` articulated joints / `D=348` Eq. 6 features at 30 FPS). **Training data for the latest published checkpoint (`epoch_0100.pt`):** trained jointly for 100 epochs (1,875,400 optimizer updates, batch size 32, `camdm_adapted_v1` loss contract, 15% history masking) with 50/50 source-balanced sampling across **100STYLE** (610 usable training clips spanning all 100 styles at stride 5, 300,053 windows; evaluation/development clips held out) and **AMASS** (10,635 usable training clips across CMU, BMLmovi, BMLrub, HDM05, KIT, and Transitions at stride 10, 316,088 windows; 818 development clips held out).*
 
@@ -21,16 +25,6 @@ Columns below show **Reference / 100STYLE-only Epoch 100 / Joint Epoch 34 / Join
 |      Seen Styles (`Aeroplane`, `Dinosaur`, `Zombie`)      |    Unseen HumanEva Clips (`Box`, `Jog`, `Gestures`)    |
 | :-------------------------------------------------------------: | :----------------------------------------------------------: |
 | ![Seen 100STYLE styles comparison](docs/assets/seen_common.gif) | ![Unseen HumanEva comparison](docs/assets/unseen_common.gif) |
-
-### Latent-Space SLERP Style Interpolation
-
-Published-pair SLERP sweeps (`0% / 25% / 50% / 75% / 100%` style B across independent Neutral starts, ascending slider sweeps, and descending slider sweeps):
-
-|                    `Aeroplane` → `FlickLegs`                    |                   `Aeroplane` → `Dinosaur`                   |
-| :------------------------------------------------------------------: | :----------------------------------------------------------------: |
-| ![Aeroplane to FlickLegs SLERP](docs/assets/Aeroplane_FlickLegs.gif) | ![Aeroplane to Dinosaur SLERP](docs/assets/Aeroplane_Dinosaur.gif) |
-
-Note that while `Aeroplane` ↔ `FlickLegs` blends relatively smoothly, `Aeroplane` ↔ `Dinosaur` exhibits sharp autoregressive switching and path-dependent hysteresis. See [LIMITATIONS.md](LIMITATIONS.md) for a full quantitative breakdown.
 
 ---
 
@@ -165,7 +159,12 @@ python -m walk_like_that.rl.preview --motions data/references --checkpoint runs/
 
 Several open challenges identified during our reproduction audits remain left for future work (detailed in **[LIMITATIONS.md](LIMITATIONS.md)**):
 
-1. **Abrupt latent interpolation & history lock-in**: Dissimilar pairs (e.g., `Aeroplane`/`Dinosaur`) exhibit sharp transitions (`4.2–8.5` point width) and hysteresis driven by strong autoregressive pose-history dependence (`~93 cm` wrist shift when swapping history alone); weaker pose-attention bias and `30%` history masking did not fix this.
+1. **Abrupt latent interpolation & history lock-in**: Dissimilar pairs (e.g., `Aeroplane`/`Dinosaur`) exhibit sharp autoregressive transitions (`4.2–8.5` point width) and hysteresis driven by strong pose-history dependence (`~93 cm` wrist shift when swapping history alone); weaker pose-attention bias and `30%` history masking did not fix this.
+
+|                    `Aeroplane` → `FlickLegs`                    |                   `Aeroplane` → `Dinosaur`                   |
+| :------------------------------------------------------------------: | :----------------------------------------------------------------: |
+| ![Aeroplane to FlickLegs SLERP](docs/assets/Aeroplane_FlickLegs.gif) | ![Aeroplane to Dinosaur SLERP](docs/assets/Aeroplane_Dinosaur.gif) |
+
 2. **Unfinished proportional dataset-weighting ablation**: A cluster sampling ablation comparing stride `10 -> 5` and `50% -> 67.63%` AMASS probability was launched (`7/8` runs completed on cluster, `1` failed transiently) and remains to be completed and evaluated.
 3. **Unseen transfer & incomplete physics RL**: Novel HumanEva / monocular-video transfer is mixed, and the MuJoCo RL tracker has not yet been trained at full scale.
 
